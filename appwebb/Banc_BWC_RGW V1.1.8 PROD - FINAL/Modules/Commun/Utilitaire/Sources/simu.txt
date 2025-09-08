@@ -1,0 +1,29 @@
+//dans pressepapier
+HANDLE hGlobal;
+char *pointeur;
+//HWND hwnd;
+
+
+	switch (event) {
+		case EVENT_COMMIT:
+
+	Delay(2);
+		//dans le pressepapier
+	hGlobal = GlobalAlloc(GHND | GMEM_SHARE, sizeof("Le Texte")+1);	   // (GHND =(0x0002|0x0040)| GMEM_SHARE=0x2000) = 8258
+	pointeur = (char *)GlobalLock(hGlobal); 
+	strcpy(pointeur, "Le Texte");
+	GlobalUnlock(hGlobal); 
+								  
+//	OpenClipboard(hwnd);
+	OpenClipboard(NULL);
+	EmptyClipboard();
+	SetClipboardData(CF_TEXT, hGlobal);
+	CloseClipboard();
+	//on colle le contenu du pressepapier
+	keybd_event(17, 0, 0, dwExtraInfo);				 //CTRL
+	keybd_event(86, 0, 0, dwExtraInfo);				 //V
+
+	keybd_event(17, 0, KEYEVENTF_KEYUP, dwExtraInfo);				 //CTRL
+	keybd_event(86, 0, KEYEVENTF_KEYUP, dwExtraInfo);				 //V
+
+	return 0;

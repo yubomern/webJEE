@@ -1,0 +1,29 @@
+
+Configuration IP de Windows
+
+
+Carte Ethernet Connexion au r‚seau local 2 :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6 de liaison locale. . . . .: fe80::c550:ecf8:84b6:2e30%13
+   Adresse IPv4. . . . . . . . . . . . . .: 192.168.6.10
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 
+
+Carte Ethernet Connexion au r‚seau local :
+
+   Suffixe DNS propre … la connexion. . . : ads.local
+   Adresse IPv6 de liaison locale. . . . .: fe80::5de1:d458:dfc8:9852%11
+   Adresse IPv4. . . . . . . . . . . . . .: 10.154.118.127
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 10.154.118.1
+
+Carte Tunnel isatap.{0307ED32-5FF3-416B-9516-B7A167C1030D} :
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
+Carte Tunnel isatap.ads.local :
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : ads.local

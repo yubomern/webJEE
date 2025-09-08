@@ -1,0 +1,15 @@
+C:\Users\g702306\Desktop\webjee\microsoft.botsay\bin\Debug\net9.0\microsoft.botsay.exe
+C:\Users\g702306\Desktop\webjee\microsoft.botsay\bin\Debug\net9.0\microsoft.botsay.deps.json
+C:\Users\g702306\Desktop\webjee\microsoft.botsay\bin\Debug\net9.0\microsoft.botsay.runtimeconfig.json
+C:\Users\g702306\Desktop\webjee\microsoft.botsay\bin\Debug\net9.0\microsoft.botsay.dll
+C:\Users\g702306\Desktop\webjee\microsoft.botsay\bin\Debug\net9.0\microsoft.botsay.pdb
+C:\Users\g702306\Desktop\webjee\microsoft.botsay\obj\Debug\net9.0\microsoft.botsay.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\g702306\Desktop\webjee\microsoft.botsay\obj\Debug\net9.0\microsoft.botsay.AssemblyInfoInputs.cache
+C:\Users\g702306\Desktop\webjee\microsoft.botsay\obj\Debug\net9.0\microsoft.botsay.AssemblyInfo.cs
+C:\Users\g702306\Desktop\webjee\microsoft.botsay\obj\Debug\net9.0\microsoft.botsay.csproj.CoreCompileInputs.cache
+C:\Users\g702306\Desktop\webjee\microsoft.botsay\obj\Debug\net9.0\microsoft.botsay.dll
+C:\Users\g702306\Desktop\webjee\microsoft.botsay\obj\Debug\net9.0\refint\microsoft.botsay.dll
+C:\Users\g702306\Desktop\webjee\microsoft.botsay\obj\Debug\net9.0\microsoft.botsay.pdb
+C:\Users\g702306\Desktop\webjee\microsoft.botsay\obj\Debug\net9.0\microsoft.botsay.genruntimeconfig.cache
+C:\Users\g702306\Desktop\webjee\microsoft.botsay\obj\Debug\net9.0\ref\microsoft.botsay.dll
+C:\Users\g702306\Desktop\webjee\microsoft.botsay\obj\Debug\net9.0\microsoft.botsay.sourcelink.json

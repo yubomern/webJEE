@@ -1,0 +1,29 @@
+
+soc1 login: root
+root
+quantenna # get_bootval calstate 
+get_bootval calstate 
+1
+quantenna # tftp -g 192.168.1.150 -l verif.sh
+tftp -g 192.168.1.150 -l verif.sh
+tftp: timeout
+quantenna # sed -i 's/\r$//' verif.sh
+sed -i 's/\r$//' verif.sh
+sed: verif.sh: No such file or directory
+quantenna # sh verif.sh
+sh verif.sh
+sh: can't open 'verif.sh'
+quantenna # do_backup_env.sh
+do_backup_env.sh
+Backing up u-boot partition ...
+Erasing backup partition ...
+Erasing 4 Kibyte @ 0 --  0 % complete.Erasing 4 Kibyte @ 1000 --  3 % complete.Erasing 4 Kibyte @ 2000 --  6 % complete.Erasing 4 Kibyte @ 3000 --  9 % complete.Erasing 4 Kibyte @ 4000 -- 12 % complete.Erasing 4 Kibyte @ 5000 -- 15 % complete.Erasing 4 Kibyte @ 6000 -- 18 % complete.Erasing 4 Kibyte @ 7000 -- 21 % complete.Erasing 4 Kibyte @ 8000 -- 25 % complete.Erasing 4 Kibyte @ 9000 -- 28 % complete.Erasing 4 Kibyte @ a000 -- 31 % complete.Erasing 4 Kibyte @ b000 -- 34 % complete.Erasing 4 Kibyte @ c000 -- 37 % complete.Erasing 4 Kibyte @ d000 -- 40 % complete.Erasing 4 Kibyte @ e000 -- 43 % complete.Erasing 4 Kibyte @ f000 -- 46 % complete.Erasing 4 Kibyte @ 10000 -- 50 % complete.Erasing 4 Kibyte @ 11000 -- 53 % complete.Erasing 4 Kibyte @ 12000 -- 56 % complete.Erasing 4 Kibyte @ 13000 -- 59 % complete.Erasing 4 Kibyte @ 14000 -- 62 % complete.Erasing 4 Kibyte @ 15000 -- 65 % complete.Erasing 4 Kibyte @ 16000 -- 68 % complete.Erasing 4 Kibyte @ 17000 -- 71 % complete.Erasing 4 Kibyte @ 18000 -- 75 % complete.Erasing 4 Kibyte @ 19000 -- 78 % complete.Erasing 4 Kibyte @ 1a000 -- 81 % complete.Erasing 4 Kibyte @ 1b000 -- 84 % complete.Erasing 4 Kibyte @ 1c000 -- 87 % complete.Erasing 4 Kibyte @ 1d000 -- 90 % complete.Erasing 4 Kibyte @ 1e000 -- 93 % complete.Erasing 4 Kibyte @ 1f000 -- 96 % complete.
+Creating backup...
+128+0 records in
+128+0 records out
+131072 bytes (128.0KB) copied, 0.213538 seconds, 599.4KB/s
+Verifying backup...
+Done
+quantenna # ls /mnt/cal_dat
+ls /mnt/cal_dat
+quantenna # 

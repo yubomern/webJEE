@@ -1,0 +1,8 @@
+-inrc c:\BTFC\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Debug\resources.in.rc
+-outrc c:\BTFC\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Debug\resources.out.rc
+-inhdef c:\BTFC\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Debug\Telnet_Def.h.hdefs
+-outdef c:\BTFC\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Debug\Telnet_dbg.dll.defs
+-indefprot c:\BTFC\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Debug\Telnet_Conf.obj.cvidefprots
+-indefprot c:\BTFC\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Debug\Telnet_Main.obj.cvidefprots
+-indefprot c:\BTFC\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Debug\Telnet_Meas.obj.cvidefprots
+-dllName Telnet_dbg.dll

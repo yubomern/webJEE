@@ -1,0 +1,10 @@
+BCM947189 Broadband Router
+Login: admin
+ admin
+ Password: admin
+
+ > restoredefault
+restoredefault
+
+The system shell is being reset. Please wait...
+ > 

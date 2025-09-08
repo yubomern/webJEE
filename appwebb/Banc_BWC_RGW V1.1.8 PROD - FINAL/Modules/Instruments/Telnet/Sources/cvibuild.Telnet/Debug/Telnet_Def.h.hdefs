@@ -1,0 +1,44 @@
+[Telnet_CONF_EcrirePortByte]
+Class="Function"
+Prototype="extern int Telnet_CONF_EcrirePortByte(int hdlSession, int ecrire, short *errorOccurred, long *errorCode, char *errorMsg);"
+
+[Telnet_MEAS_EcritLitChaineHEXAparOctetTestStand]
+Class="Function"
+Prototype="extern int Telnet_MEAS_EcritLitChaineHEXAparOctetTestStand(int hdlSession, char *sBufAEcrire, unsigned long ulNbOctetBufEcrire, char *sBufALire, unsigned long ulNbOctetBufALire, unsigned long *ulNbOctetBufLu, double dTimeout, short *errorOccurred, long *errorCode, char *errorMsg);"
+
+[Telnet_CONF_ASCIIenHEXA]
+Class="Function"
+Prototype="extern int Telnet_CONF_ASCIIenHEXA(char *pcChaineASCII, int iTailleChaineASCII, char *pcChaineHEXA, short *errorOccurred, long *errorCode, char *errorMsg);"
+
+[Telnet_CONF_HEXAenASCII]
+Class="Function"
+Prototype="extern int Telnet_CONF_HEXAenASCII(char *pcChaineHEXA, int iTailleChaineHEXA, char *pcChaineASCII, short *errorOccurred, long *errorCode, char *errorMsg);"
+
+[Telnet_MEAS_Tempo]
+Class="Function"
+Prototype="extern void Telnet_MEAS_Tempo(double dSleep, short *errorOccurred, long *errorCode, char errorMsg[1024]);"
+
+[Tenet_MEAS_Printf]
+Class="Function"
+Prototype="extern void Tenet_MEAS_Printf(char *sBuffer, short *errorOccurred, long *errorCode, char errorMsg[1024]);"
+
+[Telnet_MEAS_PrintfCom]
+Class="Function"
+Prototype="extern void Telnet_MEAS_PrintfCom(char *sBuffer, short *errorOccurred, long *errorCode, char errorMsg[1024]);"
+
+[TelnetOpen]
+Class="Function"
+Prototype="extern int TelnetOpen(int *hdlSession, char *ipAdress, unsigned short RemotePort, unsigned short LocalPort, short *errorOccurred, long *errorCode, char *errorMsg);"
+
+[TelnetClose]
+Class="Function"
+Prototype="extern int TelnetClose(int hdlSession, short *errorOccurred, long *errorCode, char *errorMsg);"
+
+[Telnet_MEAS_LectureBufPattern]
+Class="Function"
+Prototype="extern int Telnet_MEAS_LectureBufPattern(int hdlSession, char *sBuffer, unsigned long ulTailleBuffer, unsigned long *ulBufInfo, char sPatternCherche[1024], double dTimeout, short *errorOccurred, long *errorCode, char *errorMsg);"
+
+[Telnet_CONF_EcrirePort]
+Class="Function"
+Prototype="extern int Telnet_CONF_EcrirePort(int hdlSession, char *ecrire, unsigned long lngEcrire, short *errorOccurred, long *errorCode, char *errorMsg);"
+

@@ -1,0 +1,2 @@
+del %~dsp0Tst10Script_CLTELNET_DEVICE_F3896_DOCSIS_scan_stop_result.txt
+%~dsp0TST10.exe /r:%~dsp0Tst10Script_CLTELNET_DEVICE_F3896_docsis_scan_stop.txt /o:%~dsp0Tst10Script_CLTELNET_DEVICE_F3896_DOCSIS_scan_stop_result.txt /m

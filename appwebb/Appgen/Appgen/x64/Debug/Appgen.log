@@ -1,0 +1,7 @@
+﻿  Appgen.cpp
+C:\Users\g702306\Desktop\webjee\appwebb\Appgen\Appgen.cpp(40,19): warning C4267: 'initialisation' : conversion de 'size_t' en 'int', perte possible de données
+C:\Users\g702306\Desktop\webjee\appwebb\Appgen\Appgen.cpp(48,9): error C4996: 'strncat': This function or variable may be unsafe. Consider using strncat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\g702306\Desktop\webjee\appwebb\Appgen\Appgen.cpp(49,9): error C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\g702306\Desktop\webjee\appwebb\Appgen\Appgen.cpp(55,9): error C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\g702306\Desktop\webjee\appwebb\Appgen\Appgen.cpp(57,13): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\g702306\Desktop\webjee\appwebb\Appgen\Appgen.cpp(60,13): error C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.

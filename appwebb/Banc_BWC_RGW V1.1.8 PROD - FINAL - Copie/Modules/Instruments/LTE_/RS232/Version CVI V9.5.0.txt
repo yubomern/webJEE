@@ -1,0 +1,20 @@
+V9.5.0 SVE
+- Ajout RS232_MEAS_EcritLitChaineHEXAparOctetTestStand()
+- Modification RS232_MEAS_LectureBufAvanceTestStand()
+- Ajout de la sous seq : RS232_EcritLitChaineHEXA()
+
+V9.4.0 SVE Ajout
+- RS232_CONF_SetComTime()
+- RS232_MEAS_LectureBufAvanceTestStand()
+
+V9.3.0 SDT
+Ajout RS232_CONF_EcrirePortByte
+
+V9.2.0 SDT
+Ajout RS232_MEAS_LectureBufferTestStand
+
+V9.1.0 SDT
+Ajout RS232_MEAS_LectureBufTabChar
+
+
+V9.0.0 ou S10011AI00

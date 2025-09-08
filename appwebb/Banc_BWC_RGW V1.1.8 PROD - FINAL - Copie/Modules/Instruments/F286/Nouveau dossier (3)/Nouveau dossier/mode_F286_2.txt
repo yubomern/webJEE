@@ -1,0 +1,8 @@
+192.168.1.1
+WAIT "Login:"
+SEND "admin\m "
+WAIT "Password:"
+SEND "admin\m"
+WAIT ">"
+SEND "restoredefault\m"
+WAIT ">"

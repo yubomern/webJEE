@@ -1,0 +1,16 @@
+BCM947189 Broadband Router
+Login: admin
+ admin
+ Password: admin
+
+ > sh
+sh
+
+
+BusyBox v1.28.3 (2018-10-05 17:04:25 CEST) built-in shell (ash)
+
+# envram commit
+envram commit
+# reboot
+reboot
+# 

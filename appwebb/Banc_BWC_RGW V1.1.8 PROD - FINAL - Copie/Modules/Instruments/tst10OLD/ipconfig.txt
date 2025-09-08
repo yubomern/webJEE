@@ -1,0 +1,62 @@
+
+Configuration IP de Windows
+
+
+Carte Ethernet hhh :
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
+Carte Ethernet IQXL :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv4. . . . . . . . . . . . . .: 192.168.7.30
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 
+
+Carte Ethernet QTN :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv4. . . . . . . . . . . . . .: 192.168.1.150
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 
+
+Carte Ethernet Sagem :
+
+   Suffixe DNS propre … la connexion. . . : ADS.LOCAL
+   Adresse IPv6 de liaison locale. . . . .: fe80::a0a1:fd86:39cd:d73%13
+   Adresse IPv4. . . . . . . . . . . . . .: 10.153.72.98
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 10.153.72.1
+
+Carte Ethernet eth6 :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv4. . . . . . . . . . . . . .: 192.168.5.10
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 
+
+Carte Tunnel isatap.{FB3BBAA8-890F-4769-ACB3-EAA032E3986A} :
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
+Carte Tunnel isatap.{9FD8E4ED-7C9E-49A7-9E9B-257CC42554A2} :
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
+Carte Tunnel isatap.ADS.LOCAL :
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : ADS.LOCAL
+
+Carte Tunnel isatap.{7BCFADA3-F1DA-41E1-9C3C-8C1CDC99089D} :
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
+Carte Tunnel isatap.{DA28B0B6-E608-418E-8000-4887C49FFC13} :
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 

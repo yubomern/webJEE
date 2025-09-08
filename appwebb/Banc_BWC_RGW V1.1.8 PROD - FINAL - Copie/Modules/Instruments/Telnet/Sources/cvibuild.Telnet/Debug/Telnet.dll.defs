@@ -1,0 +1,14 @@
+LIBRARY Telnet
+
+EXPORTS
+Telnet_CONF_EcrirePort
+Telnet_MEAS_LectureBufPattern
+TelnetClose
+TelnetOpen
+Telnet_MEAS_PrintfCom
+Tenet_MEAS_Printf
+Telnet_MEAS_Tempo
+Telnet_CONF_HEXAenASCII
+Telnet_CONF_ASCIIenHEXA
+Telnet_MEAS_EcritLitChaineHEXAparOctetTestStand
+Telnet_CONF_EcrirePortByte

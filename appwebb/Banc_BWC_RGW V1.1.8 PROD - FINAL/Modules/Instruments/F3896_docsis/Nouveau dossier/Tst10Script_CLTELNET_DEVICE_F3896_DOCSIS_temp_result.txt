@@ -1,0 +1,20 @@
+
+Broadcom Corporation Embedded BFC Telnet Server (c) 2000-2008
+
+WARNING:  Access allowed by authorized users only.
+
+Login: sagemcom
+sagemcom
+Password: sagemcom
+
+CM_Console> t/sensor 3
+
+
+Error - Unknown command:  't'
+
+CM_Console> exit
+
+
+
+
+Bye bye...

@@ -1,0 +1,8 @@
+---------------------------------------------------------------------------------------------------------------
+Date      : 07/08/2018 14:23:52
+Poste     : BNR-TF5405
+Matricule : atel_rgw
+Code      : -2147467259
+Message   : A timeout has occured. If you were establishing a connection, increase Timeout value in ConnectionString. If you were executing a command, increate the CommandTimeout value in ConnectionString or in your NpgsqlCommand object.
+Requete   : 
+

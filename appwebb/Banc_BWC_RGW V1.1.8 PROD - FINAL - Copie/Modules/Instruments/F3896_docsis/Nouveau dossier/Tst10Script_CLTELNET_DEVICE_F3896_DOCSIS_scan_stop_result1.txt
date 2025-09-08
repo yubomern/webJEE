@@ -1,0 +1,29 @@
+
+Broadcom Corporation Embedded BFC Telnet Server (c) 2000-2008
+
+WARNING:  Access allowed by authorized users only.
+
+Login: telnet
+telnet
+Password: telnet
+
+su
+CM_Console> sagem
+
+cd /do
+
+Password:  () [] scan_stop
+
+cd ..
+Proceed with caution!
+Type 'exit' to return.
+
+CM_Console> 
+
+Active Command Table:  CM DOCSIS Control Thread Commands (docsis_ctl)
+
+CM -> docsis_ctl
+
+CM/DocsisCtl> exit
+
+exit

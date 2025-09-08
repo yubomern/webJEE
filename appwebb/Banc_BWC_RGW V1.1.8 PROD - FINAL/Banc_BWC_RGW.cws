@@ -1,0 +1,741 @@
+[Workspace Header]
+Version = 1300
+Pathname Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Banc_BW"
+Pathname Line0002 = "C_RGW.cws"
+CVI Dir = "/c/program files (x86)/national instruments/cvi2013"
+CVI Shared Dir = "/C/Program Files (x86)/National Instruments/Shared/CVI"
+CVI Pub Local Dir = "/C/ProgramData/National Instruments/CVI2013"
+CVI Pub Global Dir = "/C/ProgramData/National Instruments/CVI"
+IVI Standard Root Dir = "/C/Program Files (x86)/IVI Foundation/IVI"
+IVI Standard Root 64-bit Dir = "/C/Program Files/IVI Foundation/IVI"
+VXIplug&play Framework Dir = "/C/Program Files (x86)/IVI Foundation/VISA/winnt"
+VXIplug&play Framework 64-bit Dir = "/C/Program Files/IVI Foundation/VISA/win64"
+Number of Projects = 1
+Active Project = 1
+Project 0001 = "Banc_BWC_RGW.prj"
+Project 0001 Folder Library Files Collapsed = True
+Project 0001 FolderId 4 Collapsed = True
+Drag Bar Left = 523
+Window Top = 38
+Window Left = 960
+Window Bottom = 1039
+Window Right = 1902
+Maximized = True
+Maximized Children = True
+Max32 Number Of Errors = 20
+Track Include File Dependencies = True
+Prompt For Missing Includes = True
+Stop On First Error File = False
+Bring Up Err Win At Start = True
+Bring Up Err Win For Errors = False
+Save Changes Before Running = "Always"
+Save Changes Before Compiling = "Always"
+Hide Windows = False
+Break At First Statement = False
+Sort Type = "File Name"
+Number of Opened Files = 15
+Window Confinement Region Enabled = True
+MainColumnWidth = 506
+FileDateColumnWidth = 70
+FileSizeColumnWidth = 70
+
+[Project Header 0001]
+Version = 1300
+Don't Update DistKit = False
+Platform Code = 4
+Build Configuration = "Release"
+Warn User If Debugging Release = 0
+Batch Build Release = False
+Batch Build Debug = False
+
+[File 0001]
+Path = "/c/Program Files (x86)/National Instruments/CVI2013/toolslib/toolbox/inifile.fp"
+File Type = "Function Panel"
+Disk Date = 3455082000
+In Projects = "1,"
+
+[File 0002]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Lib"
+Path Line0002 = "/RadioGroup/radioGroup.fp"
+File Type = "Function Panel"
+Disk Date = 3455082000
+In Projects = "1,"
+
+[File 0003]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Lib"
+Path Line0002 = "/Rs232/RS232.fp"
+File Type = "Function Panel"
+Disk Date = 3778570056
+In Projects = "1,"
+
+[File 0004]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/ScProdu"
+Path Line0002 = "ction.fp"
+File Type = "Function Panel"
+Disk Date = 3778570056
+In Projects = "1,"
+
+[File 0005]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Sys"
+Path Line0002 = "tem.fp"
+File Type = "Function Panel"
+Disk Date = 3778570056
+In Projects = "1,"
+Window Height = 582
+Window Width = 1440
+
+[File 0006]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Mes"
+Path Line0002 = "ures.c"
+File Type = "CSource"
+Disk Date = 3822630428
+In Projects = "1,"
+Window Top = 126
+Window Left = 58
+Window Z-Order = 4
+Source Window State = "1,493,493,493,0,0,0,0,0,58,0,0,0,0,0,18,237,0,290,44,401,609,1,0,"
+Breakpoint 0001 = "2165,0,enabled,"
+Breakpoint 0002 = "2183,0,enabled,"
+Breakpoint 0003 = "2195,0,enabled,"
+Breakpoint 0004 = "2277,0,enabled,"
+Breakpoint 0005 = "2338,0,enabled,"
+Breakpoint 0006 = "2400,0,enabled,"
+Breakpoint 0007 = "2410,0,enabled,"
+Breakpoint 0008 = "2417,0,enabled,"
+
+[File 0007]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Fon"
+Path Line0002 = "ctions.c"
+File Type = "CSource"
+Disk Date = 3831782103
+In Projects = "1,"
+Window Top = 219
+Window Left = 106
+Window Z-Order = 1
+Source Window State = "1,13760,13760,13760,4,19,19,0,0,145,0,0,0,0,0,32,13778,0,13809,62,401,609,1,0,"
+Breakpoint 0001 = "719,0,enabled,"
+Breakpoint 0002 = "8542,0,enabled,"
+Breakpoint 0003 = "10152,0,enabled,"
+Breakpoint 0004 = "10173,0,enabled,"
+Breakpoint 0005 = "11090,0,enabled,"
+Breakpoint 0006 = "11772,0,enabled,"
+Breakpoint 0007 = "13790,0,enabled,"
+Breakpoint 0008 = "13905,0,enabled,"
+
+[File 0008]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Thr"
+Path Line0002 = "ead.c"
+File Type = "CSource"
+Disk Date = 3822281032
+In Projects = "1,"
+Window Top = 126
+Window Left = 58
+Window Z-Order = 3
+Source Window State = "1,1050,1050,1050,20,26,26,0,0,48,0,0,0,0,0,11,1036,0,1049,26,266,518,1,0,"
+Breakpoint 0001 = "77,0,enabled,"
+Breakpoint 0002 = "79,0,enabled,"
+Breakpoint 0003 = "298,0,enabled,"
+Breakpoint 0004 = "302,0,enabled,"
+Breakpoint 0005 = "303,0,enabled,"
+Breakpoint 0006 = "308,0,enabled,"
+Breakpoint 0007 = "347,0,enabled,"
+Breakpoint 0008 = "371,0,enabled,"
+Breakpoint 0009 = "388,0,enabled,"
+Breakpoint 0010 = "440,0,enabled,"
+Breakpoint 0011 = "485,0,enabled,"
+Breakpoint 0012 = "621,0,enabled,"
+Breakpoint 0013 = "629,0,enabled,"
+Breakpoint 0014 = "690,0,enabled,"
+Breakpoint 0015 = "843,0,enabled,"
+Breakpoint 0016 = "1855,0,enabled,"
+Breakpoint 0017 = "1943,0,enabled,"
+Breakpoint 0018 = "1949,0,enabled,"
+Breakpoint 0019 = "1955,0,enabled,"
+Breakpoint 0020 = "1967,0,enabled,"
+Breakpoint 0021 = "1987,0,enabled,"
+Breakpoint 0022 = "2022,0,enabled,"
+Breakpoint 0023 = "2062,0,enabled,"
+Breakpoint 0024 = "2517,0,enabled,"
+Breakpoint 0025 = "2566,0,enabled,"
+
+[File 0009]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Mai"
+Path Line0002 = "n.c"
+File Type = "CSource"
+Disk Date = 3822281032
+In Projects = "1,"
+Window Top = 95
+Window Left = 42
+Window Z-Order = 11
+Source Window State = "1,1050,1050,1050,50,50,50,0,0,71,0,0,0,0,0,18,1042,4,1070,12,401,721,1,0,"
+Breakpoint 0001 = "32,0,enabled,"
+Breakpoint 0002 = "431,0,enabled,"
+Breakpoint 0003 = "446,0,enabled,"
+
+[File 0010]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/IHM"
+Path Line0002 = ".c"
+File Type = "CSource"
+Disk Date = 3821679116
+In Projects = "1,"
+Window Top = 38
+Window Left = 10
+Window Z-Order = 10
+Source Window State = "1,1494,1494,1494,4,4,4,0,0,59,0,0,0,0,0,18,1459,0,1494,4,401,616,1,0,"
+Breakpoint 0001 = "526,0,enabled,"
+Breakpoint 0002 = "1017,0,enabled,"
+Breakpoint 0003 = "1219,0,enabled,"
+Breakpoint 0004 = "1242,0,enabled,"
+Breakpoint 0005 = "1246,0,enabled,"
+Breakpoint 0006 = "1254,0,enabled,"
+Breakpoint 0007 = "1265,0,enabled,"
+Breakpoint 0008 = "1470,0,enabled,"
+Breakpoint 0009 = "1495,0,enabled,"
+
+[File 0011]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Tra"
+Path Line0002 = "caSCProduction.c"
+File Type = "CSource"
+Disk Date = 3819446858
+In Projects = "1,"
+Window Top = 188
+Window Left = 90
+Window Z-Order = 14
+Source Window State = "1,4605,4605,4605,66,66,66,0,0,71,0,0,0,0,0,18,4585,0,4605,66,401,721,1,0,"
+Breakpoint 0001 = "3080,0,enabled,"
+
+[File 0012]
+Path = "/c/Program Files (x86)/National Instruments/CVI2013/include/userint.h"
+File Type = "Include"
+Disk Date = 3455082000
+In Projects = ""
+Window Top = 38
+Window Left = 10
+Window Z-Order = 15
+Source Window State = "1,1008,1008,1008,51,51,51,0,0,61,0,0,0,0,0,18,987,0,1008,51,401,630,1,0,"
+
+[File 0013]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Mai"
+Path Line0002 = "n.h"
+File Type = "Include"
+Disk Date = 3822972340
+In Projects = "1,"
+Window Top = 64
+Window Left = 26
+Window Z-Order = 13
+Source Window State = "1,434,434,434,2,11,11,0,0,61,0,0,0,0,0,9,430,0,433,22,221,630,1,0,"
+
+[File 0014]
+Path = "/c/Program Files (x86)/National Instruments/CVI2013/include/ansi/signal.h"
+File Type = "Include"
+Disk Date = 3455082000
+In Projects = ""
+Window Top = 40
+Window Left = 11
+Window Z-Order = 12
+Source Window State = "1,128,128,128,31,37,37,0,3,80,0,0,0,0,0,20,117,0,128,31,431,808,1,0,"
+
+[File 0015]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/PRO"
+Path Line0002 = "CESSFCT.c"
+File Type = "CSource"
+Disk Date = 3713527140
+In Projects = "1,"
+Window Top = 64
+Window Left = 26
+Window Z-Order = 6
+Source Window State = "1,0,133,0,0,0,0,0,3,61,0,0,0,0,0,18,103,0,133,0,401,630,1,0,"
+
+[File 0016]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Lib"
+Path Line0002 = "/Fil2Lo/fil2lo.c"
+File Type = "CSource"
+Disk Date = 3813729012
+In Projects = "1,"
+Window Top = 219
+Window Left = 106
+Window Z-Order = 7
+Source Window State = "1,176,176,176,5,24,24,0,0,71,0,0,0,0,0,18,192,0,223,55,401,721,1,0,"
+
+[File 0017]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Glo"
+Path Line0002 = "bale.c"
+File Type = "CSource"
+Disk Date = 3822630428
+In Projects = "1,"
+Window Top = 188
+Window Left = 90
+Window Z-Order = 9
+Source Window State = "1,40,40,40,0,24,24,0,3,58,0,0,0,0,0,18,24,0,40,0,401,609,1,0,"
+
+[File 0018]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Lib"
+Path Line0002 = "/RadioGroup/radioGroup.c"
+File Type = "CSource"
+Disk Date = 3455082000
+In Projects = "1,"
+Window Top = 78
+Window Left = 31
+Window Z-Order = 5
+Source Window State = "1,54,54,54,42,57,42,0,0,74,0,0,0,0,0,15,54,0,68,32,349,747,1,0,"
+
+[File 0019]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Fon"
+Path Line0002 = "ctions.h"
+File Type = "Include"
+Disk Date = 3823001490
+In Projects = "1,"
+Window Top = 95
+Window Left = 42
+Window Z-Order = 2
+Source Window State = "1,29,29,29,49,49,49,0,0,58,0,0,0,0,0,18,13,0,29,49,401,609,1,0,"
+
+[File 0020]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Glo"
+Path Line0002 = "bale.h"
+File Type = "Include"
+Disk Date = 3822630428
+In Projects = "1,"
+Window Top = 157
+Window Left = 74
+Window Z-Order = 8
+Source Window State = "1,122,122,122,0,6,6,0,0,58,0,0,0,0,0,18,201,0,224,9,401,609,1,0,"
+
+[File 0021]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Ihm/Ihm"
+Path Line0002 = "BWC.uir"
+File Type = "User Interface Resource"
+Disk Date = 3819019462
+In Projects = "1,"
+Window Top = 38
+Window Left = 10
+Window Height = 266
+Window Width = 518
+
+[File 0022]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Lib"
+Path Line0002 = "/TracaCom/dllTracaCom.c"
+File Type = "CSource"
+Disk Date = 3778570056
+In Projects = "1,"
+Window Top = 64
+Window Left = 26
+Source Window State = "1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,349,747,0,0,"
+
+[File 0023]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Mul"
+Path Line0002 = "tilangue.c"
+File Type = "CSource"
+Disk Date = 3778570056
+In Projects = "1,"
+Window Top = 281
+Window Left = 138
+Source Window State = "1,110,110,110,8,8,8,0,0,0,0,0,0,0,0,0,100,0,110,8,349,747,0,0,"
+
+[File 0024]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/rep"
+Path Line0002 = "lacingall.c"
+File Type = "CSource"
+Disk Date = 3791953208
+In Projects = "1,"
+Window Top = 64
+Window Left = 26
+Source Window State = "1,44,44,44,56,57,57,0,0,0,0,0,0,0,0,0,24,0,47,50,296,630,0,0,"
+
+[File 0025]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Users/g702306/Desktop/HGHH/resultfinale-"
+Path Line0002 = "2G.txt"
+File Type = "Unknown"
+Disk Date = 0
+In Projects = "1,"
+
+[File 0026]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Users/g702306/Desktop/HGHH/resultfinale-"
+Path Line0002 = "5G.txt"
+File Type = "Unknown"
+Disk Date = 0
+In Projects = "1,"
+
+[File 0027]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/SCProdu"
+Path Line0002 = "ction.c"
+File Type = "CSource"
+Disk Date = 3792394598
+In Projects = "1,"
+Window Top = 126
+Window Left = 58
+Source Window State = "1,28,28,28,0,0,0,0,0,0,0,0,0,0,0,0,12,0,28,0,401,721,1,0,"
+
+[File 0028]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Tel"
+Path Line0002 = "net.c"
+File Type = "CSource"
+Disk Date = 3807770764
+In Projects = "1,"
+Window Top = 223
+Window Left = 170
+Source Window State = "1,409,411,409,4,87,4,0,3,0,0,0,0,0,0,0,388,0,411,87,349,747,1,0,"
+
+[File 0029]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Var"
+Path Line0002 = "iables.c"
+File Type = "CSource"
+Disk Date = 3822892590
+In Projects = "1,"
+Window Top = 38
+Window Left = 10
+Source Window State = "1,340,340,340,72,72,72,0,0,0,0,289,0,0,0,0,327,0,340,72,296,630,1,15,"
+
+[File 0030]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Def"
+Path Line0002 = "ine.h"
+File Type = "Include"
+Disk Date = 3803292516
+In Projects = "1,"
+Window Top = 188
+Window Left = 90
+Source Window State = "1,216,216,216,56,56,56,0,0,0,0,0,0,0,0,0,191,0,216,56,401,721,1,0,"
+
+[File 0031]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Lib"
+Path Line0002 = "/TracaCom/dllTracaCom.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0032]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Lib"
+Path Line0002 = "/Fil2Lo/fil2lo.h"
+File Type = "Include"
+Disk Date = 3808892428
+In Projects = "1,"
+Window Top = 157
+Window Left = 74
+Source Window State = "1,28,28,28,55,55,55,0,0,0,0,0,0,0,0,0,8,0,28,55,401,721,1,0,"
+
+[File 0033]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/IHM"
+Path Line0002 = ".h"
+File Type = "Include"
+Disk Date = 3797244252
+In Projects = "1,"
+Window Top = 38
+Window Left = 10
+Source Window State = "1,96,96,96,11,18,18,0,3,0,0,0,0,0,0,0,70,0,96,11,258,715,1,0,"
+
+[File 0034]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Ihm/Ihm"
+Path Line0002 = "BWC.h"
+File Type = "Include"
+Disk Date = 3819019462
+In Projects = "1,"
+Window Top = 64
+Window Left = 26
+Source Window State = "1,88,88,88,44,44,44,0,0,0,0,0,0,0,0,0,72,0,88,44,401,763,1,0,"
+
+[File 0035]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Inc"
+Path Line0002 = "lude.h"
+File Type = "Include"
+Disk Date = 3814446072
+In Projects = "1,"
+Window Top = 154
+Window Left = 71
+Source Window State = "1,56,56,56,18,18,18,0,0,0,0,0,0,0,0,0,48,0,56,18,411,804,1,0,"
+
+[File 0036]
+Path = "/c/Program Files (x86)/National Instruments/CVI2013/toolslib/toolbox/inifile.h"
+File Type = "Include"
+Disk Date = 3455082000
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0037]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Lib"
+Path Line0002 = "/IRTrans/IRTransDLL/IRTransDLL.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Window Top = 33
+Window Left = 10
+Source Window State = "1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,401,630,1,0,"
+
+[File 0038]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Mes"
+Path Line0002 = "ures.h"
+File Type = "Include"
+Disk Date = 3822630428
+In Projects = "1,"
+Window Top = 33
+Window Left = 10
+Source Window State = "1,120,120,120,4,18,4,0,3,0,0,0,0,0,0,0,109,0,120,18,401,609,1,0,"
+
+[File 0039]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Mul"
+Path Line0002 = "tilangue.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Window Top = 116
+Window Left = 51
+Source Window State = "1,619,619,619,4,29,4,0,3,0,0,0,0,0,0,0,605,0,619,29,235,804,1,0,"
+
+[File 0040]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Lib"
+Path Line0002 = "/IRTrans/IRTransDLL/network.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0041]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/NID"
+Path Line0002 = "AQmx.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0042]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/PRO"
+Path Line0002 = "CESSFCT.h"
+File Type = "Include"
+Disk Date = 3713527140
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0043]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Lib"
+Path Line0002 = "/RadioGroup/radioGroup.h"
+File Type = "Include"
+Disk Date = 3455082000
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0044]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Lib"
+Path Line0002 = "/IRTrans/IRTransDLL/remote.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Window Top = 95
+Window Left = 42
+Source Window State = "1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,258,707,1,0,"
+
+[File 0045]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/rep"
+Path Line0002 = "lacingall.h"
+File Type = "Include"
+Disk Date = 3791346236
+In Projects = "1,"
+Window Top = 95
+Window Left = 42
+Source Window State = "1,35,35,35,35,35,35,0,0,0,0,0,0,0,0,0,15,0,35,35,296,630,1,0,"
+
+[File 0046]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Lib"
+Path Line0002 = "/Rs232/RS232_Def.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Window Top = 38
+Window Left = 10
+Source Window State = "1,47,47,47,44,44,44,0,0,0,0,0,0,0,0,0,32,0,47,44,232,715,1,0,"
+
+[File 0047]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Lib"
+Path Line0002 = "/NRQ6/rscore.h"
+File Type = "Include"
+Disk Date = 0
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0048]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/SCProdu"
+Path Line0002 = "ction.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Window Top = 33
+Window Left = 10
+Source Window State = "1,1442,1442,1442,59,59,59,0,0,0,0,0,0,0,0,0,1430,0,1442,59,266,630,1,0,"
+
+[File 0049]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Sys"
+Path Line0002 = "tem.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Window Top = 154
+Window Left = 71
+Source Window State = "1,6800,6800,6800,37,37,37,0,0,0,0,0,0,0,0,0,6794,0,6800,37,235,804,1,0,"
+
+[File 0050]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Tel"
+Path Line0002 = "net.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0051]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Thr"
+Path Line0002 = "ead.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Window Top = 38
+Window Left = 10
+Source Window State = "1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,30,0,0,0,236,630,1,0,"
+
+[File 0052]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Tra"
+Path Line0002 = "caSCProduction.h"
+File Type = "Include"
+Disk Date = 3822630428
+In Projects = "1,"
+Window Top = 64
+Window Left = 26
+Source Window State = "1,102,102,102,0,0,0,0,0,0,0,0,0,0,0,0,90,0,102,0,401,609,1,0,"
+
+[File 0053]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Var"
+Path Line0002 = "iables.h"
+File Type = "Include"
+Disk Date = 3822892590
+In Projects = "1,"
+Window Top = 95
+Window Left = 42
+Source Window State = "1,367,367,367,4,44,4,0,3,0,0,0,0,0,0,0,346,0,367,44,221,630,1,0,"
+
+[File 0054]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Lib"
+Path Line0002 = "/IRTrans/IRTransDLL/IRTransDLL.lib"
+File Type = "Library"
+Disk Date = 3778570056
+In Projects = "1,"
+
+[File 0055]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Lib"
+Path Line0002 = "/Bd32/BD32.lib"
+File Type = "Library"
+Disk Date = 3778570056
+In Projects = "1,"
+
+[File 0056]
+Path Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Src/Lib"
+Path Line0002 = "/Rs232/RS232.lib"
+File Type = "Library"
+Disk Date = 3778570056
+In Projects = "1,"
+
+[File 0057]
+Path = "/c/Program Files (x86)/National Instruments/CVI2013/sdk/lib/msvc/Version.lib"
+File Type = "Library"
+Disk Date = 3455082000
+In Projects = "1,"
+
+[Default Build Config 0001 Debug]
+Generate Browse Info = True
+Enable Uninitialized Locals Runtime Warning = True
+Batch Build = False
+Profile = "Disabled"
+Debugging Level = "Standard"
+Execution Trace = "Disabled"
+Command Line Args = ""
+Working Directory = ""
+Environment Options = ""
+External Process Path = ""
+
+[Default Build Config 0001 Release]
+Generate Browse Info = True
+Enable Uninitialized Locals Runtime Warning = True
+Batch Build = False
+Profile = "Disabled"
+Debugging Level = "Standard"
+Execution Trace = "Disabled"
+Command Line Args = ""
+Working Directory = ""
+Environment Options = ""
+External Process Path = ""
+
+[Default Build Config 0001 Debug64]
+Generate Browse Info = True
+Enable Uninitialized Locals Runtime Warning = True
+Batch Build = False
+Profile = "Disabled"
+Debugging Level = "Standard"
+Execution Trace = "Disabled"
+Command Line Args = ""
+Working Directory = ""
+Environment Options = ""
+External Process Path = ""
+
+[Default Build Config 0001 Release64]
+Generate Browse Info = True
+Enable Uninitialized Locals Runtime Warning = True
+Batch Build = False
+Profile = "Disabled"
+Debugging Level = "Standard"
+Execution Trace = "Disabled"
+Command Line Args = ""
+Working Directory = ""
+Environment Options = ""
+External Process Path = ""
+
+[Build Dependencies 0001]
+Number of Dependencies = 0
+
+[Build Options 0001]
+Generate Browse Info = True
+Enable Uninitialized Locals Runtime Warning = True
+Execution Trace = "Disabled"
+Profile = "Disabled"
+Debugging Level = "Standard"
+Break On Library Errors = True
+Break On First Chance Exceptions = False
+
+[Execution Target 0001]
+Execution Target Address = "Local desktop computer"
+Execution Target Port = 0
+Execution Target Type = 0
+
+[SCC Options 0001]
+Use global settings = True
+SCC Provider = ""
+SCC Project = ""
+Local Path = ""
+Auxiliary Path = ""
+Perform Same Action For .h File As For .uir File = "Ask"
+Perform Same Action For .cds File As For .prj File = "Ask"
+Username = ""
+Comment = ""
+Use Default Username = False
+Use Default Comment = False
+Suppress CVI Error Messages = False
+Always show confirmation dialog = True
+
+[DLL Debugging Support 0001]
+External Process Path = ""
+
+[Command Line Args 0001]
+Command Line Args = ""
+Working Directory = ""
+Environment Options = ""
+
+[Watch 1]
+Watch Expression = "infos"
+
+[Watch 2]
+Watch Expression = "chBufferLuTmp"
+
+[Watch 3]
+Watch Expression = "infos"
+
+[Distributions]
+Active Index = 1
+AbsCDSPath 0001 Line0001 = "/c/Users/g702306/Desktop/webjee/appwebb/Banc_BWC_RGW V1.1.8 PROD - FINAL/Banc_BW"
+AbsCDSPath 0001 Line0002 = "C_RGW.cds"
+RelCDSPath 0001 = "Banc_BWC_RGW.cds"
+

@@ -1,0 +1,1120 @@
+[agpsgmxg_init]
+Class="Function"
+Prototype="long agpsgmxg_init(char *resourceName, unsigned short IDQuery, unsigned short resetDevice, unsigned long *newVi);"
+
+[agpsgmxg_InitWithOptions]
+Class="Function"
+Prototype="long agpsgmxg_InitWithOptions(char *resourceName, unsigned short IDQuery, unsigned short resetDevice, const char *optionString, unsigned long *newVi);"
+
+[agpsgmxg_close]
+Class="Function"
+Prototype="long agpsgmxg_close(unsigned long vi);"
+
+[agpsgmxg_reset]
+Class="Function"
+Prototype="long agpsgmxg_reset(unsigned long vi);"
+
+[agpsgmxg_ResetWithDefaults]
+Class="Function"
+Prototype="long agpsgmxg_ResetWithDefaults(unsigned long vi);"
+
+[agpsgmxg_Disable]
+Class="Function"
+Prototype="long agpsgmxg_Disable(unsigned long vi);"
+
+[agpsgmxg_self_test]
+Class="Function"
+Prototype="long agpsgmxg_self_test(unsigned long vi, long *testResult, char *testMessage);"
+
+[agpsgmxg_revision_query]
+Class="Function"
+Prototype="long agpsgmxg_revision_query(unsigned long vi, char *driverRev, char *instrRev);"
+
+[agpsgmxg_error_query]
+Class="Function"
+Prototype="long agpsgmxg_error_query(unsigned long vi, long *errCode, char *errMessage);"
+
+[agpsgmxg_error_message]
+Class="Function"
+Prototype="long agpsgmxg_error_message(unsigned long vi, long errorCode, char errorMessage[256]);"
+
+[agpsgmxg_InvalidateAllAttributes]
+Class="Function"
+Prototype="long agpsgmxg_InvalidateAllAttributes(unsigned long vi);"
+
+[agpsgmxg_GetError]
+Class="Function"
+Prototype="long agpsgmxg_GetError(unsigned long vi, long *errorCode, long bufferSize, char *description);"
+
+[agpsgmxg_ClearError]
+Class="Function"
+Prototype="long agpsgmxg_ClearError(unsigned long vi);"
+
+[agpsgmxg_GetNextCoercionRecord]
+Class="Function"
+Prototype="long agpsgmxg_GetNextCoercionRecord(unsigned long vi, long bufferSize, char *record);"
+
+[agpsgmxg_GetNextInterchangeWarning]
+Class="Function"
+Prototype="long agpsgmxg_GetNextInterchangeWarning(unsigned long vi, long bufferSize, char *warnString);"
+
+[agpsgmxg_ResetInterchangeCheck]
+Class="Function"
+Prototype="long agpsgmxg_ResetInterchangeCheck(unsigned long vi);"
+
+[agpsgmxg_ClearInterchangeWarnings]
+Class="Function"
+Prototype="long agpsgmxg_ClearInterchangeWarnings(unsigned long vi);"
+
+[agpsgmxg_LockSession]
+Class="Function"
+Prototype="long agpsgmxg_LockSession(unsigned long vi, unsigned short *callerHasLock);"
+
+[agpsgmxg_UnlockSession]
+Class="Function"
+Prototype="long agpsgmxg_UnlockSession(unsigned long vi, unsigned short *callerHasLock);"
+
+[agpsgmxg_EnableLowBandFilter]
+Class="Function"
+Prototype="long agpsgmxg_EnableLowBandFilter(unsigned long vi, unsigned short enableLowBandFilter);"
+
+[agpsgmxg_ConfigureRF]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureRF(unsigned long vi, double frequency, double powerLevel);"
+
+[agpsgmxg_ConfigureALCEnabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureALCEnabled(unsigned long vi, unsigned short ALCEnabled);"
+
+[agpsgmxg_ConfigureOutputEnabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureOutputEnabled(unsigned long vi, unsigned short outputEnabled);"
+
+[agpsgmxg_DisableAllModulation]
+Class="Function"
+Prototype="long agpsgmxg_DisableAllModulation(unsigned long vi);"
+
+[agpsgmxg_IsSettled]
+Class="Function"
+Prototype="long agpsgmxg_IsSettled(unsigned long vi, unsigned short *settled);"
+
+[agpsgmxg_WaitUntilSettled]
+Class="Function"
+Prototype="long agpsgmxg_WaitUntilSettled(unsigned long vi, long maxTime);"
+
+[agpsgmxg_ConfigureFrequencyCharacteristics]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFrequencyCharacteristics(unsigned long vi, double frequencyMultplier, double frequencyOffset, unsigned short frequencyReferenceEnabled, double frequencyReference, double frequencyPhaseAdjustement);"
+
+[agpsgmxg_SetFrequencyReference]
+Class="Function"
+Prototype="long agpsgmxg_SetFrequencyReference(unsigned long vi);"
+
+[agpsgmxg_SetPhaseReference]
+Class="Function"
+Prototype="long agpsgmxg_SetPhaseReference(unsigned long vi);"
+
+[agpsgmxg_ConfigurePowerCharacteristics]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePowerCharacteristics(unsigned long vi, double powerOffset, unsigned short powerReferenceEnabled, double powerReference);"
+
+[agpsgmxg_ConfigurePowerAttenuation]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePowerAttenuation(unsigned long vi, unsigned short attenuationAuto, long attenuationLevel);"
+
+[agpsgmxg_ConfigureOutputModulationEnabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureOutputModulationEnabled(unsigned long vi, unsigned short outputModulationEnabled);"
+
+[agpsgmxg_ConfigureOutputBlanking]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureOutputBlanking(unsigned long vi, unsigned short blankingAuto, unsigned short blankingEnabled);"
+
+[agpsgmxg_ConfigureMarker]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureMarker(unsigned long vi, const char *marker, unsigned short enabled, double frequency);"
+
+[agpsgmxg_ConfigureMarkerMode]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureMarkerMode(unsigned long vi, long mode, long reference);"
+
+[agpsgmxg_ConfigureMarkerAmplitude]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureMarkerAmplitude(unsigned long vi, unsigned short enabled, double amplitude);"
+
+[agpsgmxg_DisableAllMarkers]
+Class="Function"
+Prototype="long agpsgmxg_DisableAllMarkers(unsigned long vi);"
+
+[agpsgmxg_QueryMarkerDifference]
+Class="Function"
+Prototype="long agpsgmxg_QueryMarkerDifference(unsigned long vi, long marker1, long marker2, double *difference);"
+
+[agpsgmxg_ConfigureDigitalSettings]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDigitalSettings(unsigned long vi, long logicType, long portConfig, unsigned short passThroughPreset, unsigned short operationEnabled);"
+
+[agpsgmxg_ConfigureDataPolarity]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDataPolarity(unsigned long vi, long polarity, unsigned short setIQPolarity);"
+
+[agpsgmxg_ConfigureDigitalDataOutput]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDigitalDataOutput(unsigned long vi, double dataRotation, double dataScaling, long dataSigType);"
+
+[agpsgmxg_EnableIQSwap]
+Class="Function"
+Prototype="long agpsgmxg_EnableIQSwap(unsigned long vi, unsigned short enableIQSwap);"
+
+[agpsgmxg_ConfigureDigitalIData]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDigitalIData(unsigned long vi, double dataGain, unsigned short dataNegate, double dataOffset);"
+
+[agpsgmxg_ConfigureDigitalQData]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDigitalQData(unsigned long vi, double dataGain, unsigned short dataNegate, double dataOffset);"
+
+[agpsgmxg_ConfigureDigitalDataMisc]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDigitalDataMisc(unsigned long vi, long dataAlignment, long dataBorder, long direction, long nFormat, double wordSize, long dataTransType);"
+
+[agpsgmxg_ConfigureDigitalClock]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDigitalClock(unsigned long vi, long source, long cps, double phase, long polarity, double rate, double referenceFrequency, double skew);"
+
+[agpsgmxg_EnableRouteDSC]
+Class="Function"
+Prototype="long agpsgmxg_EnableRouteDSC(unsigned long vi, unsigned short DSCEnabled);"
+
+[agpsgmxg_ConfigureRouteSignal]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureRouteSignal(unsigned long vi, const char *BNCConnector, long routeSignal);"
+
+[agpsgmxg_ConfigureRoutePTRSource]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureRoutePTRSource(unsigned long vi, const char *ptrName, long pattTrigSource);"
+
+[agpsgmxg_ConfigureRoutePolarity]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureRoutePolarity(unsigned long vi, const char *connector, long polarity, unsigned short inputOrOutput);"
+
+[agpsgmxg_ConfigureTriggerSource]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureTriggerSource(unsigned long vi, long internalSource, long externalSource);"
+
+[agpsgmxg_ConfigureAMEnabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureAMEnabled(unsigned long vi, unsigned short enabled);"
+
+[agpsgmxg_ConfigureAM2Enabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureAM2Enabled(unsigned long vi, unsigned short enabled);"
+
+[agpsgmxg_ConfigureAMExternalCoupling]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureAMExternalCoupling(unsigned long vi, long coupling);"
+
+[agpsgmxg_ConfigureAM2ExternalCoupling]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureAM2ExternalCoupling(unsigned long vi, long coupling);"
+
+[agpsgmxg_ConfigureAMExternalImpedance]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureAMExternalImpedance(unsigned long vi, long impedance);"
+
+[agpsgmxg_ConfigureAM2ExternalImpedance]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureAM2ExternalImpedance(unsigned long vi, long impedance);"
+
+[agpsgmxg_ConfigureAM]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureAM(unsigned long vi, const char *source, long scaling, double depth);"
+
+[agpsgmxg_ConfigureAM2]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureAM2(unsigned long vi, const char *source, long scaling, double depth);"
+
+[agpsgmxg_ConfigureAMInternalWaveformBasic]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureAMInternalWaveformBasic(unsigned long vi, double frequency, long waveform);"
+
+[agpsgmxg_ConfigureAM2InternalWaveformBasic]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureAM2InternalWaveformBasic(unsigned long vi, double frequency, long waveform);"
+
+[agpsgmxg_ConfigureAMInternalWaveformAdvanced]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureAMInternalWaveformAdvanced(unsigned long vi, long noiseType, long rampSlope, double alternateFreqency, double alternateFrequencyPercent, double sweepRate, long sweepTrigger);"
+
+[agpsgmxg_ConfigureAM2InternalWaveformAdvanced]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureAM2InternalWaveformAdvanced(unsigned long vi, long noiseType, long rampSlope, double alternateFreqency, double alternateFrequencyPercent, double sweepRate, long sweepTrigger);"
+
+[agpsgmxg_ConfigureAMMode]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureAMMode(unsigned long vi, long AMMode);"
+
+[agpsgmxg_ConfigureAMDepthCoupling]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureAMDepthCoupling(unsigned long vi, unsigned short enabled);"
+
+[agpsgmxg_ConfigureWidebandAM]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureWidebandAM(unsigned long vi, unsigned short wideBandEnabled, double wideBandSensitivity);"
+
+[agpsgmxg_ConfigureAMSweepTrigger]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureAMSweepTrigger(unsigned long vi, const char *channelName, long internalSource, long externalSource, long slope);"
+
+[agpsgmxg_ConfigureAMInternalSweep]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureAMInternalSweep(unsigned long vi, const char *channelName, long waveform, long shape, long ramp, double startFrequency, double stopFrequency, double rate, unsigned short rateCouplingEnabled);"
+
+[agpsgmxg_ConfigureAMInternalPOffset]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureAMInternalPOffset(unsigned long vi, const char *channelName, long internalSource, double phaseOffset);"
+
+[agpsgmxg_ConfigureAMDFGeneral]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureAMDFGeneral(unsigned long vi, const char *channelName, double amplitudePercent, double phaseOffset);"
+
+[agpsgmxg_ConfigureAMDFSingleTone]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureAMDFSingleTone(unsigned long vi, const char *channelName, long tone, double frequency, long ramp, long waveform);"
+
+[agpsgmxg_ConfigureFMEnabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFMEnabled(unsigned long vi, unsigned short enabled);"
+
+[agpsgmxg_ConfigureFM2Enabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFM2Enabled(unsigned long vi, unsigned short enabled);"
+
+[agpsgmxg_ConfigureFMExternalCoupling]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFMExternalCoupling(unsigned long vi, long coupling);"
+
+[agpsgmxg_ConfigureFM2ExternalCoupling]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFM2ExternalCoupling(unsigned long vi, long coupling);"
+
+[agpsgmxg_ConfigureFMExternalImpedance]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFMExternalImpedance(unsigned long vi, long impedance);"
+
+[agpsgmxg_ConfigureFM2ExternalImpedance]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFM2ExternalImpedance(unsigned long vi, long impedance);"
+
+[agpsgmxg_ConfigureFM]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFM(unsigned long vi, const char *source, double deviation);"
+
+[agpsgmxg_ConfigureFM2]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFM2(unsigned long vi, const char *source, double deviation);"
+
+[agpsgmxg_ConfigureFMInternalWaveformBasic]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFMInternalWaveformBasic(unsigned long vi, double frequency, long waveform);"
+
+[agpsgmxg_ConfigureFM2InternalWaveformBasic]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFM2InternalWaveformBasic(unsigned long vi, double frequency, long waveform);"
+
+[agpsgmxg_ConfigureFMInternalWaveformAdvanced]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFMInternalWaveformAdvanced(unsigned long vi, long noiseType, long rampSlope, double alternateFreqency, double alternateFrequencyPercent, double sweepRate, long sweepTrigger);"
+
+[agpsgmxg_ConfigureFM2InternalWaveformAdvanced]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFM2InternalWaveformAdvanced(unsigned long vi, long noiseType, long rampSlope, double alternateFreqency, double alternateFrequencyPercent, double sweepRate, long sweepTrigger);"
+
+[agpsgmxg_ConfigureFMDeviationCoupling]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFMDeviationCoupling(unsigned long vi, unsigned short enabled);"
+
+[agpsgmxg_ConfigureFMSweepTrigger]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFMSweepTrigger(unsigned long vi, const char *channelName, long internalSource, long externalSource, long slope);"
+
+[agpsgmxg_ConfigureFMInternalSweep]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFMInternalSweep(unsigned long vi, const char *channelName, long waveform, long shape, long ramp, double startFrequency, double stopFrequency, double rate, unsigned short rateCouplingEnabled);"
+
+[agpsgmxg_ConfigureFMInternalPOffset]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFMInternalPOffset(unsigned long vi, const char *channelName, long internalSource, double phaseOffset);"
+
+[agpsgmxg_ConfigureFMDFGeneral]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFMDFGeneral(unsigned long vi, const char *channelName, double amplitudePercent, double phaseOffset);"
+
+[agpsgmxg_ConfigureFMDFSingleTone]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFMDFSingleTone(unsigned long vi, const char *channelName, long tone, double frequency, long ramp, long waveform);"
+
+[agpsgmxg_ConfigurePMEnabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePMEnabled(unsigned long vi, unsigned short enabled);"
+
+[agpsgmxg_ConfigurePM2Enabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePM2Enabled(unsigned long vi, unsigned short enabled);"
+
+[agpsgmxg_ConfigurePMExternalCoupling]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePMExternalCoupling(unsigned long vi, long coupling);"
+
+[agpsgmxg_ConfigurePM2ExternalCoupling]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePM2ExternalCoupling(unsigned long vi, long coupling);"
+
+[agpsgmxg_ConfigurePMExternalImpedance]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePMExternalImpedance(unsigned long vi, long impedance);"
+
+[agpsgmxg_ConfigurePM2ExternalImpedance]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePM2ExternalImpedance(unsigned long vi, long impedance);"
+
+[agpsgmxg_ConfigurePM]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePM(unsigned long vi, const char *source, double deviation);"
+
+[agpsgmxg_ConfigurePM2]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePM2(unsigned long vi, const char *source, double deviation);"
+
+[agpsgmxg_ConfigurePMInternalWaveformBasic]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePMInternalWaveformBasic(unsigned long vi, double frequency, long waveform);"
+
+[agpsgmxg_ConfigurePM2InternalWaveformBasic]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePM2InternalWaveformBasic(unsigned long vi, double frequency, long waveform);"
+
+[agpsgmxg_ConfigurePMInternalWaveformAdvanced]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePMInternalWaveformAdvanced(unsigned long vi, long noiseType, long rampSlope, double alternateFreqency, double alternateFrequencyPercent, double sweepRate, long sweepTrigger);"
+
+[agpsgmxg_ConfigurePM2InternalWaveformAdvanced]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePM2InternalWaveformAdvanced(unsigned long vi, long noiseType, long rampSlope, double alternateFreqency, double alternateFrequencyPercent, double sweepRate, long sweepTrigger);"
+
+[agpsgmxg_ConfigurePMBandwidth]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePMBandwidth(unsigned long vi, long bandwidth);"
+
+[agpsgmxg_ConfigurePM2Bandwidth]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePM2Bandwidth(unsigned long vi, long bandwidth);"
+
+[agpsgmxg_ConfigurePMDeviationCoupling]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePMDeviationCoupling(unsigned long vi, unsigned short enabled);"
+
+[agpsgmxg_ConfigurePMInternalRamp]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePMInternalRamp(unsigned long vi, const char *channelName, long internalSource, long ramp);"
+
+[agpsgmxg_ConfigurePMSweepTrigger]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePMSweepTrigger(unsigned long vi, const char *channelName, long internalTrigSource, long externalTrigSource, long slope);"
+
+[agpsgmxg_ConfigurePMInternalSweep]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePMInternalSweep(unsigned long vi, const char *channelName, long waveform, long shape, long ramp, double startFrequency, double stopFrequency, double rate, unsigned short rateCouplingEnabled);"
+
+[agpsgmxg_ConfigurePMInternalPOffset]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePMInternalPOffset(unsigned long vi, const char *channelName, long internalSource, double phaseOffset);"
+
+[agpsgmxg_ConfigurePMDFGeneral]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePMDFGeneral(unsigned long vi, const char *channelName, double amplitudePercent, double phaseOffset);"
+
+[agpsgmxg_ConfigurePMDFSingleTone]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePMDFSingleTone(unsigned long vi, const char *channelName, long tone, double frequency, long ramp, long waveform);"
+
+[agpsgmxg_GetAnalogModulationSourceName]
+Class="Function"
+Prototype="long agpsgmxg_GetAnalogModulationSourceName(unsigned long vi, long index, long nameBufferSize, char *name);"
+
+[agpsgmxg_ConfigurePulseModulationEnabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePulseModulationEnabled(unsigned long vi, unsigned short enabled);"
+
+[agpsgmxg_ConfigurePulseModulationSource]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePulseModulationSource(unsigned long vi, long source);"
+
+[agpsgmxg_ConfigurePulseModulationExternalPolarity]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePulseModulationExternalPolarity(unsigned long vi, long polarity);"
+
+[agpsgmxg_GetLFGeneratorName]
+Class="Function"
+Prototype="long agpsgmxg_GetLFGeneratorName(unsigned long vi, long index, long nameBufferSize, char *name);"
+
+[agpsgmxg_SetActiveLFGenerator]
+Class="Function"
+Prototype="long agpsgmxg_SetActiveLFGenerator(unsigned long vi, const char *activeLFGenerator);"
+
+[agpsgmxg_ConfigureLFGenerator]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureLFGenerator(unsigned long vi, double frequency, long waveform);"
+
+[agpsgmxg_ConfigureLFGeneratorAdvanced]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureLFGeneratorAdvanced(unsigned long vi, long noiseType, long rampSlope, double alternateFreqency, double alternateFrequencyPercent, double sweepRate, long sweepTrigger);"
+
+[agpsgmxg_ConfigureLFSweepTrigger]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureLFSweepTrigger(unsigned long vi, long internalSource, long externalSource, long slope);"
+
+[agpsgmxg_ConfigureLFInternalSweep]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureLFInternalSweep(unsigned long vi, long waveform, long ramp, long shape, double rate, double startFrequency, double stopFrequency, unsigned short rateCouplingEnabled);"
+
+[agpsgmxg_ConfigureLFInternalPOffset]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureLFInternalPOffset(unsigned long vi, long fgenSource, double phaseOffset);"
+
+[agpsgmxg_ConfigureLFInternalPWidth]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureLFInternalPWidth(unsigned long vi, long fgenSource, double pulseWidth);"
+
+[agpsgmxg_ConfigureLFOutput]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureLFOutput(unsigned long vi, long source, double offset, double loadImpedance);"
+
+[agpsgmxg_ConfigureLFDFGeneral]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureLFDFGeneral(unsigned long vi, double amplitudePercent, double phaseOffset);"
+
+[agpsgmxg_ConfigureLFDFSingleTone]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureLFDFSingleTone(unsigned long vi, long tone, double frequency, long ramp, long waveform);"
+
+[agpsgmxg_ConfigureLFGeneratorOutput]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureLFGeneratorOutput(unsigned long vi, double amplitude, unsigned short enabled);"
+
+[agpsgmxg_ConfigurePulseInternalTrigger]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePulseInternalTrigger(unsigned long vi, double period);"
+
+[agpsgmxg_ConfigurePulse]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePulse(unsigned long vi, long triggerSource, double pulseWidth, unsigned short gatingEnabled);"
+
+[agpsgmxg_ConfigurePulseInternalWaveform]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePulseInternalWaveform(unsigned long vi, double frequency, long waveform, double delay);"
+
+[agpsgmxg_ConfigurePulseAdoubletWaveform]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePulseAdoubletWaveform(unsigned long vi, double pulsedelay, double pulseWidth);"
+
+[agpsgmxg_SelectActiveSource]
+Class="Function"
+Prototype="long agpsgmxg_SelectActiveSource(unsigned long vi, long internalSource, long externalSource, long functionGeneratorSource);"
+
+[agpsgmxg_ConfigureSweep]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureSweep(unsigned long vi, long mode, long triggerSource);"
+
+[agpsgmxg_ConfigureTimerTrigger]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureTimerTrigger(unsigned long vi, double timerTriggerPeriod);"
+
+[agpsgmxg_ConfigureContinousSweepEnabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureContinousSweepEnabled(unsigned long vi, unsigned short continuousSweepEnabled);"
+
+[agpsgmxg_ConfigureSweepDirection]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureSweepDirection(unsigned long vi, long direction);"
+
+[agpsgmxg_InitiateSingleSweep]
+Class="Function"
+Prototype="long agpsgmxg_InitiateSingleSweep(unsigned long vi);"
+
+[agpsgmxg_ConfigureFrequencySweepStartStop]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFrequencySweepStartStop(unsigned long vi, double start, double stop);"
+
+[agpsgmxg_ConfigureFrequencySweepCenterSpan]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFrequencySweepCenterSpan(unsigned long vi, double center, double span);"
+
+[agpsgmxg_ConfigureFrequencySweepTime]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFrequencySweepTime(unsigned long vi, double time);"
+
+[agpsgmxg_ConfigurePowerSweepStartStop]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePowerSweepStartStop(unsigned long vi, double start, double stop);"
+
+[agpsgmxg_ConfigurePowerSweepTime]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePowerSweepTime(unsigned long vi, double time);"
+
+[agpsgmxg_ConfigureFrequencyStepStartStop]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFrequencyStepStartStop(unsigned long vi, double start, double stop, long scaling, double stepSize);"
+
+[agpsgmxg_ConfigureFrequencyStepDwell]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureFrequencyStepDwell(unsigned long vi, unsigned short singleEnabled, double dwell);"
+
+[agpsgmxg_ResetFrequencyStep]
+Class="Function"
+Prototype="long agpsgmxg_ResetFrequencyStep(unsigned long vi);"
+
+[agpsgmxg_ConfigurePowerStepStartStop]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePowerStepStartStop(unsigned long vi, double start, double stop, double stepSize);"
+
+[agpsgmxg_ConfigurePowerStepDwell]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePowerStepDwell(unsigned long vi, unsigned short singleEnabled, double dwell);"
+
+[agpsgmxg_ResetPowerStep]
+Class="Function"
+Prototype="long agpsgmxg_ResetPowerStep(unsigned long vi);"
+
+[agpsgmxg_CreateFrequencyList]
+Class="Function"
+Prototype="long agpsgmxg_CreateFrequencyList(unsigned long vi, const char *name, long length, double *frequency);"
+
+[agpsgmxg_CreatePowerList]
+Class="Function"
+Prototype="long agpsgmxg_CreatePowerList(unsigned long vi, const char *name, long length, double *power);"
+
+[agpsgmxg_CreateDwellList]
+Class="Function"
+Prototype="long agpsgmxg_CreateDwellList(unsigned long vi, const char *name, long length, double *dwell);"
+
+[agpsgmxg_CreateFrequencyPowerList]
+Class="Function"
+Prototype="long agpsgmxg_CreateFrequencyPowerList(unsigned long vi, const char *name, long length, double *frequency, double *power);"
+
+[agpsgmxg_SelectList]
+Class="Function"
+Prototype="long agpsgmxg_SelectList(unsigned long vi, const char *name);"
+
+[agpsgmxg_ClearAllLists]
+Class="Function"
+Prototype="long agpsgmxg_ClearAllLists(unsigned long vi);"
+
+[agpsgmxg_ConfigureListDwell]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureListDwell(unsigned long vi, unsigned short singleStep, double dwell);"
+
+[agpsgmxg_ResetList]
+Class="Function"
+Prototype="long agpsgmxg_ResetList(unsigned long vi);"
+
+[agpsgmxg_ConfigureListTrigger]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureListTrigger(unsigned long vi, long internalSource, long externalSource, long slope);"
+
+[agpsgmxg_ConfigureALC]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureALC(unsigned long vi, long source, double bandwidth);"
+
+[agpsgmxg_ConfigureALCExternalCoupling]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureALCExternalCoupling(unsigned long vi, double externalCoupling);"
+
+[agpsgmxg_ConfigureALCLevel]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureALCLevel(unsigned long vi, double ALCLevel);"
+
+[agpsgmxg_ConfigureALCSearch]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureALCSearch(unsigned long vi, unsigned short searchEnabled, long searchReference);"
+
+[agpsgmxg_ConfigureALCSearchSpan]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureALCSearchSpan(unsigned long vi, unsigned short spanEnabled, long spanType, double spanStart, double spanStop);"
+
+[agpsgmxg_DoALCPowerSearch]
+Class="Function"
+Prototype="long agpsgmxg_DoALCPowerSearch(unsigned long vi);"
+
+[agpsgmxg_ConfigureReferenceOscillator]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureReferenceOscillator(unsigned long vi, long source, double frequency);"
+
+[agpsgmxg_ConfigureReferenceOscillatorBandwidth]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureReferenceOscillatorBandwidth(unsigned long vi, double internalBandwidth, double externalBandwidth);"
+
+[agpsgmxg_ConfigureReferenceOscillatorBBGFreq]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureReferenceOscillatorBBGFreq(unsigned long vi, double bbgFrequency);"
+
+[agpsgmxg_ConfigureVMTrigger]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureVMTrigger(unsigned long vi, long continuous, long source, long externalSource, double externalDelay, long externalPolarity);"
+
+[agpsgmxg_ConfigureVMPhaseNoise]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureVMPhaseNoise(unsigned long vi, unsigned short enabled, double lmid, double startFreq, double stopFreq);"
+
+[agpsgmxg_ConfigureVMAWGNGeneral]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureVMAWGNGeneral(unsigned long vi, unsigned short enabled, double bandwidth, long powerControl, double powerLevel, long mux);"
+
+[agpsgmxg_ConfigureVMAWGNSNR]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureVMAWGNSNR(unsigned long vi, long snrFormat, double signalNoiseRatio, double ebnoRatio, double iBandwidth, double signalBitRate);"
+
+[agpsgmxg_ConfigureVMAUX]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureVMAUX(unsigned long vi, long operatingMode, long inputStrobeMode, long inputStrobeSlope, long outputStrobeSlope);"
+
+[agpsgmxg_SendSoftwareTrigger]
+Class="Function"
+Prototype="long agpsgmxg_SendSoftwareTrigger(unsigned long vi);"
+
+[agpsgmxg_ConfigureIQEnabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureIQEnabled(unsigned long vi, unsigned short enabled);"
+
+[agpsgmxg_ConfigureIQ]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureIQ(unsigned long vi, long source, unsigned short swapEnabled);"
+
+[agpsgmxg_CalibrateIQ]
+Class="Function"
+Prototype="long agpsgmxg_CalibrateIQ(unsigned long vi);"
+
+[agpsgmxg_CalibrateIQDC]
+Class="Function"
+Prototype="long agpsgmxg_CalibrateIQDC(unsigned long vi);"
+
+[agpsgmxg_CalibrateIQRange]
+Class="Function"
+Prototype="long agpsgmxg_CalibrateIQRange(unsigned long vi, double startFrequency, double stopFrequency);"
+
+[agpsgmxg_DefaultCalibrateIQ]
+Class="Function"
+Prototype="long agpsgmxg_DefaultCalibrateIQ(unsigned long vi);"
+
+[agpsgmxg_ConfigureIQExternal]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureIQExternal(unsigned long vi, double atten, double attenVolt, double gain, long polarity);"
+
+[agpsgmxg_ConfigureIQInternalCorrection]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureIQInternalCorrection(unsigned long vi, unsigned short enabled, long optimization, long correction);"
+
+[agpsgmxg_ConfigureIQAdvanced]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureIQAdvanced(unsigned long vi, double Delay, double SummingRatio);"
+
+[agpsgmxg_ConfigureIQImpairmentEnabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureIQImpairmentEnabled(unsigned long vi, unsigned short enabled);"
+
+[agpsgmxg_ConfigureIQImpairment]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureIQImpairment(unsigned long vi, double Ioffset, double Qoffset, double ratio, double skew);"
+
+[agpsgmxg_ConfigureIQInputSkew]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureIQInputSkew(unsigned long vi, double inputSkew);"
+
+[agpsgmxg_ConfigureIQExternalImpairment]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureIQExternalImpairment(unsigned long vi, double commonOffset, double Ioffset, double Qoffset, double differentialIOffset, double differentialQOffset);"
+
+[agpsgmxg_ConfigureArbGeneratorEnabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArbGeneratorEnabled(unsigned long vi, unsigned short arbGeneratorEnabled);"
+
+[agpsgmxg_ConfigureArb]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArb(unsigned long vi, double clockFrequency, double filterFrequency);"
+
+[agpsgmxg_WriteArbWaveform]
+Class="Function"
+Prototype="long agpsgmxg_WriteArbWaveform(unsigned long vi, const char *name, long numberOfSamples, double *dataI, double *dataQ, unsigned short moreDataPending);"
+
+[agpsgmxg_SelectArbWaveform]
+Class="Function"
+Prototype="long agpsgmxg_SelectArbWaveform(unsigned long vi, const char *name);"
+
+[agpsgmxg_ClearAllArbWaveforms]
+Class="Function"
+Prototype="long agpsgmxg_ClearAllArbWaveforms(unsigned long vi);"
+
+[agpsgmxg_QueryArbWaveformCapabilities]
+Class="Function"
+Prototype="long agpsgmxg_QueryArbWaveformCapabilities(unsigned long vi, long *maxNumberWaveforms, long *waveformQuantum, long *minWaveformSize, long *maxWaveformSize);"
+
+[agpsgmxg_ConfigureArbBasebandFrequencyOffset]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArbBasebandFrequencyOffset(unsigned long vi, double frequencyOffset);"
+
+[agpsgmxg_ConfigureArbRuntimeScaling]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArbRuntimeScaling(unsigned long vi, double runtimeScaling);"
+
+[agpsgmxg_ConfigureArbReference]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArbReference(unsigned long vi, long referenceSource, double externalFrequency);"
+
+[agpsgmxg_ConfigureArbTriggerSource]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArbTriggerSource(unsigned long vi, long source);"
+
+[agpsgmxg_ConfigureArbExternalTriggerSlope]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArbExternalTriggerSlope(unsigned long vi, long slope);"
+
+[agpsgmxg_ConfigureArbExternalTrigger]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArbExternalTrigger(unsigned long vi, long triggerSource, unsigned short delayEnabled, double triggerDelay);"
+
+[agpsgmxg_ConfigureArbTriggerType]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArbTriggerType(unsigned long vi, long triggerType, long continuousMode, long retriggerMode, long segmentAdvanceMode, long gatePolarity);"
+
+[agpsgmxg_ConfigureArbNoise]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArbNoise(unsigned long vi, unsigned short noiseEnabled, double noiseBandwidth, double carrierBandwidth, double carrierNoiseRatio);"
+
+[agpsgmxg_ConfigureArbPhaseNoise]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArbPhaseNoise(unsigned long vi, unsigned short phaseNoiseEnabled, double amplitude, double startFrequency, double stopFrequency);"
+
+[agpsgmxg_ConfigureArbIQSignals]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArbIQSignals(unsigned long vi, unsigned short autoAttenuation, double attenuationLevel, unsigned short autoFilter, double externalFilter);"
+
+[agpsgmxg_ConfigureArbMarkerDestination]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArbMarkerDestination(unsigned long vi, long amplitude, long pulse, long ALCHold);"
+
+[agpsgmxg_ConfigureArbMarkerPolarity]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArbMarkerPolarity(unsigned long vi, long activeMarker, long markerPolarity);"
+
+[agpsgmxg_ConfigureDualModulationEnabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDualModulationEnabled(unsigned long vi, unsigned short dualModulationEnabled);"
+
+[agpsgmxg_ConfigureDualModulation]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDualModulation(unsigned long vi, double clockFrequency, double filterFrequency);"
+
+[agpsgmxg_ConfigureDualModulationBasebandFrequencyOffset]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDualModulationBasebandFrequencyOffset(unsigned long vi, double frequencyOffset);"
+
+[agpsgmxg_ConfigureDualModulationReference]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDualModulationReference(unsigned long vi, long referenceSource, double externalFrequency);"
+
+[agpsgmxg_ConfigureDualModulationAskDepth]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDualModulationAskDepth(unsigned long vi, double askDepth);"
+
+[agpsgmxg_ConfigureDualModulationFilter]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDualModulationFilter(unsigned long vi, char *filterType, double filterBBT, double filterAlpha, long filterChannel);"
+
+[agpsgmxg_ConfigureDualModulationTriggerSource]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDualModulationTriggerSource(unsigned long vi, long source);"
+
+[agpsgmxg_ConfigureDualModulationExternalTrigger]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDualModulationExternalTrigger(unsigned long vi, long triggerSource, long triggerSlope, unsigned short delayEnabled, double triggerDelay);"
+
+[agpsgmxg_ConfigureDualModulationTriggerType]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDualModulationTriggerType(unsigned long vi, long triggerType, long continuousMode, long retriggerMode, long gatePolarity);"
+
+[agpsgmxg_ConfigureDualModulationNoise]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDualModulationNoise(unsigned long vi, unsigned short noiseEnabled, double noiseBandwidth, double carrierBandwidth, double carrierNoiseRatio);"
+
+[agpsgmxg_ConfigureDualModulationPhaseNoise]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDualModulationPhaseNoise(unsigned long vi, unsigned short phaseNoiseEnabled, double amplitude, double startFrequency, double stopFrequency);"
+
+[agpsgmxg_ConfigureDualModulationIQSignals]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDualModulationIQSignals(unsigned long vi, unsigned short autoAttenuation, double attenuationLevel, unsigned short autoFilter, double externalFilter);"
+
+[agpsgmxg_ConfigureDualModulationMarkerDestination]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDualModulationMarkerDestination(unsigned long vi, long pulse, long ALCHold);"
+
+[agpsgmxg_ConfigureDualModulationMarkerPolarity]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureDualModulationMarkerPolarity(unsigned long vi, long activeMarker, long markerPolarity);"
+
+[agpsgmxg_ConfigureTwoToneGeneratorEnabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureTwoToneGeneratorEnabled(unsigned long vi, unsigned short twoToneEnabled);"
+
+[agpsgmxg_ConfigureTwoTone]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureTwoTone(unsigned long vi, double clockFrequency, double filterFrequency);"
+
+[agpsgmxg_ConfigureTwoToneBasebandFrequencyOffset]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureTwoToneBasebandFrequencyOffset(unsigned long vi, double frequencyOffset);"
+
+[agpsgmxg_ConfigureTwoToneReference]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureTwoToneReference(unsigned long vi, long referenceSource, double externalFrequency);"
+
+[agpsgmxg_ConfigureTwoToneWaveform]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureTwoToneWaveform(unsigned long vi, long alignment, double frequencySpacing);"
+
+[agpsgmxg_ApplyTwoToneSettings]
+Class="Function"
+Prototype="long agpsgmxg_ApplyTwoToneSettings(unsigned long vi);"
+
+[agpsgmxg_ConfigureTwoToneNoise]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureTwoToneNoise(unsigned long vi, unsigned short noiseEnabled, double noiseBandwidth, double carrierBandwidth, double carrierNoiseRatio);"
+
+[agpsgmxg_ConfigureTwoTonePhaseNoise]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureTwoTonePhaseNoise(unsigned long vi, unsigned short phaseNoiseEnabled, double amplitude, double startFrequency, double stopFrequency);"
+
+[agpsgmxg_ConfigureTwoToneIQSignals]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureTwoToneIQSignals(unsigned long vi, unsigned short autoAttenuation, double attenuationLevel, unsigned short autoFilter, double externalFilter);"
+
+[agpsgmxg_ConfigureTwoToneMarkerDestination]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureTwoToneMarkerDestination(unsigned long vi, long pulse, long ALCHold);"
+
+[agpsgmxg_ConfigureTwoToneMarkerPolarity]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureTwoToneMarkerPolarity(unsigned long vi, long activeMarker, long markerPolarity);"
+
+[agpsgmxg_ConfigureMultiToneGeneratorEnabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureMultiToneGeneratorEnabled(unsigned long vi, unsigned short multiToneEnabled);"
+
+[agpsgmxg_ConfigureMultiTone]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureMultiTone(unsigned long vi, double clockFrequency, double filterFrequency);"
+
+[agpsgmxg_ConfigureMultiToneBasebandFrequencyOffset]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureMultiToneBasebandFrequencyOffset(unsigned long vi, double frequencyOffset);"
+
+[agpsgmxg_ConfigureMultiToneReference]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureMultiToneReference(unsigned long vi, long referenceSource, double externalFrequency);"
+
+[agpsgmxg_ConfigureMultiToneWaveform]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureMultiToneWaveform(unsigned long vi, long numberOfTones, long initializePhase, long randomSeed, long alignment, double frequencySpacing);"
+
+[agpsgmxg_ConfigureMultiToneNoise]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureMultiToneNoise(unsigned long vi, unsigned short noiseEnabled, double noiseBandwidth, double carrierBandwidth, double carrierNoiseRatio);"
+
+[agpsgmxg_ConfigureMultiTonePhaseNoise]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureMultiTonePhaseNoise(unsigned long vi, unsigned short phaseNoiseEnabled, double amplitude, double startFrequency, double stopFrequency);"
+
+[agpsgmxg_ConfigureMultiToneIQSignals]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureMultiToneIQSignals(unsigned long vi, unsigned short autoAttenuation, double attenuationLevel, unsigned short autoFilter, double externalFilter);"
+
+[agpsgmxg_ConfigureMultiToneMarkerDestination]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureMultiToneMarkerDestination(unsigned long vi, long pulse, long ALCHold);"
+
+[agpsgmxg_ConfigureMultiToneMarkerPolarity]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureMultiToneMarkerPolarity(unsigned long vi, long activeMarker, long markerPolarity);"
+
+[agpsgmxg_ConfigureWidebandModulationEnabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureWidebandModulationEnabled(unsigned long vi, unsigned short enabled);"
+
+[agpsgmxg_ConfigureWidebandIQImpairmentEnabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureWidebandIQImpairmentEnabled(unsigned long vi, unsigned short enabled);"
+
+[agpsgmxg_ConfigureWidebandIQImpairment]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureWidebandIQImpairment(unsigned long vi, double Ioffset, double Qoffset, double skew);"
+
+[agpsgmxg_ConfigureCustomModulationEnabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureCustomModulationEnabled(unsigned long vi, unsigned short customModulationEnabled);"
+
+[agpsgmxg_ConfigureCustomModulationReference]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureCustomModulationReference(unsigned long vi, long referenceSource, double externalFrequency);"
+
+[agpsgmxg_ConfigureCustomModulationDataClock]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureCustomModulationDataClock(unsigned long vi, long dataClockSource, long externalClockType);"
+
+[agpsgmxg_ConfigureCustomModulationIQScale]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureCustomModulationIQScale(unsigned long vi, double IQScale);"
+
+[agpsgmxg_ConfigureCustomModulationRate]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureCustomModulationRate(unsigned long vi, double bitRate, double symbolRate);"
+
+[agpsgmxg_ConfigureCustomModulationFilter]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureCustomModulationFilter(unsigned long vi, char *filterType, double filterBBT, double filterAlpha, long filterChannel);"
+
+[agpsgmxg_ConfigureCustomModulationBurstShape]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureCustomModulationBurstShape(unsigned long vi, char *burstShapeType, double riseTime, double riseDelay, double fallTime, double fallDelay);"
+
+[agpsgmxg_ConfigureCustomModulationTriggerSource]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureCustomModulationTriggerSource(unsigned long vi, long source);"
+
+[agpsgmxg_ConfigureCustomModulationExternalTrigger]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureCustomModulationExternalTrigger(unsigned long vi, long triggerSource, long triggerSlope, unsigned short delayEnabled, long triggerDelay);"
+
+[agpsgmxg_ConfigureCustomModulationTriggerType]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureCustomModulationTriggerType(unsigned long vi, long triggerType, long continuousMode, long gatePolarity);"
+
+[agpsgmxg_ConfigureArbAwgnGeneratorEnabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArbAwgnGeneratorEnabled(unsigned long vi, unsigned short arbGeneratorEnabled);"
+
+[agpsgmxg_ConfigureArbAwgn]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArbAwgn(unsigned long vi, double clockFrequency, double filterFrequency);"
+
+[agpsgmxg_ConfigureArbAwgnReference]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArbAwgnReference(unsigned long vi, long referenceSource, double externalFrequency);"
+
+[agpsgmxg_ConfigureArbAwgnWaveform]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArbAwgnWaveform(unsigned long vi, double bandwidth, long waveformLength, long noiseSeedType);"
+
+[agpsgmxg_ConfigureArbAwgnIQSignals]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArbAwgnIQSignals(unsigned long vi, unsigned short autoAttenuation, double attenuationLevel, unsigned short autoFilter, double externalFilter);"
+
+[agpsgmxg_ConfigureArbAwgnMarkerDestination]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArbAwgnMarkerDestination(unsigned long vi, long amplitude, long pulse, long ALCHold);"
+
+[agpsgmxg_ConfigureArbAwgnMarkerPolarity]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureArbAwgnMarkerPolarity(unsigned long vi, long activeMarker, long markerPolarity);"
+
+[agpsgmxg_ConfigureRealTimeAwgn]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureRealTimeAwgn(unsigned long vi, unsigned short awgnEnabled, double bandwidth, unsigned short autoAttenuation, double attenuationLevel);"
+
+[agpsgmxg_ConfigureRealTimePhaseNoise]
+Class="Function"
+Prototype="long agpsgmxg_ConfigureRealTimePhaseNoise(unsigned long vi, unsigned short phaseNoiseEnabled, double amplitude, double startFrequency, double stopFrequency);"
+
+[agpsgmxg_ConfigurePowerAlternate]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePowerAlternate(unsigned long vi, double amplitude, long triggerSource);"
+
+[agpsgmxg_ConfigurePowerAlternateEnabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePowerAlternateEnabled(unsigned long vi, unsigned short enabled);"
+
+[agpsgmxg_ConfigurePowerExtALCHold]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePowerExtALCHold(unsigned long vi, long source);"
+
+[agpsgmxg_ConfigurePowerExtALCHoldEnabled]
+Class="Function"
+Prototype="long agpsgmxg_ConfigurePowerExtALCHoldEnabled(unsigned long vi, unsigned short enabled);"
+
+[agpsgmxg_GetAttributeViInt32]
+Class="Function"
+Prototype="long agpsgmxg_GetAttributeViInt32(unsigned long vi, const char *channelName, unsigned long attributeId, long *value);"
+
+[agpsgmxg_GetAttributeViReal64]
+Class="Function"
+Prototype="long agpsgmxg_GetAttributeViReal64(unsigned long vi, const char *channelName, unsigned long attributeId, double *value);"
+
+[agpsgmxg_GetAttributeViString]
+Class="Function"
+Prototype="long agpsgmxg_GetAttributeViString(unsigned long vi, const char *channelName, unsigned long attributeId, long bufSize, char *value);"
+
+[agpsgmxg_GetAttributeViBoolean]
+Class="Function"
+Prototype="long agpsgmxg_GetAttributeViBoolean(unsigned long vi, const char *channelName, unsigned long attributeId, unsigned short *value);"
+
+[agpsgmxg_GetAttributeViSession]
+Class="Function"
+Prototype="long agpsgmxg_GetAttributeViSession(unsigned long vi, const char *channelName, unsigned long attributeId, unsigned long *value);"
+
+[agpsgmxg_SetAttributeViInt32]
+Class="Function"
+Prototype="long agpsgmxg_SetAttributeViInt32(unsigned long vi, const char *channelName, unsigned long attributeId, long value);"
+
+[agpsgmxg_SetAttributeViReal64]
+Class="Function"
+Prototype="long agpsgmxg_SetAttributeViReal64(unsigned long vi, const char *channelName, unsigned long attributeId, double value);"
+
+[agpsgmxg_SetAttributeViString]
+Class="Function"
+Prototype="long agpsgmxg_SetAttributeViString(unsigned long vi, const char *channelName, unsigned long attributeId, const char *value);"
+
+[agpsgmxg_SetAttributeViBoolean]
+Class="Function"
+Prototype="long agpsgmxg_SetAttributeViBoolean(unsigned long vi, const char *channelName, unsigned long attributeId, unsigned short value);"
+
+[agpsgmxg_SetAttributeViSession]
+Class="Function"
+Prototype="long agpsgmxg_SetAttributeViSession(unsigned long vi, const char *channelName, unsigned long attributeId, unsigned long value);"
+
+[agpsgmxg_CheckAttributeViInt32]
+Class="Function"
+Prototype="long agpsgmxg_CheckAttributeViInt32(unsigned long vi, const char *channelName, unsigned long attributeId, long value);"
+
+[agpsgmxg_CheckAttributeViReal64]
+Class="Function"
+Prototype="long agpsgmxg_CheckAttributeViReal64(unsigned long vi, const char *channelName, unsigned long attributeId, double value);"
+
+[agpsgmxg_CheckAttributeViString]
+Class="Function"
+Prototype="long agpsgmxg_CheckAttributeViString(unsigned long vi, const char *channelName, unsigned long attributeId, const char *value);"
+
+[agpsgmxg_CheckAttributeViBoolean]
+Class="Function"
+Prototype="long agpsgmxg_CheckAttributeViBoolean(unsigned long vi, const char *channelName, unsigned long attributeId, unsigned short value);"
+
+[agpsgmxg_CheckAttributeViSession]
+Class="Function"
+Prototype="long agpsgmxg_CheckAttributeViSession(unsigned long vi, const char *channelName, unsigned long attributeId, unsigned long value);"
+
+[agpsgmxg_WriteInstrData]
+Class="Function"
+Prototype="long agpsgmxg_WriteInstrData(unsigned long vi, const char *writeBuffer);"
+
+[agpsgmxg_ReadInstrData]
+Class="Function"
+Prototype="long agpsgmxg_ReadInstrData(unsigned long vi, long numBytes, char *rdBuf, long *bytesRead);"
+

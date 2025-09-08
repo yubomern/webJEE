@@ -1,0 +1,10 @@
+
+soc1 login: root
+root
+quantenna # delete_pd_power_cal 0
+delete_pd_power_cal 0
+quantenna # delete_dciq_cal_bootcfg 0
+delete_dciq_cal_bootcfg 0
+quantenna # echo "delete rf2_rc_calib.cal" > /proc/bootcfg/env
+echo "delete rf2_rc_calib.cal" > /proc/bootcfg/env
+quantenna # 

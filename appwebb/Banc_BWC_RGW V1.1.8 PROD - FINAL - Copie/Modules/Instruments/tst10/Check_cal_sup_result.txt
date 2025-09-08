@@ -1,0 +1,12 @@
+
+soc1 login: root
+root
+quantenna # delete_dciq_cal_bootcfg
+delete_dciq_cal_bootcfg
+band selection missing: deleting all (5G & 2G) dci_iq cal files
+quantenna # delete_pd_power_cal
+delete_pd_power_cal
+band selection missing: deleting all (5G & 2G) pdet cal files
+quantenna # delete_rccal_bootcfg
+delete_rccal_bootcfg
+quantenna # 

@@ -1,0 +1,16 @@
+[Telnet_CONF_EcrirePortByte]
+Class="Function"
+Prototype="int Telnet_CONF_EcrirePortByte(int hdlSession, int ecrire, short *errorOccurred, long *errorCode, char *errorMsg) __declspec(dllexport);"
+
+[Telnet_CONF_HEXAenASCII]
+Class="Function"
+Prototype="int Telnet_CONF_HEXAenASCII(char *pcChaineHEXA, int iTailleChaineHEXA, char *pcChaineASCII, short *errorOccurred, long *errorCode, char *errorMsg) __declspec(dllexport);"
+
+[Telnet_CONF_ASCIIenHEXA]
+Class="Function"
+Prototype="int Telnet_CONF_ASCIIenHEXA(char *pcChaineASCII, int iTailleChaineASCII, char *pcChaineHEXA, short *errorOccurred, long *errorCode, char *errorMsg) __declspec(dllexport);"
+
+[Telnet_CONF_EcrirePort]
+Class="Function"
+Prototype="int Telnet_CONF_EcrirePort(int hdlSession, char *ecrire, unsigned long lngEcrire, short *errorOccurred, long *errorCode, char *errorMsg) __declspec(dllexport);"
+

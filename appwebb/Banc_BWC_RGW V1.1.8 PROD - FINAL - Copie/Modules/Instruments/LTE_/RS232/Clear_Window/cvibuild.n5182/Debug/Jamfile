@@ -1,0 +1,57 @@
+CCFLAGS = -g ;
+TargetFileVersion = "1.0.0.0" ;
+TargetProdVersion = "1.0.0.0" ;
+HDRS = 	"c:\\program files\\national instruments\\cvi2013\\include"
+	"C:\\Program Files\\National Instruments\\Shared\\CVI\\include"
+	"C:\\Documents and Settings\\All Users\\Application Data\\National Instruments\\CVI2013\\include"
+	"C:\\Documents and Settings\\All Users\\Application Data\\National Instruments\\CVI\\include"
+	"c:\\program files\\national instruments\\cvi2013\\include\\ansi"
+	"c:\\program files\\national instruments\\cvi2013\\include\\clang\\2.9"
+	"C:\\Program Files\\IVI Foundation\\IVI\\Include"
+	"C:\\Program Files\\IVI Foundation\\VISA\\winnt\\include"
+	"c:\\program files\\national instruments\\cvi2013\\sdk\\include"
+	"c:\\BCD\\Modules\\Instruments\\VSG_N5182_2\\Generator"
+	"C:\\Documents and Settings\\All Users\\Documents\\National Instruments\\TestStand 4.1.1\\AdapterSupport\\CVI"
+	"C:\\Program Files\\National Instruments\\TestStand 4.1.1\\API\\DLLInterfaces"
+	"C:\\Program Files\\National Instruments\\Shared\\CVI\\instr\\TestStand\\API"
+	"c:\\program files\\national instruments\\cvi2013\\toolslib\\activex\\word"
+	"c:\\program files\\national instruments\\cvi2013\\toolslib\\activex\\excel"
+	"c:\\program files\\national instruments\\cvi2013\\toolslib\\custctrl"
+	"c:\\program files\\national instruments\\cvi2013\\toolslib\\custctrl\\custsupp"
+	"c:\\program files\\national instruments\\cvi2013\\toolslib\\cvirtsup"
+	"c:\\program files\\national instruments\\cvi2013\\toolslib\\datasock"
+	"c:\\program files\\national instruments\\cvi2013\\toolslib\\daqUtil"
+	"c:\\program files\\national instruments\\cvi2013\\toolslib\\printing"
+	"c:\\program files\\national instruments\\cvi2013\\toolslib\\toolbox"
+	"c:\\program files\\national instruments\\cvi2013\\toolslib\\reportgen"
+	"c:\\program files\\national instruments\\cvi2013\\toolslib\\localui"
+	"c:\\program files\\national instruments\\cvi2013\\instr"
+	"C:\\Program Files\\National Instruments\\Shared\\CVI\\toolslib\\custctrl"
+	"C:\\Program Files\\National Instruments\\Shared\\CVI\\toolslib\\custctrl\\custsupp"
+	"C:\\Program Files\\National Instruments\\Shared\\CVI\\instr"
+	"C:\\Documents and Settings\\All Users\\Application Data\\National Instruments\\CVI2013\\instr"
+	"c:\\Program Files\\National Instruments\\CVI2013\\bin"
+	"c:\\Documents and Settings\\All Users\\Application Data\\National Instruments\\CVI2013\\bin"
+	"c:\\Program Files\\National Instruments\\Shared\\CVI\\Bin"
+	"c:\\BCD\\Modules\\Instruments\\VSG_N5182_2\\agpsgmxg"
+	;
+include Jamfile_instr ;
+Object "c:\\BCD\\Modules\\Instruments\\VSG_N5182_2\\Generator\\cvibuild.n5182\\Debug\\agpsgmxg.obj" : "c:\\BCD\\Modules\\Instruments\\VSG_N5182_2\\agpsgmxg\\agpsgmxg.c" ;
+PrjObjects += "c:\\BCD\\Modules\\Instruments\\VSG_N5182_2\\Generator\\cvibuild.n5182\\Debug\\agpsgmxg.obj" ;
+Object "c:\\BCD\\Modules\\Instruments\\VSG_N5182_2\\Generator\\cvibuild.n5182\\Debug\\generator.obj" : "c:\\BCD\\Modules\\Instruments\\VSG_N5182_2\\Generator\\generator.c" ;
+PrjObjects += "c:\\BCD\\Modules\\Instruments\\VSG_N5182_2\\Generator\\cvibuild.n5182\\Debug\\generator.obj" ;
+Object "gen.h.hdefs" : "c:\\BCD\\Modules\\Instruments\\VSG_N5182_2\\Generator\\gen.h" ;
+PreLinkInputs += resources.in.rc ;
+PreLinkInputs += $(PrjObjects) $(InstrObjects) ;
+PreLinkOutputs += resources.out.rc ;
+PreLinkOutputs += "n5182_dbg.dll.defs" ;
+PreLink $(PreLinkOutputs) : $(PreLinkInputs) ;
+Depends "n5182_dbg.dll" : "n5182_dbg.dll.defs" ;
+Object resources.res : resources.out.rc ;
+Depends resources.res : $(PreLinkOutputs) ;
+Depends resources.res resources.out.rc : $(PrjObjects) $(InstrObjects) ;
+Depends resources.res : "c:\\BCD\\Modules\\Instruments\\VSG_N5182_2\\Generator\\cvibuild.n5182\\Debug\\manifest.xml" ;
+MainFromObjects "n5182_dbg.dll" : $(PrjObjects) $(InstrObjects) ;
+Depends "n5182_dbg.dll" : link_options.txt ;
+Depends "n5182_dbg.dll" : resources.res ;
+Depends all : "n5182_dbg.dll" ;

@@ -1,0 +1,7 @@
+-inrc c:\BCD\Modules\Instruments\VSG_N5182_2\Generator\cvibuild.n5182\Debug\resources.in.rc
+-outrc c:\BCD\Modules\Instruments\VSG_N5182_2\Generator\cvibuild.n5182\Debug\resources.out.rc
+-inhdef c:\BCD\Modules\Instruments\VSG_N5182_2\Generator\cvibuild.n5182\Debug\gen.h.hdefs
+-outdef c:\BCD\Modules\Instruments\VSG_N5182_2\Generator\cvibuild.n5182\Debug\n5182_dbg.dll.defs
+-indefprot c:\BCD\Modules\Instruments\VSG_N5182_2\Generator\cvibuild.n5182\Debug\agpsgmxg.obj.cvidefprots
+-indefprot c:\BCD\Modules\Instruments\VSG_N5182_2\Generator\cvibuild.n5182\Debug\generator.obj.cvidefprots
+-dllName n5182_dbg.dll

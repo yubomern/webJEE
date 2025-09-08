@@ -1,0 +1,10 @@
+C:\Users\g702306\Desktop\webjee\appwebb\Apptest1\obj\Debug\Apptest1.csproj.AssemblyReference.cache
+C:\Users\g702306\Desktop\webjee\appwebb\Apptest1\obj\Debug\Apptest1.Form1.resources
+C:\Users\g702306\Desktop\webjee\appwebb\Apptest1\obj\Debug\Apptest1.Properties.Resources.resources
+C:\Users\g702306\Desktop\webjee\appwebb\Apptest1\obj\Debug\Apptest1.csproj.GenerateResource.cache
+C:\Users\g702306\Desktop\webjee\appwebb\Apptest1\obj\Debug\Apptest1.csproj.CoreCompileInputs.cache
+C:\Users\g702306\Desktop\webjee\appwebb\Apptest1\bin\Debug\Apptest1.exe.config
+C:\Users\g702306\Desktop\webjee\appwebb\Apptest1\bin\Debug\Apptest1.exe
+C:\Users\g702306\Desktop\webjee\appwebb\Apptest1\bin\Debug\Apptest1.pdb
+C:\Users\g702306\Desktop\webjee\appwebb\Apptest1\obj\Debug\Apptest1.exe
+C:\Users\g702306\Desktop\webjee\appwebb\Apptest1\obj\Debug\Apptest1.pdb

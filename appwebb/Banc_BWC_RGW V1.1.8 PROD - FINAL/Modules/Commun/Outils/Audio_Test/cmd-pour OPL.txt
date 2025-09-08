@@ -1,0 +1,2 @@
+o	Pour démarrer la mélodie : scos-audio -b mcu test
+o	Pour arrêter la mélodie : scos-audio -b mcu test

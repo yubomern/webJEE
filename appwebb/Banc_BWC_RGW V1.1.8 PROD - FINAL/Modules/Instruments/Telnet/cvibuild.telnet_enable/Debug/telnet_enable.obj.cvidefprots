@@ -1,0 +1,28 @@
+[DllMain]
+Class="Function"
+Prototype="int DllMain(struct HINSTANCE__ *hinstDLL, unsigned long fdwReason, void *lpvReserved);"
+
+[DllEntryPoint]
+Class="Function"
+Prototype="int DllEntryPoint(struct HINSTANCE__ *hinstDLL, unsigned long fdwReason, void *lpvReserved);"
+
+[Call_Telnet_Enable]
+Class="Function"
+Prototype="int Call_Telnet_Enable();"
+
+[WinMain]
+Class="Function"
+Prototype="int WinMain(struct HINSTANCE__ *hInstance, struct HINSTANCE__ *hPrevInstance, char *lpszCmdLine, int nCmdShow);"
+
+[ReadResponse_antenne]
+Class="Function"
+Prototype="void ReadResponse_antenne(char *bla);"
+
+[wait_reponse]
+Class="Function"
+Prototype="int wait_reponse(char *rep_attendue);"
+
+[Traitement_donnes]
+Class="Function"
+Prototype="void Traitement_donnes(char *donnes, int *mesure1, int *mesure2);"
+

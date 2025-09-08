@@ -1,0 +1,8 @@
+-inrc c:\BCUS\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Release\resources.in.rc
+-outrc c:\BCUS\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Release\resources.out.rc
+-inhdef c:\BCUS\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Release\Telnet_Def.h.hdefs
+-outdef c:\BCUS\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Release\Telnet.dll.defs
+-indefprot c:\BCUS\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Release\Telnet_Conf.obj.cvidefprots
+-indefprot c:\BCUS\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Release\Telnet_Main.obj.cvidefprots
+-indefprot c:\BCUS\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Release\Telnet_Meas.obj.cvidefprots
+-dllName Telnet.dll

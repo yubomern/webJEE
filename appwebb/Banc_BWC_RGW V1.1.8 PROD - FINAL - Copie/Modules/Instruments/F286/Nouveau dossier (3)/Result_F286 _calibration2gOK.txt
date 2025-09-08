@@ -1,0 +1,25 @@
+BCM947189 Broadband Router
+Login: admin
+ admin
+ Password: admin
+
+ > sh
+sh
+
+
+BusyBox v1.28.3 (2018-10-05 17:04:25 CEST) built-in shell (ash)
+
+# cd /var
+cd /var
+# tftp -g 192.168.1.10 -r calibration2gOK.txt
+tftp -g 192.168.1.10 -r calibration2gOK.txt
+# mfg-data-tool edit
+mfg-data-tool edit
+mount: mounting /dev/mtdblock11 on /tmp/foo/mfg.old failed: Device or resource busy
+# cp  calibration2gOK.txt /mnt/mfg/calibration2gOK.txt
+cp  calibration2gOK.txt /mnt/mfg/calibration2gOK.txt
+# ls -l /mnt/mfg
+ls -l /mnt/mfg
+-rw-r--r--    1 admin    root             0 Oct  5  2018 Permanent_Parameters_F286.txt
+-rw-r--r--    1 admin    root             0 Oct  5 15:05 calibration2gOK.txt
+# 

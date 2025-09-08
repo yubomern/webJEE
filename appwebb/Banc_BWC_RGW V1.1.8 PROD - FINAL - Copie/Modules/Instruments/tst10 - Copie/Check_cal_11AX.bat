@@ -1,0 +1,1 @@
+"C:\BWC_ATR\Modules\Instruments\TST10\TST10.exe" /r:"C:\BWC_ATR\Modules\Instruments\TST10\Check_cal_11AX.txt" /o:"C:\BWC_ATR\Modules\Instruments\TST10\Check_cal_11AX_result.txt" /m

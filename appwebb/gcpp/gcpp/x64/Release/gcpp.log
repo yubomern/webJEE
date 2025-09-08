@@ -1,0 +1,5 @@
+﻿  gcpp.cpp
+C:\Users\g702306\Desktop\webjee\appwebb\gcpp\gcpp.cpp(18,8): error C2371: 'Node' : redéfinition ; types de base différents
+      C:\Users\g702306\Desktop\webjee\appwebb\gcpp\gcpp.cpp(16,22):
+      voir la déclaration de 'Node'
+  

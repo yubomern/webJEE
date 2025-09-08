@@ -1,0 +1,304 @@
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 10:03:01
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 10:03:01
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 10:46:56
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 10:46:56
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 10:47:34
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 10:47:34
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 10:48:43
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 10:48:43
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 10:50:31
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 10:50:31
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 10:56:08
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 10:56:08
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 11:03:27
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 11:03:27
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 11:06:55
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 11:06:55
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 11:07:22
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 11:07:22
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 11:20:41
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 11:20:41
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 11:28:07
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 11:28:07
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 11:35:22
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 11:35:22
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 11:45:39
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 11:45:39
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 11:51:07
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 11:51:07
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 12:00:46
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 12:00:46
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 12:28:28
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 12:28:28
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 12:29:13
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 12:29:13
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 12:33:12
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 12:33:12
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 12:38:46
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/11/2013 12:38:46
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : function recuperation_sapme_adressesmac(text, text, text, character varying) does not exist
+Requete   : select * from recuperation_sapme_adressesmac(('253544147ASC011329700050003')::text,('253548012')::text,('E01')::text,(' ')::varchar)
+

@@ -1,0 +1,3 @@
+pip install arelle
+pip install flask
+curl -X POST -F "file=@path_to_your_xbrl_file.xbrl" http://127.0.0.1:5000/validate

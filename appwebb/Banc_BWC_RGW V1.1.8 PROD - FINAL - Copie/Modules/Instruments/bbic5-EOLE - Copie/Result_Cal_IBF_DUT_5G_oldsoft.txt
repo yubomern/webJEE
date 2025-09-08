@@ -1,0 +1,114 @@
+
+ === IMPORTANT ============================
+  Use 'passwd' to set your login password
+  this will disable telnet and enable SSH
+ ------------------------------------------
+
+
+BusyBox v1.22.1 (2018-11-08 14:42:01 CET) built-in shell (ash)
+Enter 'help' for a list of built-in commands.
+
+root@(none):/# cd /bin 
+cd /bin 
+root@(none):/bin# /bin/bcm_srom_write_cal_pavars_5g.sh 
+/bin/bcm_srom_write_cal_pavars_5g.sh 
+
+
+............................................................................DONE
+root@(none):/bin# /bin/bcm_srom_read_cal_pavars_5g.sh 
+/bin/bcm_srom_read_cal_pavars_5g.sh 
+name     offset  value
+pa5ga0_b0 624 624 0x1f2f
+pa5ga0_b1 632 0x1fdb
+pa5ga0_b2 640 0x20eb
+pa5ga0_b3 648 0x2013
+pa5ga0_b4 656 0x1d6f
+pa5ga1_b0 768 0x1fd9
+pa5ga1_b1 776 0x208e
+pa5ga1_b2 784 0x2179
+pa5ga1_b3 792 0x206d
+pa5ga1_b4 800 0x1da1
+pa5ga2_b0 912 0x1ec9
+pa5ga2_b1 920 0x1e9f
+pa5ga2_b2 928 0x1fe6
+pa5ga2_b3 936 0x1e52
+pa5ga2_b4 944 0x1c8c
+pa5ga3_b0 1136 0x2045
+pa5ga3_b1 1144 0x1fe7
+pa5ga3_b2 1152 0x205e
+pa5ga3_b3 1160 0x1f17
+pa5ga3_b4 1168 0x1ed8
+pa5g40a0_b0 672 0x1fd3
+pa5g40a0_b1 680 0x22ae
+pa5g40a0_b2 688 0x2256
+pa5g40a0_b3 696 0x2107
+pa5g40a0_b4 704 0x1f14
+pa5g40a1_b0 816 0x22e8
+pa5g40a1_b1 824 0x22e2
+pa5g40a1_b2 832 0x2346
+pa5g40a1_b3 840 0x20fd
+pa5g40a1_b4 848 0x1f52
+pa5g40a2_b0 960 0x1e5e
+pa5g40a2_b1 968 0x20c5
+pa5g40a2_b2 976 0x2082
+pa5g40a2_b3 984 0x1eb2
+pa5g40a2_b4 992 0x1e21
+pa5g40a3_b0 1184 0x225a
+pa5g40a3_b1 1192 0x2234
+pa5g40a3_b2 1200 0x21e2
+pa5g40a3_b3 1208 0x217d
+pa5g40a3_b4 1216 0x20c3
+pa5g80a0_b0 712 0x2041
+pa5g80a0_b1 720 0x208b
+pa5g80a0_b2 728 0x1fec
+pa5g80a0_b3 736 0x206f
+pa5g80a0_b4 744 0x1e83
+pa5g80a1_b0 856 0x20f2
+pa5g80a1_b1 864 0x2149
+pa5g80a1_b2 872 0x2223
+pa5g80a1_b3 880 0x2056
+pa5g80a1_b4 888 0x1e8c
+pa5g80a2_b0 1000 0x1f99
+pa5g80a2_b1 1008 0x1fdd
+pa5g80a2_b2 1016 0x1feb
+pa5g80a2_b3 1024 0x1f41
+pa5g80a2_b4 1032 0x1cf5
+pa5g80a3_b0 1224 0x1d8a
+pa5g80a3_b1 1232 0x202b
+pa5g80a3_b2 1240 0x1939
+pa5g80a3_b3 1248 0x204e
+pa5g80a3_b4 1256 0x1f5e
+pa5g160a0_c0 1284 0x22bb
+pa5g160a0_c1 1292 0x22bb
+pa5g160a0_c2 1300 0x236e
+pa5g160a0_c3 1308 0x2306
+pa5g160a1_c0 1324 0x226c
+pa5g160a1_c1 1332 0x2037
+pa5g160a1_c2 1340 0x21ac
+pa5g160a1_c3 1348 0x1fbd
+pa5g160a2_c0 1364 0x1fa6
+pa5g160a2_c1 1372 0x1fa6
+pa5g160a2_c2 1380 0x200e
+pa5g160a2_c3 1388 0x205f
+pa5g160a3_c0 1404 0x21a7
+pa5g160a3_c1 1412 0x204b
+pa5g160a3_c2 1420 0x204f
+pa5g160a3_c3 1428 0x1ea8
+DONE
+root@(none):/bin# /bin/bcm_srom_write_calIBF.sh 
+"/bin/bcm_srom_write_calIBF.sh 
+
+
+rpcal2g=0xcbe4
+rpcal2gcore3=0xc6
+rpcal5gb0=0x149b
+rpcal5gb1=0x20a7
+rpcal5gb2=0x21a7
+rpcal5gb3=0x0
+rpcal5gb0core3=0x25
+rpcal5gb1core3=0x31
+rpcal5gb2core3=0x25
+rpcal5gb3core3=0x0
+..........
+DONE
+root@(none):/bin# "

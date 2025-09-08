@@ -1,0 +1,12 @@
+[Telnet_MEAS_Printf]
+Class="Function"
+Prototype="void Telnet_MEAS_Printf(char *sBuffer, short *errorOccurred, long *errorCode, char errorMsg[1024]);"
+
+[Telnet_MEAS_Tempo]
+Class="Function"
+Prototype="void Telnet_MEAS_Tempo(double dSleep, short *errorOccurred, long *errorCode, char errorMsg[1024]);"
+
+[Telnet_MEAS_LectureBufPattern]
+Class="Function"
+Prototype="int Telnet_MEAS_LectureBufPattern(int hdlSession, char *sBuffer, unsigned long ulTailleBuffer, unsigned long *ulBufInfo, char sPatternCherche[1024], double dTimeout, short *errorOccurred, long *errorCode, char *errorMsg);"
+

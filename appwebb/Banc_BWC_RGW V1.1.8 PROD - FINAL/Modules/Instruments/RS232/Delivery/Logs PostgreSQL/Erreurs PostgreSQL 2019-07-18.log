@@ -1,0 +1,16 @@
+---------------------------------------------------------------------------------------------------------------
+Date      : 18/07/2019 10:27:43
+Poste     : BNR-RGWI0023
+Matricule : atel_rgw
+Code      : -2147467259
+Message   : A timeout has occured. If you were establishing a connection, increase Timeout value in ConnectionString. If you were executing a command, increate the CommandTimeout value in ConnectionString or in your NpgsqlCommand object.
+Requete   : 
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 18/07/2019 13:04:03
+Poste     : BNR-RGWI0023
+Matricule : atel_rgw
+Code      : -2147467259
+Message   : The Connection is broken.
+Requete   : 
+

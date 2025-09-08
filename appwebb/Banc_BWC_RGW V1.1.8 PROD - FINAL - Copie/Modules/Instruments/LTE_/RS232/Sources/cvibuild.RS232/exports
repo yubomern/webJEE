@@ -1,0 +1,130 @@
+[_RS232_CONF_ASCIIenHEXA@24]
+callConv = 101
+name = RS232_CONF_ASCIIenHEXA
+paramSize = 24
+
+[_RS232_CONF_EcrirePort@24]
+callConv = 101
+name = RS232_CONF_EcrirePort
+paramSize = 24
+
+[_RS232_CONF_EcrirePortByte@20]
+callConv = 101
+name = RS232_CONF_EcrirePortByte
+paramSize = 20
+
+[_RS232_CONF_EcrirePortDelaiInterCar@28]
+callConv = 101
+name = RS232_CONF_EcrirePortDelaiInterCar
+paramSize = 28
+
+[_RS232_CONF_EcrirePortTestStand@24]
+callConv = 101
+name = RS232_CONF_EcrirePortTestStand
+paramSize = 24
+
+[_RS232_CONF_HEXAenASCII@24]
+callConv = 101
+name = RS232_CONF_HEXAenASCII
+paramSize = 24
+
+[_RS232_CONF_SetComTime@28]
+callConv = 101
+name = RS232_CONF_SetComTime
+paramSize = 28
+
+[_RS232_MAIN_ClosePort@16]
+callConv = 101
+name = RS232_MAIN_ClosePort
+paramSize = 16
+
+[_RS232_MAIN_ErrorManager@12]
+callConv = 101
+name = RS232_MAIN_ErrorManager
+paramSize = 12
+
+[_RS232_MAIN_Nettoyage]
+callConv = 102
+name = RS232_MAIN_Nettoyage
+paramSize = 0
+
+[_RS232_MAIN_Nettoyage@0]
+callConv = 101
+name = RS232_MAIN_Nettoyage
+paramSize = 0
+
+[_RS232_MAIN_OpenPort@36]
+callConv = 101
+name = RS232_MAIN_OpenPort
+paramSize = 36
+
+[_RS232_MAIN_PurgeRxPort@16]
+callConv = 101
+name = RS232_MAIN_PurgeRxPort
+paramSize = 16
+
+[_RS232_MAIN_PurgeTxPort@16]
+callConv = 101
+name = RS232_MAIN_PurgeTxPort
+paramSize = 16
+
+[_RS232_MAIN_RazBufferCycliqueRx@16]
+callConv = 101
+name = RS232_MAIN_RazBufferCycliqueRx
+paramSize = 16
+
+[_RS232_MAIN_SoftVersion@16]
+callConv = 101
+name = RS232_MAIN_SoftVersion
+paramSize = 16
+
+[_RS232_MEAS_EcritLitChaineHEXATestStand@44]
+callConv = 101
+name = RS232_MEAS_EcritLitChaineHEXATestStand
+paramSize = 44
+
+[_RS232_MEAS_LectureBufAvanceTestStand@44]
+callConv = 101
+name = RS232_MEAS_LectureBufAvanceTestStand
+paramSize = 44
+
+[_RS232_MEAS_LectureBuffer@32]
+callConv = 101
+name = RS232_MEAS_LectureBuffer
+paramSize = 32
+
+[_RS232_MEAS_LectureBufferTestStand@32]
+callConv = 101
+name = RS232_MEAS_LectureBufferTestStand
+paramSize = 32
+
+[_RS232_MEAS_LectureBufPattern@40]
+callConv = 101
+name = RS232_MEAS_LectureBufPattern
+paramSize = 40
+
+[_RS232_MEAS_LectureBufTabChar@40]
+callConv = 101
+name = RS232_MEAS_LectureBufTabChar
+paramSize = 40
+
+[_RS232_MEAS_Printf@16]
+callConv = 101
+name = RS232_MEAS_Printf
+paramSize = 16
+
+[_RS232_MEAS_RechercheTag@52]
+callConv = 101
+name = RS232_MEAS_RechercheTag
+paramSize = 52
+
+[_RS232_MEAS_RechercheTagTestStand@52]
+callConv = 101
+name = RS232_MEAS_RechercheTagTestStand
+paramSize = 52
+
+[_RS232_MEAS_Tempo@20]
+callConv = 101
+name = RS232_MEAS_Tempo
+paramSize = 20
+

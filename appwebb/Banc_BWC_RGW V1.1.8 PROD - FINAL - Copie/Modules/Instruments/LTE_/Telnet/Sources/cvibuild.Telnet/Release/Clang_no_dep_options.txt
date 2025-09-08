@@ -1,0 +1,1 @@
+-force-include-file "Telnet_Conf.c";"c:\BCUS\Modules\Instruments\Telnet\Sources\Telnet_Conf.c" -force-include-file "Telnet_Def.h";"c:\BCUS\Modules\Instruments\Telnet\Sources\Telnet_Def.h" -force-include-file "Telnet_Main.c";"c:\BCUS\Modules\Instruments\Telnet\Sources\Telnet_Main.c" -force-include-file "Telnet_Meas.c";"c:\BCUS\Modules\Instruments\Telnet\Sources\Telnet_Meas.c" 

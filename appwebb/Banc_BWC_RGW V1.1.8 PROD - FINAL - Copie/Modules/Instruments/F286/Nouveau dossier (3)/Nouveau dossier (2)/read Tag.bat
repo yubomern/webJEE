@@ -1,0 +1,1 @@
+"C:\BWC_ATR\Modules\Instruments\F286\TST10.exe" /r:"C:\BWC_ATR\Modules\Instruments\F286\Nouveau dossier (2)\mode_F286 _calibration2gOKCopie.txt" /o:"C:\BWC_ATR\Modules\Instruments\F286\Nouveau dossier (2)\mode_F286 _calibration2gOKCopieres.txt" /m

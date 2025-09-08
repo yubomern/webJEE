@@ -1,0 +1,28 @@
+[Radio_Create]
+Class="Function"
+Prototype="int Radio_Create(int panel, int top, int left);"
+
+[Radio_ConvertFromTree]
+Class="Function"
+Prototype="int Radio_ConvertFromTree(int panel, int tree);"
+
+[Radio_RevertToTree]
+Class="Function"
+Prototype="int Radio_RevertToTree(int panel, int tree);"
+
+[Radio_AddOption]
+Class="Function"
+Prototype="int Radio_AddOption(int panel, int tree, char *label);"
+
+[Radio_RemoveOption]
+Class="Function"
+Prototype="int Radio_RemoveOption(int panel, int tree, int option);"
+
+[Radio_GetMarkedOption]
+Class="Function"
+Prototype="int Radio_GetMarkedOption(int panel, int tree, int *option);"
+
+[Radio_SetMarkedOption]
+Class="Function"
+Prototype="int Radio_SetMarkedOption(int panel, int tree, int option);"
+

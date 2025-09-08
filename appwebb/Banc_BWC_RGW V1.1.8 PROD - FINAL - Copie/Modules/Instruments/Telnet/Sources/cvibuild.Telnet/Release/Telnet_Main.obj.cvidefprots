@@ -1,0 +1,20 @@
+[Telnet_MAIN_SoftVersion]
+Class="Function"
+Prototype="void Telnet_MAIN_SoftVersion(char *versionLogicielle, short *errorOccurred, long *errorCode, char errorMsg[1024]) __declspec(dllexport);"
+
+[Telnet_MAIN_DllMain]
+Class="Function"
+Prototype="int Telnet_MAIN_DllMain(struct HINSTANCE__ *hinstDLL, unsigned long fdwReason, void *lpvReserved);"
+
+[Telnet_MAIN_DllEntryPoint]
+Class="Function"
+Prototype="int Telnet_MAIN_DllEntryPoint(struct HINSTANCE__ *hinstDLL, unsigned long fdwReason, void *lpvReserved);"
+
+[TelnetOpen]
+Class="Function"
+Prototype="int TelnetOpen(int *hdlSession, char *ipAdress, unsigned short RemotePort, unsigned short LocalPort, short *errorOccurred, long *errorCode, char *errorMsg) __declspec(dllexport);"
+
+[TelnetClose]
+Class="Function"
+Prototype="int TelnetClose(int hdlSession, short *errorOccurred, long *errorCode, char *errorMsg) __declspec(dllexport);"
+

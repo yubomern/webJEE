@@ -1,0 +1,11 @@
+192.168.100.1
+WAIT "Login:"
+SEND "telnet\m"
+WAIT "Password:"
+SEND "telnet\m"
+WAIT "CM"
+SEND "t/sensor 3\m"
+WAIT "CM"
+SEND "exit\m"
+WAIT "CM"
+SEND "exit\m"

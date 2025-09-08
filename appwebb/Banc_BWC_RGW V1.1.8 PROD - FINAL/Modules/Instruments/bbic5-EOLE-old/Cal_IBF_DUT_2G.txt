@@ -1,0 +1,10 @@
+192.168.8.1
+WAIT "#"
+SEND "cd /bin \m"
+WAIT "#"
+SEND "/bin/bcm_srom_write_cal_pavars_2g.sh \m"
+WAIT "#"
+SEND "/bin/bcm_srom_read_cal_pavars_2g.sh \m"
+WAIT "#"
+SEND "/bin/bcm_srom_write_calIBF.sh \m" 
+WAIT "#"

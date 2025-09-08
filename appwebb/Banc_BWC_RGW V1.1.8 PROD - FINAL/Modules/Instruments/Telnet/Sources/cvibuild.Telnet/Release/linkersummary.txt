@@ -1,0 +1,12 @@
+Telnet_Conf.obj
+Telnet_Main.obj
+Telnet_Meas.obj
+cvistart.lib
+cvi.lib
+cvintwrk.lib
+kernel32.lib
+user32.lib
+CVI_UP_Product_Dependencies_Private_Object
+EXE Symbol Module
+Exports Module
+Resource Module

@@ -1,0 +1,615 @@
+[Workspace Header]
+Version = 2000
+Pathname = "/c/Banc_BWC_RGW V 1.0.6/Banc_BWC_RGW.cws"
+CVI Dir = "/c/program files (x86)/national instruments/cvi2020"
+CVI Shared Dir = "/C/Program Files (x86)/National Instruments/Shared/CVI"
+CVI Pub Local Dir = "/C/ProgramData/National Instruments/CVI2020"
+CVI Pub Global Dir = "/C/ProgramData/National Instruments/CVI"
+IVI Standard Root Dir = "/c/Program Files/IVI Foundation/IVI"
+IVI Standard Root 64-bit Dir = "/C/Program Files/IVI Foundation/IVI"
+VXIplug&play Framework Dir = "/C/Program Files (x86)/IVI Foundation/VISA/winnt"
+VXIplug&play Framework 64-bit Dir = "/C/Program Files/IVI Foundation/VISA/win64"
+Number of Projects = 1
+Active Project = 1
+Project 0001 = "Banc_BWC_RGW.prj"
+Project 0001 Folder Library Files Collapsed = True
+Project 0001 FolderId 4 Collapsed = True
+Drag Bar Left = 160
+Window Top = 426
+Window Left = -58
+Window Bottom = 1434
+Window Right = 900
+Maximized = True
+Maximized Children = True
+Max32 Number Of Errors = 20
+Track Include File Dependencies = True
+Prompt For Missing Includes = True
+Stop On First Error File = False
+Bring Up Err Win At Start = True
+Bring Up Err Win For Errors = False
+Save Changes Before Running = "Always"
+Save Changes Before Compiling = "Always"
+Hide Windows = False
+Break At First Statement = False
+Sort Type = "File Name"
+Number of Opened Files = 7
+Window Confinement Region Enabled = True
+MainColumnWidth = 143
+FileDateColumnWidth = 70
+FileSizeColumnWidth = 70
+
+[Project Header 0001]
+Version = 2000
+Don't Update DistKit = False
+Platform Code = 4
+Build Configuration = "Release"
+Warn User If Debugging Release = 0
+Batch Build Release = False
+Batch Build Debug = False
+
+[File 0001]
+Path = "/c/Program Files (x86)/National Instruments/CVI2020/toolslib/toolbox/inifile.fp"
+File Type = "Function Panel"
+Disk Date = 3715834334
+In Projects = "1,"
+
+[File 0002]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Lib/RadioGroup/radioGroup.fp"
+File Type = "Function Panel"
+Disk Date = 3455082000
+In Projects = "1,"
+
+[File 0003]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Lib/Rs232/RS232.fp"
+File Type = "Function Panel"
+Disk Date = 3778570056
+In Projects = "1,"
+
+[File 0004]
+Path = "/c/Banc_BWC_RGW V 1.0.6/ScProduction.fp"
+File Type = "Function Panel"
+Disk Date = 3778570056
+In Projects = "1,"
+
+[File 0005]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/System.fp"
+File Type = "Function Panel"
+Disk Date = 3778570056
+In Projects = "1,"
+Window Height = 582
+Window Width = 1440
+
+[File 0006]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Fonctions.c"
+File Type = "CSource"
+Disk Date = 3801718689
+In Projects = "1,"
+Source Window State = "1,3933,3933,3933,13,42,13,0,3,0,0,0,0,0,0,0,3914,0,3933,42,349,555,1,0,"
+Window Top = 38
+Window Left = 10
+Window Z-Order = 7
+
+[File 0007]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Mesures.c"
+File Type = "CSource"
+Disk Date = 3801742955
+In Projects = "1,"
+Source Window State = "1,2011,2011,2011,17,17,17,0,0,0,0,0,0,0,0,0,1995,0,2011,17,401,721,1,0,"
+Breakpoint 0001 = "2009,0,enabled,"
+Tracepoint 0001 = "0,0,2010,1,"
+Window Top = 250
+Window Left = 122
+Window Z-Order = 1
+
+[File 0008]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/IHM.c"
+File Type = "CSource"
+Disk Date = 3801717994
+In Projects = "1,"
+Source Window State = "1,98,98,98,12,57,12,0,3,0,0,0,0,0,0,0,91,0,98,57,401,721,1,0,"
+Window Top = 33
+Window Left = 10
+Window Z-Order = 5
+
+[File 0009]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Main.c"
+File Type = "CSource"
+Disk Date = 3799992710
+In Projects = "1,"
+Source Window State = "1,193,193,193,8,8,8,0,0,0,0,0,0,0,0,0,186,0,193,8,401,721,1,0,"
+Window Top = 95
+Window Left = 42
+Window Z-Order = 6
+
+[File 0010]
+Path = "/c/Banc_BWC_RGW V 1.0.6/SCProduction.c"
+File Type = "CSource"
+Disk Date = 3792394598
+In Projects = "1,"
+Source Window State = "1,144,144,144,4,4,4,0,0,0,0,0,0,0,0,0,130,0,144,4,401,721,1,0,"
+Window Top = 126
+Window Left = 58
+Window Z-Order = 2
+
+[File 0011]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Ihm/IhmBWC.uir"
+File Type = "User Interface Resource"
+Disk Date = 3801733897
+In Projects = "1,"
+Window Top = 192
+Window Left = 91
+Window Height = 349
+Window Width = 747
+
+[File 0012]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Lib/TracaCom/dllTracaCom.c"
+File Type = "CSource"
+Disk Date = 3778570056
+In Projects = "1,"
+Source Window State = "1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,349,747,1,0,"
+Window Top = 64
+Window Left = 26
+
+[File 0013]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Lib/Fil2Lo/fil2lo.c"
+File Type = "CSource"
+Disk Date = 3797319218
+In Projects = "1,"
+Source Window State = "1,784,784,784,13,30,13,0,3,0,0,0,0,0,0,0,767,0,784,30,401,721,1,0,"
+Window Top = 219
+Window Left = 106
+
+[File 0014]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Globale.c"
+File Type = "CSource"
+Disk Date = 3801717994
+In Projects = "1,"
+Source Window State = "1,152,152,152,7,20,7,0,3,0,0,0,0,0,0,0,137,0,152,20,401,721,1,0,"
+Window Top = 157
+Window Left = 74
+
+[File 0015]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Multilangue.c"
+File Type = "CSource"
+Disk Date = 3778570056
+In Projects = "1,"
+Source Window State = "1,110,110,110,8,8,8,0,0,0,0,0,0,0,0,0,100,0,110,8,349,747,0,0,"
+Window Top = 281
+Window Left = 138
+
+[File 0016]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Lib/RadioGroup/radioGroup.c"
+File Type = "CSource"
+Disk Date = 3455082000
+In Projects = "1,"
+Source Window State = "1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,349,747,0,0,"
+Window Top = 78
+Window Left = 31
+
+[File 0017]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/replacingall.c"
+File Type = "CSource"
+Disk Date = 3791953208
+In Projects = "1,"
+Source Window State = "1,44,44,44,56,57,57,0,0,0,0,0,0,0,0,0,24,0,47,50,296,630,0,0,"
+Window Top = 64
+Window Left = 26
+
+[File 0018]
+Path = "/c/Users/g702306/Desktop/HGHH/resultfinale-2G.txt"
+File Type = "Unknown"
+Disk Date = 0
+In Projects = "1,"
+
+[File 0019]
+Path = "/c/Users/g702306/Desktop/HGHH/resultfinale-5G.txt"
+File Type = "Unknown"
+Disk Date = 0
+In Projects = "1,"
+
+[File 0020]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Telnet.c"
+File Type = "CSource"
+Disk Date = 3778570056
+In Projects = "1,"
+Source Window State = "1,232,232,232,12,80,12,0,3,0,0,0,0,0,0,0,216,0,232,80,349,747,1,0,"
+Window Top = 223
+Window Left = 170
+
+[File 0021]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Thread.c"
+File Type = "CSource"
+Disk Date = 3801733787
+In Projects = "1,"
+Source Window State = "1,1419,1419,1419,57,57,57,0,0,0,0,0,0,0,0,0,1386,0,1419,57,401,763,1,0,"
+Window Top = 33
+Window Left = 10
+
+[File 0022]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/TracaSCProduction.c"
+File Type = "CSource"
+Disk Date = 3800541374
+In Projects = "1,"
+Source Window State = "1,3181,3181,3181,13,13,13,0,0,0,0,0,0,0,0,0,3168,0,3181,13,401,721,1,0,"
+Breakpoint 0001 = "3182,0,enabled,"
+Tracepoint 0001 = "0,0,3183,1,"
+Window Top = 188
+Window Left = 90
+Window Z-Order = 3
+
+[File 0023]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Variables.c"
+File Type = "CSource"
+Disk Date = 3800856853
+In Projects = "1,"
+Source Window State = "1,300,300,300,61,88,88,0,3,0,0,289,0,0,0,0,289,0,300,61,296,630,1,15,"
+Window Top = 38
+Window Left = 10
+
+[File 0024]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Define.h"
+File Type = "Include"
+Disk Date = 3797318750
+In Projects = "1,"
+Source Window State = "1,213,213,213,53,53,53,0,0,0,0,0,0,0,0,0,197,0,213,53,401,721,1,0,"
+Window Top = 188
+Window Left = 90
+Window Z-Order = 4
+
+[File 0025]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Lib/TracaCom/dllTracaCom.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0026]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Lib/Fil2Lo/fil2lo.h"
+File Type = "Include"
+Disk Date = 3791886526
+In Projects = "1,"
+Source Window State = "1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,401,721,1,0,"
+Window Top = 157
+Window Left = 74
+
+[File 0027]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Fonctions.h"
+File Type = "Include"
+Disk Date = 3800619398
+In Projects = "1,"
+Source Window State = "1,50,50,50,52,59,52,0,0,0,0,155,0,0,0,0,38,0,50,72,349,747,1,23,"
+Window Top = 219
+Window Left = 106
+
+[File 0028]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Globale.h"
+File Type = "Include"
+Disk Date = 3801718129
+In Projects = "1,"
+Source Window State = "1,181,181,181,28,28,28,0,0,0,0,0,0,0,0,0,163,0,181,28,296,630,1,0,"
+Window Top = 95
+Window Left = 42
+
+[File 0029]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/IHM.h"
+File Type = "Include"
+Disk Date = 3797244252
+In Projects = "1,"
+Source Window State = "1,96,96,96,11,18,18,0,3,0,0,0,0,0,0,0,80,0,96,11,258,715,1,0,"
+Window Top = 38
+Window Left = 10
+
+[File 0030]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Ihm/IhmBWC.h"
+File Type = "Include"
+Disk Date = 3801717994
+In Projects = "1,"
+Source Window State = "1,51,51,51,32,32,32,0,0,0,0,0,0,0,0,0,43,0,51,32,401,763,1,0,"
+Window Top = 64
+Window Left = 26
+
+[File 0031]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Include.h"
+File Type = "Include"
+Disk Date = 3798435354
+In Projects = "1,"
+Source Window State = "1,53,53,53,16,16,16,0,0,0,0,0,0,0,0,0,34,0,53,16,411,804,1,0,"
+Window Top = 154
+Window Left = 71
+
+[File 0032]
+Path = "/c/Program Files (x86)/National Instruments/CVI2020/toolslib/toolbox/inifile.h"
+File Type = "Include"
+Disk Date = 3715834334
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0033]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Lib/IRTrans/IRTransDLL/IRTransDLL.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0034]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Main.h"
+File Type = "Include"
+Disk Date = 3800968031
+In Projects = "1,"
+Source Window State = "1,194,194,194,43,43,43,0,0,0,0,0,0,0,0,0,173,0,194,43,221,630,1,0,"
+Window Top = 64
+Window Left = 26
+
+[File 0035]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Mesures.h"
+File Type = "Include"
+Disk Date = 3800619063
+In Projects = "1,"
+Source Window State = "1,95,95,95,4,4,4,0,0,0,0,0,0,0,0,0,84,0,95,4,401,721,1,0,"
+Window Top = 126
+Window Left = 58
+
+[File 0036]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Multilangue.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Source Window State = "1,619,619,619,4,29,4,0,3,0,0,0,0,0,0,0,605,0,619,29,235,804,1,0,"
+Window Top = 116
+Window Left = 51
+
+[File 0037]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Lib/IRTrans/IRTransDLL/network.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0038]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/NIDAQmx.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0039]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Lib/RadioGroup/radioGroup.h"
+File Type = "Include"
+Disk Date = 3455082000
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0040]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Lib/IRTrans/IRTransDLL/remote.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Source Window State = "1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,258,707,1,0,"
+Window Top = 95
+Window Left = 42
+
+[File 0041]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/replacingall.h"
+File Type = "Include"
+Disk Date = 3791346236
+In Projects = "1,"
+Source Window State = "1,35,35,35,35,35,35,0,0,0,0,0,0,0,0,0,15,0,35,35,296,630,1,0,"
+Window Top = 95
+Window Left = 42
+
+[File 0042]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Lib/Rs232/RS232_Def.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Source Window State = "1,186,186,186,51,51,51,0,0,0,0,0,0,0,0,0,170,0,186,51,232,715,1,0,"
+Window Top = 38
+Window Left = 10
+
+[File 0043]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Lib/NRQ6/rscore.h"
+File Type = "Include"
+Disk Date = 0
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0044]
+Path = "/c/Banc_BWC_RGW V 1.0.6/SCProduction.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Source Window State = "1,1442,1442,1442,59,59,59,0,0,0,0,0,0,0,0,0,1430,0,1442,59,266,630,1,0,"
+Window Top = 33
+Window Left = 10
+
+[File 0045]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/System.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Source Window State = "1,6800,6800,6800,37,37,37,0,0,0,0,0,0,0,0,0,6794,0,6800,37,235,804,1,0,"
+Window Top = 154
+Window Left = 71
+
+[File 0046]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Telnet.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0047]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Thread.h"
+File Type = "Include"
+Disk Date = 3778570056
+In Projects = "1,"
+Source Window State = "1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,236,630,1,0,"
+Window Top = 38
+Window Left = 10
+
+[File 0048]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/TracaSCProduction.h"
+File Type = "Include"
+Disk Date = 3796972018
+In Projects = "1,"
+Source Window State = "1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,401,721,1,0,"
+Window Top = 219
+Window Left = 106
+
+[File 0049]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Variables.h"
+File Type = "Include"
+Disk Date = 3800856853
+In Projects = "1,"
+Source Window State = "1,313,313,313,5,22,22,0,3,0,0,0,0,0,0,0,301,0,313,5,221,630,1,0,"
+Window Top = 95
+Window Left = 42
+
+[File 0050]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Lib/IRTrans/IRTransDLL/IRTransDLL.lib"
+File Type = "Library"
+Disk Date = 3778570056
+In Projects = "1,"
+
+[File 0051]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Lib/Bd32/BD32.lib"
+File Type = "Library"
+Disk Date = 3778570056
+In Projects = "1,"
+
+[File 0052]
+Path = "/c/Banc_BWC_RGW V 1.0.6/Src/Lib/Rs232/RS232.lib"
+File Type = "Library"
+Disk Date = 3778570056
+In Projects = "1,"
+
+[File 0053]
+Path = "/c/Program Files (x86)/Windows Kits/8.1/Lib/winv6.3/um/x86/Version.Lib"
+File Type = "Library"
+Disk Date = 3459951806
+In Projects = "1,"
+
+[Tab Order]
+Tab 0001 = "/c/Banc_BWC_RGW V 1.0.6/Src/Mesures.c"
+Tab 0002 = "/c/Banc_BWC_RGW V 1.0.6/Src/Fonctions.c"
+Tab 0003 = "/c/Banc_BWC_RGW V 1.0.6/Src/Main.c"
+Tab 0004 = "/c/Banc_BWC_RGW V 1.0.6/Src/IHM.c"
+Tab 0005 = "/c/Banc_BWC_RGW V 1.0.6/SCProduction.c"
+Tab 0006 = "/c/Banc_BWC_RGW V 1.0.6/Src/Define.h"
+Tab 0007 = "/c/Banc_BWC_RGW V 1.0.6/Src/TracaSCProduction.c"
+
+[Default Build Config 0001 Debug]
+Generate Browse Info = True
+Enable Uninitialized Locals Runtime Warning = True
+Batch Build = False
+Profile = "Disabled"
+Debugging Level = "Standard"
+Execution Trace = "Disabled"
+Command Line Args = ""
+Working Directory = ""
+Environment Options = ""
+External Process Path = ""
+
+[Default Build Config 0001 Release]
+Generate Browse Info = True
+Enable Uninitialized Locals Runtime Warning = True
+Batch Build = False
+Profile = "Disabled"
+Debugging Level = "Standard"
+Execution Trace = "Disabled"
+Command Line Args = ""
+Working Directory = ""
+Environment Options = ""
+External Process Path = ""
+
+[Default Build Config 0001 Debug64]
+Generate Browse Info = True
+Enable Uninitialized Locals Runtime Warning = True
+Batch Build = False
+Profile = "Disabled"
+Debugging Level = "Standard"
+Execution Trace = "Disabled"
+Command Line Args = ""
+Working Directory = ""
+Environment Options = ""
+External Process Path = ""
+
+[Default Build Config 0001 Release64]
+Generate Browse Info = True
+Enable Uninitialized Locals Runtime Warning = True
+Batch Build = False
+Profile = "Disabled"
+Debugging Level = "Standard"
+Execution Trace = "Disabled"
+Command Line Args = ""
+Working Directory = ""
+Environment Options = ""
+External Process Path = ""
+
+[Build Dependencies 0001]
+Number of Dependencies = 0
+
+[Build Options 0001]
+Generate Browse Info = True
+Enable Uninitialized Locals Runtime Warning = True
+Execution Trace = "Disabled"
+Profile = "Disabled"
+Debugging Level = "Standard"
+Break On Library Errors = True
+Break On First Chance Exceptions = False
+
+[Execution Target 0001]
+Execution Target Address = "Local desktop computer"
+Execution Target Port = 0
+Execution Target Type = 0
+
+[SCC Options 0001]
+Use global settings = True
+SCC Provider = ""
+SCC Project = ""
+Local Path = ""
+Auxiliary Path = ""
+Perform Same Action For .h File As For .uir File = "Ask"
+Perform Same Action For .cds File As For .prj File = "Ask"
+Username = ""
+Comment = ""
+Use Default Username = False
+Use Default Comment = False
+Suppress CVI Error Messages = False
+Always show confirmation dialog = True
+
+[DLL Debugging Support 0001]
+External Process Path = ""
+
+[Command Line Args 0001]
+Command Line Args = ""
+Working Directory = ""
+Environment Options = ""
+
+[Watch 1]
+Watch Expression = "fUPMax"
+
+[Watch 2]
+Watch Expression = "fUPMin"
+
+[Watch 3]
+Watch Expression = "fDOMax"
+
+[Watch 4]
+Watch Expression = "fDOMin"
+
+[Watch 5]
+Watch Expression = "fLecture_DO"
+
+[Watch 6]
+Watch Expression = "fLecture"
+
+[Watch 7]
+Watch Expression = "buffer"
+
+[Watch 8]
+Watch Expression = "stabMesures"
+
+[Watch 9]
+Watch Expression = "__stabMesuresLengths"
+

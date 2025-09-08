@@ -1,0 +1,7 @@
+C:\Users\g702306\Desktop\webjee\appwebb\UdpApp\bin\Debug\UdpApp.exe.config
+C:\Users\g702306\Desktop\webjee\appwebb\UdpApp\bin\Debug\UdpApp.exe
+C:\Users\g702306\Desktop\webjee\appwebb\UdpApp\bin\Debug\UdpApp.pdb
+C:\Users\g702306\Desktop\webjee\appwebb\UdpApp\obj\Debug\UdpApp.csproj.AssemblyReference.cache
+C:\Users\g702306\Desktop\webjee\appwebb\UdpApp\obj\Debug\UdpApp.csproj.CoreCompileInputs.cache
+C:\Users\g702306\Desktop\webjee\appwebb\UdpApp\obj\Debug\UdpApp.exe
+C:\Users\g702306\Desktop\webjee\appwebb\UdpApp\obj\Debug\UdpApp.pdb

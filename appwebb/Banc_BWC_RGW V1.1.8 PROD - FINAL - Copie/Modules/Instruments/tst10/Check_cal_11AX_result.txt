@@ -1,0 +1,7 @@
+
+soc1 login: root
+root
+quantenna # ls /mnt/cal_dat
+ls /mnt/cal_dat
+[0;0mpdpc_offset.bin[0m  [0;0mqtn_rfcfg.ini[0m
+quantenna # 

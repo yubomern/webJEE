@@ -1,0 +1,325 @@
+================================= Run 1 ===================================
+Summary
+======== Technology: WIFI_11BE
+
+1.GLOBAL_SETTINGS  ___________________________________________________________
+ANTENNA_COUNT                                     :          4         
+ANT1_PORT                                         :       RF3A         
+ANT2_PORT                                         :       RF3A         
+ANT3_PORT                                         :       RF3A         
+ANT4_PORT                                         :       RF3A         
+ALWAYS_AGC                                        :          0         
+ANALYSIS_11AC_MASK_ACCORDING_CBW                  :          0         
+ANALYSIS_11B_DC_REMOVE_FLAG                       :          0         
+ANALYSIS_11B_EQ_TAPS                              :          1         
+ANALYSIS_11B_FIXED_01_DATA_SEQUENCE               :          0         
+ANALYSIS_11B_METHOD_11B                           :          1         
+ANALYSIS_AMPLITUDE_TRACKING                       :          1         
+ANALYSIS_DECODE_PSDU                              :          1         
+ANALYSIS_FREQUENCY_CORRELATION                    :          3         
+ANALYSIS_FULL_PACKET_CHANNEL_EST                  :          1         
+ANALYSIS_PHASE_CORR                               :          1         
+ANALYSIS_PREAMBLE_AVERAGING                       :          0         
+ANALYSIS_PREAMBLE_AVERAGING_11AC_ONLY             :          0         
+ANALYSIS_PREAMBLE_AVERAGING_11AX_ONLY             :          0         
+ANALYSIS_PREAMBLE_AVERAGING_11BE_ONLY             :          0         
+ANALYSIS_PREAMBLE_AVERAGING_11N_ONLY              :          0         
+ANALYSIS_SYM_TIMING_CORR                          :          1         
+AUTO_READING_LIMIT                                :          0         
+CAPTURE_TIME_CW_US                                :        100         
+CW_TEST_AVERAGE                                   :          1         
+DUT_KEEP_TRANSMIT                                 :          1         
+DUT_RX_SETTLE_TIME_MS                             :        200 ms      
+DUT_TX_SETTLE_TIME_MS                             :            ms      
+ENABLE_FAST_PER                                   :          0         
+EVM_AVERAGE                                       :          3         
+EVM_CAPTURE_TIME_11AC_VHT_US                      :        180 us      
+EVM_CAPTURE_TIME_11AG_US                          :         95 us      
+EVM_CAPTURE_TIME_11AX_HE_US                       :        400 us      
+EVM_CAPTURE_TIME_11BE_EHT_US                      :        400 us      
+EVM_CAPTURE_TIME_11B_L_US                         :        464 us      
+EVM_CAPTURE_TIME_11B_S_US                         :        232 us      
+EVM_CAPTURE_TIME_11N_GREENFIELD_US                :        115 us      
+EVM_CAPTURE_TIME_11N_MIXED_US                     :        123 us      
+EVM_CAPTURE_TIME_CONTROL_PHY_US                   :         46 us      
+EVM_CAPTURE_TIME_LPSC_PHY_US                      :         12 us      
+EVM_CAPTURE_TIME_OFDM_PHY_US                      :         12 us      
+EVM_CAPTURE_TIME_SC_PHY_US                        :         12 us      
+EVM_PRE_TRIG_TIME_US                              :          3 us      
+EVM_SYMBOL_NUM                                    :         18         
+IQ_P_TO_A_DSSS_CCK                                :          2 dB      
+IQ_P_TO_A_OFDM                                    :         12 dB      
+LOAD_11AX_11BE_SU_WAVEFORM                        :          0         
+LOAD_INTERNAL_WAVEFORM                            :          0         
+LOAD_LEGACY_WAVEFORM                              :          1         
+MASK_AVERAGE                                      :          3         
+MASK_SAMPLE_INTERVAL_US_CONTROL_PHY               :        108 us      
+MASK_SAMPLE_INTERVAL_US_LPSC_PHY                  :         40 us      
+MASK_SAMPLE_INTERVAL_US_OFDM_PHY                  :         40 us      
+MASK_SAMPLE_INTERVAL_US_SC_PHY                    :         40 us      
+MASK_SMP_TM_DSSS_US                               :        286 us      
+MASK_SMP_TM_OFDM_US                               :         95 us      
+PER_FRAME_COUNT                                   :       1000         
+PER_VSG_TIMEOUT_SEC                               :         20 sec     
+PM_AVERAGE                                        :          3         
+PM_DSSS_SAMPLE_INTERVAL_US                        :         30 us      
+PM_IF_FREQ_SHIFT_MHZ                              :          0 MHz     
+PM_OFDM_SAMPLE_INTERVAL_US                        :         20 us      
+PM_SAMPLE_INTERVAL_US_CONTROL_PHY                 :         46 us      
+PM_SAMPLE_INTERVAL_US_LPSC_PHY                    :         12 us      
+PM_SAMPLE_INTERVAL_US_OFDM_PHY                    :         12 us      
+PM_SAMPLE_INTERVAL_US_SC_PHY                      :         12 us      
+PM_TRIGGER_DSSS_US                                :        100 us      
+PM_TRIGGER_OFDM_US                                :         20 us      
+RELATIVE_LIMIT                                    :          0         
+RESET_TEST_ITEM_DURING_RETRY                      :          0         
+RETRY_ERROR_ITEMS                                 :          0         
+RETRY_TEST_ITEM                                   :          0         
+SAVE_AUTOGENERATED_WAVEFORM_LOCAL                 :          0         
+SKIP_PACKET_COUNT                                 :          0         
+SPECTRUM_SAMPLE_INTERVAL_US_OFDM_PHY              :         12 us      
+SPECTRUM_SMP_TM_DSSS_US                           :        286 us      
+SPECTRUM_SMP_TM_OFDM_US                           :         95 us      
+VDUT_TIMEOUT_MS                                   :          0 msec    
+VSA_SAVE_CAPTURE_ALWAYS                           :          0         
+VSA_SAVE_CAPTURE_ON_FAILED                        :          0         
+VSA_TRIGGER_TIMEOUT_SEC                           :         17 secs    
+VSA_TRIGGER_TYPE                                  :          6         
+WAVEGEN_11AX_LAST_AMPDU_EOF_ON                    :          0         
+CW_POWER_FILTER_BW                                :   5.000000 MHz     
+CW_SPEC_FFT_RBW                                   :   1.000000 MHz     
+PACKET_DETECTION_GAP                              :   1.000000 us      
+PACKET_DETECTION_THRESHOLD                        :  10.000000 dB      
+PER_WAVEFORM_PACKET_POST_GAP_HE_TB                :  30.000000 us      
+PER_WAVEFORM_PACKET_POST_GAP_MU                   :  30.000000 us      
+PER_WAVEFORM_PACKET_POST_GAP_SU                   :  30.000000 us      
+PER_WAVEFORM_PACKET_POST_GAP_TFR                  :  10.000000 us      
+PM_PREAMBLE_START_US                              :   4.000000 us      
+PM_PREAMBLE_STOP_US                               :  16.000000 us      
+VSA_AMPLITUDE_TOLERANCE_DB                        :   3.000000 dB      
+VSA_PRE_TRIGGER_TIME_US                           :   3.000000 us      
+VSA_TRIGGER_LEVEL_DB                              : -25.000000 dB      
+VSG_MAX_POWER_11AC                                :   5.000000         
+VSG_MAX_POWER_11B                                 :   5.000000         
+VSG_MAX_POWER_11G                                 :   5.000000         
+VSG_MAX_POWER_11N                                 :   5.000000         
+EVM_11N_HT20_REFERENCE_FILE_NAME_PREFIX           :  WiFi_HT20         
+EVM_11N_HT40_REFERENCE_FILE_NAME_PREFIX           :  WiFi_HT40         
+LOG_PATH                                          :         ./         
+PER_WAVEFORM_DESTINATION_MAC                      : 000000C0FFEE         
+PER_WAVEFORM_PATH                                 :   ..\iqvsg         
+PER_WAVEFORM_PREFIX                               :                    
+PER_WAVEFORM_SUFFIX                               :                    
+SPECTRUM_FLATNESS_LIMIT_2G                        :                    
+SPECTRUM_FLATNESS_LIMIT_5G                        :                    
+SPECTRUM_FLATNESS_LIMIT_6G                        :                    
+Test Time = 0.007 s
+ERROR_MESSAGE                                     :[Info] Function completed.
+            
+2.CONNECT_IQ_TESTER  _________________________________________________________
+APP_ID                                            :          5         
+APT_ENABLE                                        :          1         
+DH_ENABLE                                         :          0         
+DH_OBTAIN_CONTROL_TIMEOUT_MS                      :     300000 ms      
+DH_PROBE_TIME_MS                                  :        100 ms      
+DH_TOKEN_ID                                       :          1         
+IQTESTER_RECONNECT                                :          0         
+IQTESTER_TYPE                                     :          1         
+REQUEST_RESOURCE_TIMEOUT_SEC                      :         30 sec     
+TEMP_COMP_THRESHOLD                               :   0.000000 CEL     
+IQTESTER_MODULE_01                                : 192.168.7.254:A         
+IQTESTER_MODULE_02                                :                    
+IQTESTER_MODULE_03                                :                    
+IQTESTER_MODULE_04                                :                    
+IQTESTER_MODULE_05                                :                    
+IQTESTER_MODULE_06                                :                    
+IQTESTER_MODULE_07                                :                    
+IQTESTER_MODULE_08                                :                    
+OPTION_STRING                                     :                    
+Test Time = 0.157 s
+IQMEASURE_VERSION                                 : 4.0.7.0 (2024-01-26) 296340 
+IQTESTER_HW_VERSION_01                            : M.5.0.0         
+IQTESTER_INFO                                     : IQmeasure: 4.0.7.0 (2024-01-26) 296340
+Tester 1 SN: IQ162DA4131
+Model number: IQXEL-M8X
+Firmware revision: 1.17.0
+Tester 1 hardware version: M.5.0.0
+
+ 
+IQTESTER_SERIAL_NUM_01                            : IQ162DA4131     
+TEST_MANAGER_VERSION                              : 5.0.1 (2022-11-11) 
+ERROR_MESSAGE                                     :[Info] Function completed.
+            
+3.INSERT_DUT  ________________________________________________________________
+RELOAD_DUT_DLL                                    :          1         
+CONNECTION_STRING                                 : 192.168.5.1         
+DUT_DLL_FILENAME                                  : BRCM6711_6726_Telnet.dll         
+EEPROM_FILENAME                                   :                    
+OPTION_STRING                                     : WLAN_BRCM_General_TELNET_config_2GHz_F5698_NVRAM.ini         
+Test Time = 1.227 s
+DUT_VERSION                                       : 5.0.0.4 (02/06/2024) Rev: 293002 
+VDUT_VERSION                                      : 3.0.0 (2012-8-24) 
+ERROR_MESSAGE                                     :[Info] Function completed.
+            
+4.INITIALIZE_DUT  ____________________________________________________________
+Test Time = 2.624 s
+DUT_DRIVER_INFO                                   : 1.0.0
+Wl versions:
+ 
+DUT_NAME                                          : +               
+ERROR_MESSAGE                                     :[Info] Function completed.
+            
+5.LOAD_PATH_LOSS_TABLE  ______________________________________________________
+RX_PATH_LOSS_FILE                                 : path_loss.csv         
+TX_PATH_LOSS_FILE                                 : path_loss.csv         
+Test Time = 0.094 s
+ERROR_MESSAGE                                     :[Info] Function completed.
+            
+6.Verify_RSSI ________________________________________________________________
+STANDARD                                          :   802.11be         
+TEST_CATEGORY                                     : AP_RX_UL_SU         
+MEASUREMENTS                                      :        PER         
+DATA_RATE                                         :       MCS0         
+PACKET_FORMAT                                     :     EHT_MU         
+BSS_BANDWIDTH                                     :      BW-20 MHz     
+CH_BANDWIDTH                                      :     CBW-20 MHz     
+BSS_FREQ_MHZ_PRIMARY                              :       2442 MHz     
+CH_FREQ_MHZ                                       :       2442 MHz     
+NUM_STREAMS                                       :          1         
+ANT1                                              :          1         
+ANT2                                              :          1         
+ANT3                                              :          1         
+ANT4                                              :          0         
+ARRAY_HANDLING_METHOD                             :          3         
+CODING_TYPE                                       :       LDPC         
+MPDU_MAX_LENGTH                                   :      10000         
+RX_POWER_DBM                                      :        -70 dBm     
+CABLE_LOSS_DB1                                    :   0.000000 dB      
+CABLE_LOSS_DB2                                    :   0.000000 dB      
+CABLE_LOSS_DB3                                    :   0.000000 dB      
+CABLE_LOSS_DB4                                    :   0.000000 dB      
+BSS_COLOR                                         :          1         
+BSS_FREQ_MHZ_SECONDARY                            :          0 MHz     
+CH_FREQ_MHZ_PRIMARY_20MHz                         :          0 MHz     
+DCM                                               :          0         
+FRAME_COUNT                                       :          0         
+GI_LTF_TYPE                                       :          1         
+MAC_ADDRESS                                       :                    
+NUM_HE_LTF                                        :          1         
+OPTION_STRING                                     :                    
+PACKET_EXTENSION                                  :   1.6e-005         
+PSDU_LENGTH                                       :       1024 bytes   
+RU_SIZE                                           :          1         
+SPATIAL_MAPPING_MATRIX                            :                    
+STA_ID                                            :                    
+STBC                                              :          0         
+WAVEFORM_NAME                                     :                    
+EHT_PUNC_MODE                                     : 0-No puncturing         
+EHT_SIG_MCS                                       :          0         
+PREAMBLE                                          :      SHORT         
+GUARD_INTERVAL                                    :       LONG         
+FBC_MODE                                          :         -1         
+Test Time = 3.490 s
+RSSI_RX1                                          :       -70.00 dBm    ( -73, -67)
+RSSI_RX2                                          :       -70.00 dBm    ( -73, -67)
+RSSI_RX3                                          :       -70.00 dBm    ( -73, -67)
+GOOD_PACKETS                                      :         1000        (,)
+TOTAL_PACKETS                                     :         1000        (,)
+CABLE_LOSS_DB_RET1                                :        22.88 dB     (,)
+CABLE_LOSS_DB_RET2                                :        22.90 dB     (,)
+CABLE_LOSS_DB_RET3                                :        22.78 dB     (,)
+PER                                               :         0.00 %      (,)
+RX_POWER_LEVEL_DBM_RX1                            :       -70.00 dBm    (,)
+RX_POWER_LEVEL_DBM_RX2                            :       -70.00 dBm    (,)
+RX_POWER_LEVEL_DBM_RX3                            :       -70.00 dBm    (,)
+ERROR_MESSAGE                                     :[Info] Function completed.
+            
+7.RX_CALIBRATION  ____________________________________________________________
+        Skipped
+
+8.TX_CALIBRATION_TEST  _______________________________________________________
+CABLE_LOSS_DB_VSA1                                :   0.000000 dB      
+CABLE_LOSS_DB_VSA2                                :   0.000000 dB      
+CABLE_LOSS_DB_VSA3                                :   0.000000 dB      
+CABLE_LOSS_DB_VSA4                                :   0.000000 dB      
+CABLE_LOSS_DB_VSA5                                :   0.000000 dB      
+CABLE_LOSS_DB_VSA6                                :   0.000000 dB      
+CABLE_LOSS_DB_VSA7                                :   0.000000 dB      
+CABLE_LOSS_DB_VSA8                                :   0.000000 dB      
+DUT_KEEP_TRANSMIT                                 :          1         
+OPTION_STRING                                     : WLAN_Power_Trimming_COMPOSITE_config_2GHz_F5698_NVRAM.ini;skip_ref_file         
+SAMPLING_TIME_US                                  : 150.000000 uS      
+TX_CAL_TIMEOUT_MS                                 : 600000.000000 MS      
+Test Time = 23.570 s
+ERROR_MESSAGE                                     :HandleCmdSend::SendDutCommands() Error
+        --- [Failed]  :  test function error
+
+9.TX_VERIFY EVM MASK POWER SPECTRUM 2412 MCS0 EHT_MU BW-20 ANT1 ______________
+        Skipped
+
+10.TX_VERIFY EVM MASK POWER SPECTRUM 2412 MCS0 EHT_MU BW-20 ANT2 _____________
+        Skipped
+
+11.TX_VERIFY EVM MASK POWER SPECTRUM 2412 MCS0 EHT_MU BW-20 ANT3 _____________
+        Skipped
+
+12.TX_VERIFY EVM MASK POWER SPECTRUM 2452 MCS13 EHT_MU BW-40 ANT1 ____________
+        Skipped
+
+13.TX_VERIFY EVM MASK POWER SPECTRUM 2452 MCS13 EHT_MU BW-40 ANT2 ____________
+        Skipped
+
+14.TX_VERIFY EVM MASK POWER SPECTRUM 2452 MCS13 EHT_MU BW-40 ANT3 ____________
+        Skipped
+
+15.RX_VERIFY PER 2442 MCS0 EHT_MU BW-20 ANT1 _________________________________
+        Skipped
+
+16.RX_VERIFY PER 2442 MCS0 EHT_MU BW-20 ANT2 _________________________________
+        Skipped
+
+17.RX_VERIFY PER 2442 MCS0 EHT_MU BW-20 ANT3 _________________________________
+        Skipped
+
+18.RUN_DUT_COMMAND  __________________________________________________________
+        Skipped
+
+19.REMOVE_DUT  _______________________________________________________________
+        Skipped
+
+20.DISCONNECT_IQ_TESTER  _____________________________________________________
+        Skipped
+--------------------------------------------------------------------
+                         *************
+                         *  F A I L  *
+                         *************
+1.GLOBAL_SETTINGS                                           :0.007 s
+2.CONNECT_IQ_TESTER                                         :0.157 s
+3.INSERT_DUT                                                :1.227 s
+4.INITIALIZE_DUT                                            :2.624 s
+5.LOAD_PATH_LOSS_TABLE                                      :0.094 s
+6.Verify_RSSI                                               :3.490 s
+7.RX_CALIBRATION                                            :0.000 s         --- [Skipped]
+8.TX_CALIBRATION_TEST                                       :23.570 s         --- [Failed]
+9.TX_VERIFY EVM MASK POWER SPECTRUM 2412 MCS0 EHT_MU BW-20 ANT1:0.000 s         --- [Skipped]
+10.TX_VERIFY EVM MASK POWER SPECTRUM 2412 MCS0 EHT_MU BW-20 ANT2:0.000 s         --- [Skipped]
+11.TX_VERIFY EVM MASK POWER SPECTRUM 2412 MCS0 EHT_MU BW-20 ANT3:0.000 s         --- [Skipped]
+12.TX_VERIFY EVM MASK POWER SPECTRUM 2452 MCS13 EHT_MU BW-40 ANT1:0.000 s         --- [Skipped]
+13.TX_VERIFY EVM MASK POWER SPECTRUM 2452 MCS13 EHT_MU BW-40 ANT2:0.000 s         --- [Skipped]
+14.TX_VERIFY EVM MASK POWER SPECTRUM 2452 MCS13 EHT_MU BW-40 ANT3:0.000 s         --- [Skipped]
+15.RX_VERIFY PER 2442 MCS0 EHT_MU BW-20 ANT1                :0.000 s         --- [Skipped]
+16.RX_VERIFY PER 2442 MCS0 EHT_MU BW-20 ANT2                :0.000 s         --- [Skipped]
+17.RX_VERIFY PER 2442 MCS0 EHT_MU BW-20 ANT3                :0.000 s         --- [Skipped]
+18.RUN_DUT_COMMAND                                          :0.000 s         --- [Skipped]
+19.REMOVE_DUT                                               :0.000 s         --- [Skipped]
+20.DISCONNECT_IQ_TESTER                                     :0.000 s         --- [Skipped]
+Total Run(s)                  :1
+Passed Run(s)                 :0
+Failed Run(s) on Limits       :0
+Failed Run(s) on Errors       :1
+In This Run:
+    Fail(s) on Limits         :0
+    Fail(s) on Errors         :1
+    Flow Run Time             :31.266 s
+    Test Function Time        :31.169 s
+--------------------------------------------------------------------

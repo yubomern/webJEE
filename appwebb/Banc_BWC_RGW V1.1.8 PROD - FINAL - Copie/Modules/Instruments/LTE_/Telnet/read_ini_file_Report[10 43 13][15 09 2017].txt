@@ -1,0 +1,21 @@
+********************************************************************************
+UUT Report
+Station ID:                   BNR-RGTR1215
+Serial Number:                NONE
+Date:                         vendredi 15 septembre 2017
+Time:                         10:43:13
+Operator:                     administrator
+Execution Time:               4.54297 seconds
+Number of Results:            1
+UUT Result:                   Terminated
+********************************************************************************
+
+Begin Sequence: MainSequence
+(C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\read_ini_file.seq)
+
+trace:                         Done
+
+End Sequence: MainSequence
+
+End UUT Report
+

@@ -1,0 +1,3 @@
+Hachage MD5 de c:\MESURES_RF_INI_FILES\254050756_X01\MESURES_RF.ini :
+6c8da791a46008860b23b8f9161ec2d9
+CertUtil: -hashfile La commande s’est terminée correctement.

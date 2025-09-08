@@ -1,0 +1,47 @@
+Pour testvideo1.c, les mêmes bonnes pratiques et optimisations s’appliquent :
+
+Switch à la fin de la vidéo (EOS) plutôt qu’un timer fixe
+– Au lieu de g_timeout_add_seconds(10, switch_video, NULL), installez un bus watch sur la pipeline (ou sur chaque uridecodebin) pour intercepter le message GST_MESSAGE_EOS de la première source et déclencher switch_video() immédiatement. Vous aurez ainsi un enchaînement strictement synchronisé à la durée réelle de la vidéo A.
+
+Séparation des branches source avec queue + videoconvert
+– Actuellement vous liez uridecodebin directement au input-selector.
+– Ajoutez, pour chaque source, une queue puis un videoconvert avant le sélecteur :
+
+ 
+gst_bin_add_many(..., video1, queue1, convert1, selector, NULL);
+gst_element_link_many(queue1, convert1, selector, NULL);
+– Cela découple la lecture I/O et empêche qu’un flux lent bloque l’autre.
+
+Libération des pads dynamiques
+– Vous utilisez gst_element_request_pad_simple(selector, "sink_%u") dans on_pad_added. À la destruction du pipeline, il faut appeler :
+
+ 
+gst_element_release_request_pad(selector, sinkpad);
+gst_object_unref(sinkpad);
+– Sinon, GStreamer conservera ces pads et générera progressivement des fuites de mémoire.
+
+Isolation du sélecteur par client
+– Plutôt que d’avoir un selector global pour tous les clients, créez-le et stockez-le dans les données spécifiques à chaque GstRTSPMedia (via g_object_set_data()).
+– Chaque connexion gèrera ainsi un pipeline autonome, sans conflit de nom ni d’état partagé.
+
+Génération et libération rigoureuses des noms uniques
+– Vous générez selector_name et encoder_name avec generate_unique_name(), c’est bien.
+– Veillez à toujours g_free() ces noms, et à ne pas oublier de libérer les éléments avec gst_object_unref() s’ils ne sont finalement pas ajoutés au pipeline.
+
+Affinage de l’encodeur
+– Ajoutez, en plus de tune=zerolatency et speed-preset=ultrafast, par exemple :
+
+ 
+g_object_set(encoder,
+  "key-int-max", 30,     // I‑frames régulières
+  "bitrate",    1000,    // kbit/s
+  NULL);
+– Vous garantissez ainsi des points de reprise fréquents et un débit maîtrisé.
+
+Vérification systématique des retours
+– Contrôlez à chaque appel de gst_bin_add_many(), gst_element_link_many(), et gst_rtsp_server_attach() le retour pour capturer et gérer toute erreur de construction du pipeline.
+
+Arrêt propre
+– Dans handle_signal(), avant g_main_loop_quit(), passez la pipeline en GST_STATE_NULL et gst_object_unref(pipeline) pour terminer proprement tous les threads GStreamer.
+
+En appliquant ces recommandations, votre testvideo1.c gagnera en fiabilité, performance et qualité de commutation, avec une meilleure gestion des ressources et une expérience client totalement transparente.

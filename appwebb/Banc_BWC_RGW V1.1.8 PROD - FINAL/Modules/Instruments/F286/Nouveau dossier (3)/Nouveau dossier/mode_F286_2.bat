@@ -1,0 +1,1 @@
+"C:\tftp\F286\TST10.exe" /r:"C:\tftp\F286\mode_F286_2.txt" /o:"C:\tftp\F286\Result_F286_2.txt" /m

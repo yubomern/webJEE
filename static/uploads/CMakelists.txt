@@ -1,0 +1,18 @@
+cmake_minimum_required(VERSION 3.10)
+
+project(RTSPServer)
+
+# Trouver GStreamer
+find_package(PkgConfig REQUIRED)
+pkg_check_modules(GSTREAMER REQUIRED gstreamer-1.0)
+
+# Trouver MySQL [restore_default {Pass: (y/N)?}][y{root@f5698opl:~#}]
+find_package(MySQL REQUIRED)
+
+add_executable(rtsp_server main.c)
+
+# Lier les bibliothèques nécessaires
+target_link_libraries(rtsp_server ${GSTREAMER_LIBRARIES} ${MySQL_LIBRARIES} pthread)
+
+# Ajouter les répertoires d'inclusion
+target_include_directories(rtsp_server PRIVATE ${GSTREAMER_INCLUDE_DIRS} ${MySQL_INCLUDE_DIRS})

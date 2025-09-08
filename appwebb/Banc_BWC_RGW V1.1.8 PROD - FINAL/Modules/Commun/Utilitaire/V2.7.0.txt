@@ -1,0 +1,23 @@
+V2.7.0:(sve)
+Ajout  Utilitaire_MAIN_Panneau_Password()
+
+V2.6.0:(sve)
+Ajout de la gestion d'un panneau en dynamique (contenant 2 messages textes et un bouton)
+Ajout 	Utilitaire_MAIN_PanneauQuelconque_Install()
+	Utilitaire_MAIN_PanneauQuelconque_Remove()
+	Utilitaire_MAIN_PanneauQuelconque_PasseMes()
+	Utilitaire_MAIN_PanneauQuelconque_GetUserEvent()
+Modif	Utilitaire.seq  
+ 
+V2.5.0:
+Ajout: Utilitaire_MAIN_FenetreChoixProduitComplet
+	Ajout recuperation SFIN et Indice SFIN
+
+V2.4.0 :
+Ajout : Utilitaire_MAIN_TextePressePapierCTRLV():
+        Copie un texte dans le presse papier et le colle avec CTRL-V
+
+V2.3.0 :
+Ajout : Utilitaire_MAIN_FenetreChoixProduit() pour multilangue
+
+

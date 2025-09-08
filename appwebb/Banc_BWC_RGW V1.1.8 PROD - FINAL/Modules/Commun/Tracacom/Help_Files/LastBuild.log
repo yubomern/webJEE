@@ -1,0 +1,672 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shfbBuild product="Sandcastle Help File Builder Utilities" version="1.8.0.2" projectFile="D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Projets\TracaCom.shfbproj" started="21/09/2011 11:05:02">
+<buildStep step="Initializing">
+</buildStep>
+<buildStep step="FindingTools">
+Finding tools...
+Found Sandcastle in 'C:\Program Files\Sandcastle\'
+Found HTML 1.x help compiler in 'C:\Program Files\HTML Help Workshop\'
+</buildStep>
+<buildStep step="ValidatingDocumentationSources">
+Validating and copying documentation source information
+Source: D:\Mes documents\Visual Studio 2005\Projects\TracaCom\TracaCom\bin\Debug\TracaCom.dll
+    Found assembly 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\TracaCom\bin\Debug\TracaCom.dll'
+Source: D:\Mes documents\Visual Studio 2005\Projects\TracaCom\TracaCom\bin\Debug\TracaCom.XML
+
+Copying XML comments files
+    D:\Mes documents\Visual Studio 2005\Projects\TracaCom\TracaCom\bin\Debug\TracaCom.XML -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\TracaCom.XML
+</buildStep>
+<buildStep step="GenerateSharedContent">
+Generating shared content files (fr-FR, Fran&#231;ais (France))...
+SHFB: Warning BE0003: Sandcastle shared content for the 'fr-FR, Fran&#231;ais (France)' language could not be found.  Using 'en-US, English (US)' defaults.
+    Last step completed in 00:00:00.3438
+</buildStep>
+<buildStep step="GenerateApiFilter">
+Generating API filter for MRefBuilder...
+    Last step completed in 00:00:00.0313
+</buildStep>
+<buildStep step="GenerateReflectionInfo">
+Generating reflection information...
+[C:\WINDOWS\Microsoft.NET\Framework\v3.5\MSBuild.exe]
+GenerateRefInfo:
+  MrefBuilder (v2.4.10520.1)
+  Copyright &#184; Microsoft 2006
+  Info: Loaded 1 assemblies for reflection and 0 dependency assemblies.
+  Info: Wrote information on 1 namespaces, 1 types, and 72 members
+  XslTransform (v2.4.10520.1)
+  Copyright &#184; Microsoft 2005-2006
+  Info: Applying XSL transformation 'C:\Program Files\Sandcastle\ProductionTransforms\MergeDuplicates.xsl'.
+    Last step completed in 00:00:04.3439
+</buildStep>
+<buildStep step="GenerateNamespaceSummaries">
+Generating namespace summary information...
+    Last step completed in 00:00:00.0313
+</buildStep>
+<buildStep step="ApplyVisibilityProperties">
+Applying visibility properties to reflection information file
+    0 attribute nodes removed
+    0 explicit interface implementations removed
+    0 local and base class EII elements removed
+    6 inherited member elements removed
+    3 protected members noted for removal
+    0 protected inherited framework members noted for removal
+    Removing previously noted unwanted APIs and elements
+    Last step completed in 00:00:00.0625
+</buildStep>
+<buildStep step="TransformReflectionInfo">
+Transforming reflection output...
+[C:\WINDOWS\Microsoft.NET\Framework\v3.5\MSBuild.exe]
+TransformManifest:
+  XslTransform (v2.4.10520.1)
+  Copyright &#184; Microsoft 2005-2006
+  Info: Applying XSL transformation 'C:\Program Files\Sandcastle\ProductionTransforms\ApplyVSDocModel.xsl'.
+  Info: Applying XSL transformation 'C:\Program Files\Sandcastle\ProductionTransforms\AddGuidFilenames.xsl'.
+  XslTransform (v2.4.10520.1)
+  Copyright &#184; Microsoft 2005-2006
+  Info: Applying XSL transformation 'C:\Program Files\Sandcastle\ProductionTransforms\ReflectionToManifest.xsl'.
+    Last step completed in 00:00:02.7345
+</buildStep>
+<buildStep step="ModifyHelpTopicFilenames">
+Modifying help topic filenames in reflection information file
+    No changes required
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="CopyStandardContent">
+Copying standard help content...
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\adm.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\adm.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\adm_arch.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\adm_arch.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\adm_dev.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\adm_dev.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\adm_dev_arch.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\adm_dev_arch.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\alert_caution.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\alert_caution.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\alert_note.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\alert_note.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\alert_security.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\alert_security.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\arch.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\arch.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\big_adm.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\big_adm.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\big_arch.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\big_arch.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\big_dev.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\big_dev.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\big_kw.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\big_kw.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\box.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\box.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\Caution.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\Caution.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\CFW.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\CFW.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\collall.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\collall.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\collapse.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\collapse.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\collapse_all.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\collapse_all.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\copycode.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\copycode.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\copycodeHighlight.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\copycodeHighlight.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\dev.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\dev.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\dev_arch.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\dev_arch.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\dropdown.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\dropdown.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\dropdownHover.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\dropdownHover.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\drpdown.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\drpdown.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\drpdown_orange.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\drpdown_orange.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\drpdown_orange_up.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\drpdown_orange_up.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\drpup.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\drpup.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\exp.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\exp.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\expall.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\expall.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\expand_all.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\expand_all.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\filter1a.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\filter1a.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\filter1c.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\filter1c.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\footer.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\footer.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\gradient.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\gradient.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\greencheck.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\greencheck.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\greychck.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\greychck.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\header_prev_next.jpg -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\header_prev_next.jpg
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\header_sql_tutorial_blank.jpg -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\header_sql_tutorial_blank.jpg
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\header_sql_tutorial_logo.GIF -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\header_sql_tutorial_logo.GIF
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\kw.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\kw.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\kw_adm.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\kw_adm.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\kw_adm_arch.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\kw_adm_arch.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\kw_adm_dev.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\kw_adm_dev.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\kw_adm_dev_arch.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\kw_adm_dev_arch.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\kw_arch.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\kw_arch.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\kw_dev.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\kw_dev.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\kw_dev_arch.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\kw_dev_arch.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\LastChild.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\LastChild.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\load.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\load.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\load_hover.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\load_hover.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\note.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\note.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\pencil.GIF -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\pencil.GIF
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\privclass.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\privclass.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\privdelegate.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\privdelegate.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\privenum.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\privenum.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\privenumeration.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\privenumeration.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\privevent.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\privevent.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\privextension.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\privextension.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\privfield.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\privfield.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\privinterface.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\privinterface.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\privmethod.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\privmethod.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\privproperty.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\privproperty.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\privstructure.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\privstructure.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\protclass.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\protclass.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\protdelegate.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\protdelegate.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\protenum.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\protenum.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\protenumeration.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\protenumeration.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\protevent.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\protevent.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\protextension.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\protextension.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\protfield.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\protfield.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\protinterface.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\protinterface.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\protmethod.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\protmethod.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\protoperator.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\protoperator.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\protproperty.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\protproperty.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\protstructure.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\protstructure.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\pubclass.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\pubclass.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\pubdelegate.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\pubdelegate.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\pubenum.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\pubenum.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\pubenumeration.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\pubenumeration.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\pubevent.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\pubevent.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\pubextension.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\pubextension.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\pubfield.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\pubfield.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\pubinterface.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\pubinterface.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\pubmethod.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\pubmethod.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\puboperator.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\puboperator.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\pubproperty.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\pubproperty.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\pubstructure.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\pubstructure.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\requirements1a.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\requirements1a.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\requirements1c.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\requirements1c.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\save.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\save.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\save_hover.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\save_hover.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\security.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\security.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\seealso1a.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\seealso1a.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\seealso1c.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\seealso1c.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\static.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\static.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\icons\xna.gif -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\icons\xna.gif
+C:\Program Files\Sandcastle\Presentation\vs2005\scripts\CheckboxMenu.js -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\scripts\CheckboxMenu.js
+C:\Program Files\Sandcastle\Presentation\vs2005\scripts\CommonUtilities.js -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\scripts\CommonUtilities.js
+C:\Program Files\Sandcastle\Presentation\vs2005\scripts\Dropdown.js -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\scripts\Dropdown.js
+C:\Program Files\Sandcastle\Presentation\vs2005\scripts\EventUtilities.js -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\scripts\EventUtilities.js
+C:\Program Files\Sandcastle\Presentation\vs2005\scripts\script_feedBack.js -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\scripts\script_feedBack.js
+C:\Program Files\Sandcastle\Presentation\vs2005\scripts\script_manifold.js -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\scripts\script_manifold.js
+C:\Program Files\Sandcastle\Presentation\vs2005\scripts\SplitScreen.js -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\scripts\SplitScreen.js
+C:\Program Files\Sandcastle\Presentation\vs2005\styles\Presentation.css -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\styles\Presentation.css
+C:\Program Files\Sandcastle\Presentation\vs2005\styles\Whidbey\presentation.css -&gt; D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\styles\Whidbey\presentation.css
+    Last step completed in 00:00:01.1876
+</buildStep>
+<buildStep step="CopyAdditionalContent">
+Copying additional content files...
+No additional content to copy
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="MergeTablesOfContents">
+Merging conceptual and additional tables of contents...
+    Last step completed in 00:00:00.0313
+</buildStep>
+<buildStep step="CreateBuildAssemblerConfigs">
+Creating Sandcastle configuration files...
+    sandcastle.config
+    Last step completed in 00:00:00.0469
+</buildStep>
+<buildStep step="MergeCustomConfigs">
+Merging custom build component configurations
+D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\sandcastle.config
+    No additional help attributes defined.  The 'HTML Help 2 Attributes' component was not added.
+    Last step completed in 00:00:00.1406
+</buildStep>
+<buildStep step="BuildReferenceTopics">
+Building reference help topics...
+[C:\WINDOWS\Microsoft.NET\Framework\v3.5\MSBuild.exe]
+BuildReferenceTopics:
+  BuildAssembler (v2.4.10520.1)
+  Copyright &#184; Microsoft 2006
+  Info: CopyFromFileComponent: Instantiating component.
+  Info: CopyFromFileComponent: Loading data file 'C:\Program Files\Sandcastle\Presentation\vs2005\Transforms\skeleton.xml'.
+  Info: CopyFromIndexComponent: Instantiating component.
+  Info: CopyFromIndexComponent: Searching for files that match '*.xml'.
+  Info: CopyFromIndexComponent: Searching for files that match 'reflection.xml'.
+  Info: CopyFromIndexComponent: Indexed 170164 elements in 107 files.
+  Info: CopyFromIndexComponent: Loaded 0 copy components.
+  Info: CopyFromIndexComponent: Instantiating component.
+  Info: CopyFromIndexComponent: Loaded 0 copy components.
+  Info: ForEachComponent: Instantiating component.
+  Info: ForEachComponent: Loading subcomponents.
+  Info: CopyFromIndexComponent: Instantiating component.
+  Info: CopyFromIndexComponent: Loaded 0 copy components.
+  Info: ForEachComponent: Loaded 1 subcomponents.
+  Info: ForEachComponent: Instantiating component.
+  Info: ForEachComponent: Loading subcomponents.
+  Info: CopyFromIndexComponent: Instantiating component.
+  Info: CopyFromIndexComponent: Loaded 0 copy components.
+  Info: ForEachComponent: Loaded 1 subcomponents.
+  Info: ForEachComponent: Instantiating component.
+  Info: ForEachComponent: Loading subcomponents.
+  Info: CopyFromIndexComponent: Instantiating component.
+  Info: CopyFromIndexComponent: Loaded 0 copy components.
+  Info: ForEachComponent: Loaded 1 subcomponents.
+  Info: IfThenComponent: Instantiating component.
+  Info: SyntaxComponent: Instantiating component.
+  Info: SyntaxComponent: Loaded 3 syntax generators.
+  Info: CopyFromIndexComponent: Instantiating component.
+  Info: CopyFromIndexComponent: Searching for files that match 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\*.xml'.
+  Warn: CopyFromIndexComponent: Entries for the key 'T:System.Data.SqlClient.SqlCommand' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlCommand.#ctor' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlCommand.#ctor(System.String)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlCommand.#ctor(System.String,System.Data.SqlClient.SqlConnection)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlCommand.#ctor(System.String,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlCommand.Cancel' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlCommand.CommandText' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlCommand.CommandTimeout' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlCommand.CommandType' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlCommand.Connection' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlCommand.CreateParameter' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlCommand.ExecuteNonQuery' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlCommand.ExecuteReader' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlCommand.ExecuteReader(System.Data.CommandBehavior)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlCommand.ExecuteScalar' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlCommand.ExecuteXmlReader' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlCommand.Parameters' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlCommand.Prepare' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlCommand.ResetCommandTimeout' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlCommand.Transaction' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlCommand.UpdatedRowSource' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'T:System.Data.SqlClient.SqlCommandBuilder' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlCommandBuilder.#ctor' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlCommandBuilder.#ctor(System.Data.SqlClient.SqlDataAdapter)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlCommandBuilder.DataAdapter' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlCommandBuilder.DeriveParameters(System.Data.SqlClient.SqlCommand)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlCommandBuilder.GetDeleteCommand' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlCommandBuilder.GetInsertCommand' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlCommandBuilder.GetUpdateCommand' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlCommandBuilder.QuotePrefix' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlCommandBuilder.QuoteSuffix' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'T:System.Data.SqlClient.SqlConnection' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlConnection.#ctor' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlConnection.#ctor(System.String)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlConnection.BeginTransaction' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlConnection.BeginTransaction(System.Data.IsolationLevel)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlConnection.BeginTransaction(System.Data.IsolationLevel,System.String)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlConnection.BeginTransaction(System.String)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlConnection.ChangeDatabase(System.String)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlConnection.Close' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlConnection.ConnectionString' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlConnection.ConnectionTimeout' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlConnection.CreateCommand' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlConnection.Database' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlConnection.DataSource' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'E:System.Data.SqlClient.SqlConnection.InfoMessage' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlConnection.Open' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlConnection.PacketSize' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlConnection.ServerVersion' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlConnection.State' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlConnection.WorkstationId' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'T:System.Data.SqlClient.SqlDataAdapter' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataAdapter.#ctor' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataAdapter.#ctor(System.Data.SqlClient.SqlCommand)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataAdapter.#ctor(System.String,System.Data.SqlClient.SqlConnection)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataAdapter.#ctor(System.String,System.String)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlDataAdapter.DeleteCommand' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlDataAdapter.InsertCommand' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'E:System.Data.SqlClient.SqlDataAdapter.RowUpdated' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'E:System.Data.SqlClient.SqlDataAdapter.RowUpdating' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlDataAdapter.SelectCommand' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlDataAdapter.UpdateCommand' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'T:System.Data.SqlClient.SqlDataReader' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.Close' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlDataReader.Depth' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlDataReader.FieldCount' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetBoolean(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetByte(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetBytes(System.Int32,System.Int64,System.Byte[],System.Int32,System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetChar(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetChars(System.Int32,System.Int64,System.Char[],System.Int32,System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetDataTypeName(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetDateTime(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetDecimal(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetDouble(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetFieldType(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetFloat(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetGuid(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetInt16(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetInt32(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetInt64(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetName(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetOrdinal(System.String)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetSchemaTable' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetSqlBinary(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetSqlBoolean(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetSqlByte(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetSqlDateTime(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetSqlDecimal(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetSqlDouble(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetSqlGuid(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetSqlInt16(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetSqlInt32(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetSqlInt64(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetSqlMoney(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetSqlSingle(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetSqlString(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetSqlValue(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetSqlValues(System.Object[])' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetString(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetValue(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.GetValues(System.Object[])' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlDataReader.IsClosed' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.IsDBNull(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlDataReader.Item(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlDataReader.Item(System.String)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.NextResult' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlDataReader.Read' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlDataReader.RecordsAffected' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'T:System.Data.SqlClient.SqlError' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlError.Class' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlError.LineNumber' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlError.Message' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlError.Number' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlError.Procedure' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlError.Server' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlError.Source' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlError.State' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlError.ToString' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'T:System.Data.SqlClient.SqlErrorCollection' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlErrorCollection.CopyTo(System.Array,System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlErrorCollection.Count' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlErrorCollection.GetEnumerator' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlErrorCollection.Item(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'T:System.Data.SqlClient.SqlException' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlException.Class' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlException.Errors' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlException.LineNumber' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlException.Number' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlException.Procedure' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlException.Server' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlException.Source' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlException.State' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'T:System.Data.SqlClient.SqlInfoMessageEventArgs' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlInfoMessageEventArgs.Errors' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlInfoMessageEventArgs.Message' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlInfoMessageEventArgs.Source' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlInfoMessageEventArgs.ToString' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'T:System.Data.SqlClient.SqlInfoMessageEventHandler' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'T:System.Data.SqlClient.SqlParameter' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameter.#ctor' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameter.#ctor(System.String,System.Data.SqlDbType)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameter.#ctor(System.String,System.Data.SqlDbType,System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameter.#ctor(System.String,System.Data.SqlDbType,System.Int32,System.Data.ParameterDirection,System.Boolean,System.Byte,System.Byte,System.String,System.Data.DataRowVersion,System.Object)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameter.#ctor(System.String,System.Data.SqlDbType,System.Int32,System.String)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameter.#ctor(System.String,System.Object)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlParameter.DbType' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlParameter.Direction' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlParameter.IsNullable' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlParameter.Offset' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlParameter.ParameterName' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlParameter.Precision' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlParameter.Scale' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlParameter.Size' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlParameter.SourceColumn' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlParameter.SourceVersion' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlParameter.SqlDbType' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameter.ToString' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlParameter.Value' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'T:System.Data.SqlClient.SqlParameterCollection' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameterCollection.Add(System.Data.SqlClient.SqlParameter)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameterCollection.Add(System.Object)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameterCollection.Add(System.String,System.Data.SqlDbType)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameterCollection.Add(System.String,System.Data.SqlDbType,System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameterCollection.Add(System.String,System.Data.SqlDbType,System.Int32,System.String)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameterCollection.Add(System.String,System.Object)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameterCollection.AddWithValue(System.String,System.Object)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameterCollection.Clear' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameterCollection.Contains(System.Object)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameterCollection.Contains(System.String)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameterCollection.CopyTo(System.Array,System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlParameterCollection.Count' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameterCollection.GetEnumerator' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameterCollection.IndexOf(System.Object)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameterCollection.IndexOf(System.String)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameterCollection.Insert(System.Int32,System.Object)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlParameterCollection.Item(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlParameterCollection.Item(System.String)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameterCollection.Remove(System.Object)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameterCollection.RemoveAt(System.Int32)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlParameterCollection.RemoveAt(System.String)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'T:System.Data.SqlClient.SqlRowUpdatedEventArgs' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlRowUpdatedEventArgs.#ctor(System.Data.DataRow,System.Data.IDbCommand,System.Data.StatementType,System.Data.Common.DataTableMapping)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlRowUpdatedEventArgs.Command' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'T:System.Data.SqlClient.SqlRowUpdatedEventHandler' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'T:System.Data.SqlClient.SqlRowUpdatingEventArgs' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlRowUpdatingEventArgs.#ctor(System.Data.DataRow,System.Data.IDbCommand,System.Data.StatementType,System.Data.Common.DataTableMapping)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlRowUpdatingEventArgs.Command' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'T:System.Data.SqlClient.SqlRowUpdatingEventHandler' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'T:System.Data.SqlClient.SqlTransaction' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlTransaction.Commit' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlTransaction.Connection' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'P:System.Data.SqlClient.SqlTransaction.IsolationLevel' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlTransaction.Rollback' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlTransaction.Rollback(System.String)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Warn: CopyFromIndexComponent: Entries for the key 'M:System.Data.SqlClient.SqlTransaction.Save(System.String)' occur in both 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.SqlClient.xml' and 'C:\WINDOWS\Microsoft.NET\Framework\v2.0.50727\fr\System.Data.xml'. The last entry will be used.
+  Info: CopyFromIndexComponent: Searching for files that match 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\TracaCom.XML'.
+  Info: CopyFromIndexComponent: Indexed 85892 elements in 66 files.
+  Info: CopyFromIndexComponent: Loaded 0 copy components.
+  Info: ForEachComponent: Instantiating component.
+  Info: ForEachComponent: Loading subcomponents.
+  Info: IfThenComponent: Instantiating component.
+  Info: CopyFromIndexComponent: Instantiating component.
+  Info: CopyFromIndexComponent: Loaded 0 copy components.
+  Info: CopyFromIndexComponent: Instantiating component.
+  Info: CopyFromIndexComponent: Loaded 0 copy components.
+  Info: ForEachComponent: Loaded 2 subcomponents.
+  Info: CopyFromIndexComponent: Instantiating component.
+  Info: CopyFromIndexComponent: Loaded 0 copy components.
+  Info: ShowMissingComponent: Instantiating component.
+  Info: ShowMissingComponent: 
+      [Sandcastle Help File Builder BuildAssembler Components, version 1.8.0.2]
+      Show Missing Documentation Component. Copyright &#184; 2006-2009, Eric Woodruff, All Rights Reserved
+      http://SHFB.CodePlex.com
+  Info: ShowMissingComponent:   All Show Missing options are disabled.  The component will do nothing.
+  Info: VersionInfoComponent: Instantiating component.
+  Info: VersionInfoComponent: 
+      [Sandcastle Help File Builder BuildAssembler Components, version 1.8.0.2]
+      Version Information Component. Copyright &#184; 2006-2009, Eric Woodruff, All Rights Reserved
+      http://SHFB.CodePlex.com
+  Info: CodeBlockComponent: Instantiating component.
+  Info: CodeBlockComponent: 
+      [Sandcastle Help File Builder BuildAssembler Components, version 1.8.0.2]
+      Code Block Component. Copyright &#184; 2006-2009, Eric Woodruff, All Rights Reserved.
+      Portions copyright (c) 2003, Jonathan de Halleux, All rights reserved.
+      http://SHFB.CodePlex.com
+  Info: TransformComponent: Instantiating component.
+  Info: PostTransformComponent: Instantiating component.
+  Info: PostTransformComponent: 
+      [Sandcastle Help File Builder BuildAssembler Components, version 1.8.0.2]
+      Post-Transform Component. Copyright &#184; 2006-2009, Eric Woodruff, All Rights Reserved
+      http://SHFB.CodePlex.com
+  Info: SharedContentComponent: Instantiating component.
+  Info: SharedContentComponent: Searching for files that match 'C:\Program Files\Sandcastle\Presentation\vs2005\content\shared_content.xml'.
+  Info: SharedContentComponent: Loading shared content file 'C:\Program Files\Sandcastle\Presentation\vs2005\content\shared_content.xml'.
+  Info: SharedContentComponent: Found 1 files in C:\Program Files\Sandcastle\Presentation\vs2005\content\shared_content.xml.
+  Info: SharedContentComponent: Searching for files that match 'C:\Program Files\Sandcastle\Presentation\vs2005\content\reference_content.xml'.
+  Info: SharedContentComponent: Loading shared content file 'C:\Program Files\Sandcastle\Presentation\vs2005\content\reference_content.xml'.
+  Info: SharedContentComponent: Found 1 files in C:\Program Files\Sandcastle\Presentation\vs2005\content\reference_content.xml.
+  Info: SharedContentComponent: Searching for files that match 'C:\Program Files\Sandcastle\Presentation\shared\content\syntax_content.xml'.
+  Info: SharedContentComponent: Loading shared content file 'C:\Program Files\Sandcastle\Presentation\shared\content\syntax_content.xml'.
+  Info: SharedContentComponent: Found 1 files in C:\Program Files\Sandcastle\Presentation\shared\content\syntax_content.xml.
+  Info: SharedContentComponent: Searching for files that match 'C:\Program Files\Sandcastle\Presentation\vs2005\content\feedback_content.xml'.
+  Info: SharedContentComponent: Loading shared content file 'C:\Program Files\Sandcastle\Presentation\vs2005\content\feedBack_content.xml'.
+  Info: SharedContentComponent: Found 1 files in C:\Program Files\Sandcastle\Presentation\vs2005\content\feedback_content.xml.
+  Info: SharedContentComponent: Searching for files that match 'SharedBuilderContent.xml'.
+  Info: SharedContentComponent: Loading shared content file 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\SharedBuilderContent.xml'.
+  Info: SharedContentComponent: Overriding shared content item 'roottopictitle' with value in file 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\SharedBuilderContent.xml'.
+  Info: SharedContentComponent: Overriding shared content item 'rootlink' with value in file 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\SharedBuilderContent.xml'.
+  Info: SharedContentComponent: Overriding shared content item 'runningheadertext' with value in file 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\SharedBuilderContent.xml'.
+  Info: SharedContentComponent: Overriding shared content item 'locationinformation' with value in file 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\SharedBuilderContent.xml'.
+  Info: SharedContentComponent: Overriding shared content item 'assemblynameandmodule' with value in file 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\SharedBuilderContent.xml'.
+  Info: SharedContentComponent: Overriding shared content item 'copycode' with value in file 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\SharedBuilderContent.xml'.
+  Info: SharedContentComponent: Overriding shared content item 'locale' with value in file 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\SharedBuilderContent.xml'.
+  Info: SharedContentComponent: Found 1 files in SharedBuilderContent.xml.
+  Info: SharedContentComponent: Searching for files that match 'PresentationStyleBuilderContent.xml'.
+  Info: SharedContentComponent: Loading shared content file 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\PresentationStyleBuilderContent.xml'.
+  Info: SharedContentComponent: Overriding shared content item 'header' with value in file 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\PresentationStyleBuilderContent.xml'.
+  Info: SharedContentComponent: Overriding shared content item 'footer' with value in file 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\PresentationStyleBuilderContent.xml'.
+  Info: SharedContentComponent: Overriding shared content item 'fb_alias' with value in file 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\PresentationStyleBuilderContent.xml'.
+  Info: SharedContentComponent: Overriding shared content item 'fb_product' with value in file 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\PresentationStyleBuilderContent.xml'.
+  Info: SharedContentComponent: Overriding shared content item 'fb_body' with value in file 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\PresentationStyleBuilderContent.xml'.
+  Info: SharedContentComponent: Overriding shared content item 'fb_send' with value in file 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\PresentationStyleBuilderContent.xml'.
+  Info: SharedContentComponent: Overriding shared content item 'fb_headerfeedback' with value in file 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\PresentationStyleBuilderContent.xml'.
+  Info: SharedContentComponent: Overriding shared content item 'feedback_alias' with value in file 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\PresentationStyleBuilderContent.xml'.
+  Info: SharedContentComponent: Overriding shared content item 'feedback_product' with value in file 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\PresentationStyleBuilderContent.xml'.
+  Info: SharedContentComponent: Overriding shared content item 'feedback_body' with value in file 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\PresentationStyleBuilderContent.xml'.
+  Info: SharedContentComponent: Found 1 files in PresentationStyleBuilderContent.xml.
+  Info: SharedContentComponent: Loaded 581 shared content items.
+  Info: ResolveReferenceLinksComponent2: Instantiating component.
+  Info: ResolveReferenceLinksComponent2: Creating MSDN URL resolver.
+  Info: ResolveReferenceLinksComponent2: Searching directory 'C:\Program Files\Sandcastle\Data\Reflection' for targets files of the form '*.xml'.
+  Info: ResolveReferenceLinksComponent2: Searching directory 'D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working' for targets files of the form 'reflection.xml'.
+  Info: ResolveReferenceLinksComponent2: Loaded 170164 reference targets.
+  Info: SaveComponent: Instantiating component.
+  Info: BuildAssembler: Building topic N:TracaCom.FonctionsMDT
+  Info: BuildAssembler: Building topic T:TracaCom.FonctionsMDT.FonctionsMDT
+  Info: BuildAssembler: Building topic AllMembers.T:TracaCom.FonctionsMDT.FonctionsMDT
+  Info: BuildAssembler: Building topic Methods.T:TracaCom.FonctionsMDT.FonctionsMDT
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.#ctor
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.AutorisationPassage(System.String,System.String,System.String,System.String,System.String,System.String,System.Int32@,System.String@,System.Boolean@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.ConfigurationBase(System.String,System.Int32,System.String,System.String,System.String,System.Boolean,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.ConfigurationBaseDyn(System.String,System.Int32,System.String,System.String,System.String,System.String,System.Boolean,System.Boolean@,System.Int32@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.ControlFlux(System.String,System.String,System.String,System.String,System.String,System.String,System.Int32@,System.String@,System.Boolean@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.DeconnexionBase(System.Boolean@,System.Int32@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.EcritureCle(System.String,System.String,System.String,System.String,System.String[],System.String[]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.EnregistrementErreur(System.String,System.Int64,System.String@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.EnregistrementItemLotProduitSqa(System.String,System.String,System.String,System.Int64,System.Int64@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.EnregistrementLienNumSerie(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Int64,System.Int64@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.EnregistrementLog(System.Int64,System.String,System.String,System.String,System.Int64@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.EnregistrementMvtTest(System.String,System.String,System.String,System.String,System.Boolean,System.Boolean,System.Decimal,System.Single,System.String,System.String,System.String,System.String,System.String,System.Int64@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.EnregistrementNumSerie(System.String,System.String,System.String,System.String,System.String,System.String,System.Int64@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.EnregistrementProprieteNumSerie(System.String,System.String,System.String,System.String,System.String,System.Int64@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.EnregistrementTableauTestsMesures(System.Int64,System.String[0:,0:],System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.EnregistrementTestMesure(System.Int64,System.String,System.String,System.Decimal,System.String,System.String,System.String,System.Int64@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.EnregistrementTrace(System.Int64,System.String,System.Int64@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.EnregistrementTypePosteVariable(System.String,System.String,System.String,System.Int64@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.GenerationNumSerie(System.String,System.String,System.String[],System.String@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.GenerationNumSerieClient(System.String,System.String[],System.String@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.LectureCle(System.String,System.String,System.String,System.String,System.String[],System.String[]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.LiberationCle(System.String,System.String,System.String,System.String,System.Int64@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.LiberationCles(System.String,System.String,System.String,System.String,System.Int64[0:,0:]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.ModificationPropriete(System.String,System.String,System.String,System.String,System.Int64@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.ModificationProprieteNumSerie(System.String,System.String,System.String,System.String,System.String,System.Int64@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.ModificationStatutNumSerie(System.String,System.String,System.String,System.String,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.ModificationTypePosteVariable(System.String,System.String,System.String,System.Int64@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.NettoyageCle(System.String,System.String,System.String,System.String,System.Int64@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.NettoyageDisqueDur(System.String,System.String,System.Boolean@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationCle(System.String,System.String,System.String,System.String,System.String[],System.String[]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationCles(System.String,System.String,System.String,System.String,System.String[],System.String[0:,0:]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationClesParProduit(System.String,System.String,System.String[0:,0:]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationDateHeure(System.Int16@,System.Int16@,System.Int16@,System.Int16@,System.Int16@,System.Int16@,System.Int16@,System.Int16@,System.Int16@,System.Int16@,System.Int16@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationLienProduitNomenclatureComposantReference(System.String,System.String,System.Int64@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationLigneProductionParPoste(System.String,System.String@,System.String@,System.Int32@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationLotProduitSqa(System.String,System.String,System.Int64@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationMasqueEtiquette(System.String,System.String,System.String,System.String,System.String,System.String@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationMasqueLogoEtiquette(System.String,System.String,System.String,System.String,System.String,System.String@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationMvtTestDernier(System.String,System.String,System.String,System.String,System.Int64@,System.Boolean@,System.String@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationMvtTestDernierGlobal(System.String,System.String,System.String,System.Int64@,System.Boolean@,System.String@,System.String@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationMvtTestDernierSansReimpression(System.String,System.String,System.String,System.String,System.Int64@,System.Boolean@,System.String@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationMvtTestDernierTypePoste(System.String,System.String,System.String,System.String,System.Int64@,System.Boolean@,System.String@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationMvtTestsParTypePoste(System.String,System.String,System.String,System.String,System.String[0:,0:]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationNumSerie(System.String,System.String,System.String,System.Int64@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationNumSerieParProprieteNumSerie(System.String,System.String,System.String[0:,0:]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationNumSeries(System.String,System.String,System.String,System.String[]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationNumSeriesEnfants(System.String,System.String,System.String,System.String[0:,0:]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationNumSeriesParents(System.String,System.String,System.String,System.String[0:,0:]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationNumSeriesParNumSerie(System.String,System.String,System.String[0:,0:]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationNumSerieStatut(System.String,System.String,System.String,System.String@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationPosteVariable(System.String,System.String,System.String@,System.Int64@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationPosteVariables(System.String,System.String[0:,0:]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationProduitInformations(System.String,System.String,System.String@,System.String@,System.String@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationProduitNumSerie(System.String,System.String,System.String,System.String@,System.String@,System.String@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationProduitsEnfants(System.String,System.String,System.String[0:,0:]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationProduitsParents(System.String,System.String,System.String[0:,0:]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationProduitsParPoste(System.String,System.String[0:,0:]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationProprieteNumSerie(System.String,System.String,System.String,System.String,System.String@,System.Int64@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationProprietes(System.String,System.String,System.String[0:,0:]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationProprietesNumSerie(System.String,System.String,System.String,System.String[0:,0:]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationProprietesParPoste(System.String,System.String,System.String,System.String[0:,0:]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationTypePosteVariable(System.String,System.String,System.String@,System.Int64@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationTypePosteVariables(System.String,System.String[0:,0:]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.RecuperationTypeTestsParProduitParPoste(System.String,System.String,System.String,System.String[0:,0:]@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.SuppressionLienNumSerie(System.String,System.String,System.String,System.String,System.String,System.String,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.SuppressionProprieteNumSerie(System.String,System.String,System.String,System.String,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.SuppressionTypePosteVariable(System.String,System.String,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.VerificationPalettisationDisqueDur(System.String,System.String,System.Boolean@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: BuildAssembler: Building topic M:TracaCom.FonctionsMDT.FonctionsMDT.VerificationProprieteNumSerieDoublon(System.String,System.String,System.Int32@,System.Boolean@,System.Int32@,System.String@,System.String@)
+  Info: Processed 73 topics
+    Last step completed in 00:00:52.1273
+</buildStep>
+<buildStep step="GenerateIntermediateTableOfContents">
+Generating intermediate table of contents file...
+[C:\WINDOWS\Microsoft.NET\Framework\v3.5\MSBuild.exe]
+GenerateIntermediateTOC:
+  XslTransform (v2.4.10520.1)
+  Copyright &#184; Microsoft 2005-2006
+  Info: Applying XSL transformation 'C:\Program Files\Sandcastle\ProductionTransforms\CreateVSToc.xsl'.
+    Last step completed in 00:00:00.8750
+</buildStep>
+<buildStep step="ExtractingHtmlInfo">
+Extracting HTML info for Help 1.x and/or website...
+[C:\WINDOWS\Microsoft.NET\Framework\v3.5\MSBuild.exe]
+Sandcastle Help File Builder HTML Extract, version 1.8.0.2
+Copyright &#184; 2008-2009, Eric Woodruff, All Rights Reserved
+E-Mail: Eric@EWoodruff.us
+
+Using LCID '1036', code page '1252', encoding charset 'Windows-1252'.
+Processed 73 HTML files
+Sorting keywords and generating See Also indices
+Saving Help 1.x keyword index to D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\TracaCom.hhk
+Saving Help 1.x table of contents to D:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\TracaCom.hhc
+    Last step completed in 00:00:00.5625
+</buildStep>
+<buildStep step="GenerateHelpFormatTableOfContents">
+Generating HTML Help 1.x table of contents file...
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="UpdateTableOfContents">
+Updating table of contents with additional content items and determining default topic...
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="GenerateHelpFileIndex">
+Generating HTML Help 1.x index file...
+    Last step completed in 00:00:00.0156
+</buildStep>
+<buildStep step="GenerateHelpProject">
+Generating HTML Help 1.x project file...
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="CompilingHelpFile">
+Compiling HTML Help 1.x file...
+[C:\WINDOWS\Microsoft.NET\Framework\v3.5\MSBuild.exe]
+Build1xHelpFile:
+  Microsoft HTML Help Compiler 4.74.8702
+  
+  
+  
+  Compiling d:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\TracaCom.chm
+  
+  
+  
+  
+  
+  Compile time: 0 minutes, 5 seconds
+  
+  75	Topics
+  
+  864	Local links
+  
+  3,129	Internet links
+  
+  0	Graphics
+  
+  
+  
+  
+  
+  Created d:\Mes documents\Visual Studio 2005\Projects\TracaCom\Sandcastle\Aide\Working\Output\TracaCom.chm, 248,279 bytes
+  
+  Compression decreased file by 1,471,210 bytes.
+  
+    Last step completed in 00:00:07.1253
+</buildStep>
+<buildStep step="CleanIntermediates">
+Removing intermediate files...
+    Last step completed in 00:00:00.0469
+</buildStep>
+<buildStep step="Completed">
+
+Build completed successfully at 09/21/2011 11:06 .  Total time: 00:01:10,1125
+
+</buildStep>
+</shfbBuild>

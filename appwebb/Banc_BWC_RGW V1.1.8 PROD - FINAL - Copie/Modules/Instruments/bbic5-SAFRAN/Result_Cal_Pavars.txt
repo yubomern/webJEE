@@ -1,0 +1,26 @@
+root
+
+f5670eofr login: root
+Password: root
+
+root@f5670eofr:~# wl -i wl0 srwrite 552 0xC63C 
+wl -i wl0 srwrite 552 0xC63C 
+root@f5670eofr:~# wl -i wl0 srwrite 554 0xD6BC 
+wl -i wl0 srwrite 554 0xD6BC 
+root@f5670eofr:~# wl -i wl0 srwrite 556 0x0038 
+wl -i wl0 srwrite 556 0x0038 
+root@f5670eofr:~# wl -i wl0 srwrite 1268 0xFBDA 
+wl -i wl0 srwrite 1268 0xFBDA 
+root@f5670eofr:~# wl -i wl0 srwrite 1270 0xFC00 
+wl -i wl0 srwrite 1270 0xFC00 
+root@f5670eofr:~# wl -i wl1 srwrite 1928 0x003E 
+wl -i wl1 srwrite 1928 0x003E 
+root@f5670eofr:~# wl -i wl1 srwrite 1930 0x0000 
+wl -i wl1 srwrite 1930 0x0000 
+root@f5670eofr:~# wl -i wl1 srwrite 1932 0x10BE 
+wl -i wl1 srwrite 1932 0x10BE 
+root@f5670eofr:~# wl -i wl1 srwrite 1942 0x8000 
+wl -i wl1 srwrite 1942 0x8000 
+root@f5670eofr:~# reboot 
+reboot 
+root@f5670eofr:~# 

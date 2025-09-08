@@ -1,0 +1,1 @@
+valeur:50.34dB:PASS;

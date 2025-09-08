@@ -1,0 +1,133 @@
+********************************************************************************
+UUT Report
+Station ID:                   BNR-RGTR1215
+Serial Number:                NONE
+Date:                         jeudi 14 septembre 2017
+Time:                         17:41:54
+Operator:                     administrator
+Execution Time:               0.6920005 seconds
+Number of Results:            49
+UUT Result:                   Passed
+********************************************************************************
+
+Begin Sequence: MainSequence
+(C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\read_ini_file.seq)
+
+trace:                         Done
+Extraction_msg1:               Passed
+     Module Time:              0.0363795
+
+   Begin Sequence: ExtractValueFromBuffer
+   (C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\Tool_Telnet.seq)
+
+   StartIndexOfDownloadValue:     Done
+   EndIndexOfDownloadValue:       Done
+   If {True}:                     Done
+      ExtractDownloadValue:          Done
+   End If:                        Done
+
+   End Sequence: ExtractValueFromBuffer
+
+Extraction_msg2:               Passed
+     Module Time:              0.037278
+
+   Begin Sequence: ExtractValueFromBuffer
+   (C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\Tool_Telnet.seq)
+
+   StartIndexOfDownloadValue:     Done
+   EndIndexOfDownloadValue:       Done
+   If {True}:                     Done
+      ExtractDownloadValue:          Done
+   End If:                        Done
+
+   End Sequence: ExtractValueFromBuffer
+
+Extraction_msg3:               Passed
+     Module Time:              0.2071906
+
+   Begin Sequence: ExtractValueFromBuffer
+   (C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\Tool_Telnet.seq)
+
+   StartIndexOfDownloadValue:     Done
+   EndIndexOfDownloadValue:       Done
+   If {True}:                     Done
+      ExtractDownloadValue:          Done
+   End If:                        Done
+
+   End Sequence: ExtractValueFromBuffer
+
+Extraction_msg4:               Passed
+     Module Time:              0.0734423
+
+   Begin Sequence: ExtractValueFromBuffer
+   (C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\Tool_Telnet.seq)
+
+   StartIndexOfDownloadValue:     Done
+   EndIndexOfDownloadValue:       Done
+   If {True}:                     Done
+      ExtractDownloadValue:          Done
+   End If:                        Done
+
+   End Sequence: ExtractValueFromBuffer
+
+Extraction_msg5:               Passed
+     Module Time:              0.0393998
+
+   Begin Sequence: ExtractValueFromBuffer
+   (C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\Tool_Telnet.seq)
+
+   StartIndexOfDownloadValue:     Done
+   EndIndexOfDownloadValue:       Done
+   If {True}:                     Done
+      ExtractDownloadValue:          Done
+   End If:                        Done
+
+   End Sequence: ExtractValueFromBuffer
+
+Extraction_msg6:               Passed
+     Module Time:              0.0240037
+
+   Begin Sequence: ExtractValueFromBuffer
+   (C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\Tool_Telnet.seq)
+
+   StartIndexOfDownloadValue:     Done
+   EndIndexOfDownloadValue:       Done
+   If {True}:                     Done
+      ExtractDownloadValue:          Done
+   End If:                        Done
+
+   End Sequence: ExtractValueFromBuffer
+
+Extraction_@ip_server:         Passed
+     Module Time:              0.0439201
+
+   Begin Sequence: ExtractValueFromBuffer
+   (C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\Tool_Telnet.seq)
+
+   StartIndexOfDownloadValue:     Done
+   EndIndexOfDownloadValue:       Done
+   If {True}:                     Done
+      ExtractDownloadValue:          Done
+   End If:                        Done
+
+   End Sequence: ExtractValueFromBuffer
+
+Extraction_@ip_carte:          Passed
+     Module Time:              0.0426316
+
+   Begin Sequence: ExtractValueFromBuffer
+   (C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\Tool_Telnet.seq)
+
+   StartIndexOfDownloadValue:     Done
+   EndIndexOfDownloadValue:       Done
+   If {True}:                     Done
+      ExtractDownloadValue:          Done
+   End If:                        Done
+
+   End Sequence: ExtractValueFromBuffer
+
+
+End Sequence: MainSequence
+
+End UUT Report
+

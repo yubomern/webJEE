@@ -1,0 +1,42 @@
+-nologo
+-out:c:\BCUS\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Release\Telnet.dll
+-def:c:\BCUS\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Release\Telnet.dll.defs
+-implib:c:\BCUS\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Release\Telnet.lib
+-ignoreexports
+-dependenciesMapFile:c:\BCUS\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Release\dependencies.lnk.in
+-arch:x86
+-timestamp
+-res:c:\BCUS\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Release\resources.res
+-entry:_CVIDllMainStartupCode@12
+-base:0x10000000
+-linked:c:\BCUS\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Release\linkersummary.txt
+-dlldeps:c:\BCUS\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Release\dlldependencies.txt
+-licensing:c:\BCUS\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Release\linkerlicensing.txt
+-browsedeps:c:\BCUS\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Release\moduledependencies.txt
+-stackreserve:1048576
+-stackcommit:4096
+-in:c:\BCUS\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Release\Telnet_Conf.obj
+-in:c:\BCUS\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Release\Telnet_Main.obj
+-in:c:\BCUS\Modules\Instruments\Telnet\Sources\cvibuild.Telnet\Release\Telnet_Meas.obj
+-more:c:\program files\national instruments\cvi2015\bin\msvc\cvistart.lib
+-more:c:\program files\national instruments\cvi2015\bin\msvc\cvi.lib
+-more:C:\Program Files\Windows Kits\8.1\Lib\winv6.3\um\x86\advapi32.lib
+-more:c:\ProgramData\National Instruments\CVI2015\bin\msvc\analysis.lib
+-more:c:\Program Files\National Instruments\CVI2015\bin\msvc\cviauto.lib
+-more:c:\Program Files\National Instruments\CVI2015\bin\msvc\cvidotnet.lib
+-more:c:\Program Files\National Instruments\CVI2015\bin\msvc\cvinetstreams.lib
+-more:c:\Program Files\National Instruments\CVI2015\bin\msvc\cvinetv.lib
+-more:c:\Program Files\National Instruments\CVI2015\bin\msvc\cvintwrk.lib
+-more:c:\Program Files\National Instruments\CVI2015\bin\msvc\cvitdms.lib
+-more:C:\Program Files\Windows Kits\8.1\Lib\winv6.3\um\x86\gdi32.lib
+-more:c:\Program Files\National Instruments\CVI2015\bin\msvc\gpib.lib
+-more:c:\Program Files\National Instruments\Shared\CVI\Bin\msvc\ivi.lib
+-more:C:\Program Files\Windows Kits\8.1\Lib\winv6.3\um\x86\kernel32.lib
+-more:c:\Program Files\National Instruments\CVI2015\bin\msvc\nivxi.lib
+-more:c:\Program Files\National Instruments\CVI2015\bin\msvc\omp.lib
+-more:c:\BCUS\Modules\Instruments\Telnet\Sources\Telnet_dbg.lib
+-more:c:\Program Files\National Instruments\CVI2015\toolslib\toolbox\msvc\toolbox.obj
+-more:C:\Program Files\Windows Kits\8.1\Lib\winv6.3\um\x86\user32.lib
+-more:C:\Program Files\Windows Kits\8.1\Lib\winv6.3\um\x86\uuid.lib
+-more:c:\Program Files\National Instruments\Shared\CVI\Bin\msvc\visa.lib
+-more:C:\Program Files\Windows Kits\8.1\Lib\winv6.3\um\x86\winmm.lib

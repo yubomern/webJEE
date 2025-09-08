@@ -1,0 +1,20 @@
+Fichier INI pour commander application serveur:
+
+@IP serveur:10.154.111.155:serverTCP
+@IP produit:192.168.6.1:carte
+
+NB:Pour le test TX: il faut changer le numéro de la position,le path_loss.
+TX1:Test_TX1(position=1,&val_TX1,&val_RMS_Low1,&val_RMS_High1,&val_eutra_n1,&val_eutra_p1,val_Freq_Error1,nom_testeur=bnr-rgtf0005,path_loss=20.80,puissance=23,freq= 1950E6,band=1,bandwidth=3,)band1
+TX2:Test_TX1(position=1,&val_TX1,&val_RMS_Low1,&val_RMS_High1,&val_eutra_n1,&val_eutra_p1,val_Freq_Error1,nom_testeur=bnr-rgtf0005,path_loss=20.5,puissance=23,freq= 1747.5E6,band=3,bandwidth=3,)band3
+TX3:Test_TX1(position=1,&val_TX1,&val_RMS_Low1,&val_RMS_High1,&val_eutra_n1,&val_eutra_p1,val_Freq_Error1,nom_testeur=bnr-rgtf0005,path_loss=21.5,puissance=23,freq= 2535E6,band=7,bandwidth=3,)band7
+TX6:Test_TX1(position=1,&val_TX1,&val_RMS_Low1,&val_RMS_High1,&val_eutra_n1,&val_eutra_p1,val_Freq_Error1,nom_testeur=bnr-rgtf0005,path_loss=19.1,puissance=23,freq= 897.5E6,band=8,bandwidth=3,)band8
+TX4:Test_TX1(position=1,&val_TX1,&val_RMS_Low1,&val_RMS_High1,&val_eutra_n1,&val_eutra_p1,val_Freq_Error1,nom_testeur=bnr-rgtf0005,path_loss=19.5,puissance=23,freq= 847E6,band=20,bandwidth=3,)band20
+TX5:Test_TX1(position=1,&val_TX1,&val_RMS_Low1,&val_RMS_High1,&val_eutra_n1,&val_eutra_p1,val_Freq_Error1,nom_testeur=bnr-rgtf0005,path_loss=13.7,puissance=23,freq= 725.5E6,band=28,bandwidth=3,)band28
+
+NB:Pour le test RX: il faut changer le numéro de la position et le path_loss. 
+RX1:Test_RX1(position=1,path_loss=17.5,puissance=-60,freq=2141e6,,)band1
+RX2:Test_RX1(position=1,path_loss=21.4,puissance=-60,freq=1843.5e6,,)band3
+RX3:Test_RX1(position=1,path_loss=21.4,puissance=-60,freq=2656e6,,)band7
+RX6:Test_RX1(position=1,path_loss=16.3,puissance=-60,freq=943.5e6,,)band8
+RX4:Test_RX1(position=1,path_loss=19.5,puissance=-60,freq=807e6,,)band20
+RX5:Test_RX1(position=1,path_loss=13.4,puissance=-60,freq=781.5e6,,)band28

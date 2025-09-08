@@ -1,0 +1,1 @@
+"C:\BWC_ATR\Modules\Instruments\TST10\TST10.exe" /r:"C:\BWC_ATR\Modules\Instruments\TST10\Check_cal_sup_5G.txt" /o:"C:\BWC_ATR\Modules\Instruments\TST10\Check_cal_sup_result_5G.txt" /m

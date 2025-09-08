@@ -1,0 +1,26 @@
+BCM947189 Broadband Router
+Login: admin
+ admin
+ Password: admin
+
+ > sh
+sh
+
+
+BusyBox v1.28.3 (2018-10-05 17:04:25 CEST) built-in shell (ash)
+
+# rm -f /data/.kernel_nvram.setting
+rm -f /data/.kernel_nvram.setting
+# exit
+exit
+
+
+BusyBox v1.28.3 (2018-10-05 17:04:25 CEST) built-in shell (ash)
+
+# exit
+exit
+ > restoredefault
+restoredefault
+
+The system shell is being reset. Please wait...
+ > 

@@ -1,0 +1,8 @@
+[init_gen]
+Class="Function"
+Prototype="void init_gen(unsigned long *handle, char ip_instrument[1024], char WaveForm[1024], int *error_occured);"
+
+[change_freq_power]
+Class="Function"
+Prototype="int change_freq_power(unsigned long handle, double freq, double power, int *error_occured);"
+

@@ -1,0 +1,57 @@
+
+Configuration IP de Windows
+
+
+Carte Ethernet ETH5 :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6 de liaison locale. . . . .: fe80::3d7b:fdf0:600a:ab25%16
+   Adresse IPv4. . . . . . . . . . . . . .: 192.168.5.50
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Adresse IPv4. . . . . . . . . . . . . .: 192.168.6.10
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 
+
+Carte Ethernet IQXEL :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6 de liaison locale. . . . .: fe80::6932:12e7:2f27:ffc3%15
+   Adresse IPv4. . . . . . . . . . . . . .: 192.168.7.50
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 
+
+Carte Ethernet ETH8 :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6 de liaison locale. . . . .: fe80::6883:534e:b140:e03a%13
+   Adresse IPv4. . . . . . . . . . . . . .: 192.168.8.10
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 
+
+Carte Ethernet Sagem :
+
+   Suffixe DNS propre … la connexion. . . : ads.local
+   Adresse IPv6 de liaison locale. . . . .: fe80::4deb:8d6e:d12a:3b3a%11
+   Adresse IPv4. . . . . . . . . . . . . .: 10.154.111.150
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 10.154.111.1
+
+Carte Tunnel isatap.{C87D5317-E9FC-4931-AC93-622CD1145AA2} :
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
+Carte Tunnel isatap.{F003BA50-81C2-4F17-9121-B5BEAFD8CDA1} :
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
+Carte Tunnel isatap.ads.local :
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : ads.local
+
+Carte Tunnel isatap.{E7266CBE-33D5-4232-B72F-6054B2E5FB42} :
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 

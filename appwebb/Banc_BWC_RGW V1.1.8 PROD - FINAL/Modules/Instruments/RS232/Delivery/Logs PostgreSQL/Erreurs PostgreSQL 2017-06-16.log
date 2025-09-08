@@ -1,0 +1,8 @@
+---------------------------------------------------------------------------------------------------------------
+Date      : 16/06/2017 14:01:43
+Poste     : BNR-DESK547397
+Matricule : G547397
+Code      : -2147467259
+Message   : A timeout has occured. If you were establishing a connection, increase Timeout value in ConnectionString. If you were executing a command, increate the CommandTimeout value in ConnectionString or in your NpgsqlCommand object.
+Requete   : 
+

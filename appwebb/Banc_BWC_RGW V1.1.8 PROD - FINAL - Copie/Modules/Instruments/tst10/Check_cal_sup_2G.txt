@@ -1,0 +1,14 @@
+192.168.1.200
+WAIT "login:"
+SEND "root\m"
+WAIT "quantenna #"
+SEND "delete_pd_power_cal 0\m"
+WAIT "quantenna #"
+SEND "delete_dciq_cal_bootcfg 0\m"
+WAIT "quantenna #"
+SEND "echo "delete rf2_rc_calib.cal" > /proc/bootcfg/env\m"
+WAIT "quantenna #"
+
+
+
+

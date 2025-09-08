@@ -1,0 +1,5 @@
+LIBRARY n5182_dbg
+
+EXPORTS
+change_freq_power
+init_gen

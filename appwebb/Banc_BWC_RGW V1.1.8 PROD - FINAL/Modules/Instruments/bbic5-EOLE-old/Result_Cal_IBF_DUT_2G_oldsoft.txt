@@ -1,0 +1,46 @@
+
+ === IMPORTANT ============================
+  Use 'passwd' to set your login password
+  this will disable telnet and enable SSH
+ ------------------------------------------
+
+
+BusyBox v1.22.1 (2018-11-08 14:42:01 CET) built-in shell (ash)
+Enter 'help' for a list of built-in commands.
+
+root@(none):/# cd /bin 
+cd /bin 
+root@(none):/bin# /bin/bcm_srom_write_cal_pavars_2g.sh 
+/bin/bcm_srom_write_cal_pavars_2g.sh 
+
+
+........DONE
+root@(none):/bin# /bin/bcm_srom_read_cal_pavars_2g.sh 
+/bin/bcm_srom_read_cal_pavars_2g.sh 
+name     offset  value
+pa2ga0_b0 610 0x1f6e
+pa2ga1_b0 754 0x1e2d
+pa2ga2_b0 898 0x245b
+pa2ga3_b0 1122 0x20b9
+pa2g40a0_b0 664 0x23e4
+pa2g40a1_b0 808 0x235c
+pa2g40a2_b0 952 0x1d98
+pa2g40a3_b0 1176 0x220e
+DONE
+root@(none):/bin# /bin/bcm_srom_write_calIBF.sh 
+"/bin/bcm_srom_write_calIBF.sh 
+
+
+rpcal2g=0xcbe4
+rpcal2gcore3=0xc6
+rpcal5gb0=0x149b
+rpcal5gb1=0x20a7
+rpcal5gb2=0x21a7
+rpcal5gb3=0x0
+rpcal5gb0core3=0x25
+rpcal5gb1core3=0x31
+rpcal5gb2core3=0x25
+rpcal5gb3core3=0x0
+..........
+DONE
+root@(none):/bin# "

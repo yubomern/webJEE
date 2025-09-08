@@ -1,0 +1,105 @@
+[_ActiveBoutonArret]
+callConv = 102
+name = ActiveBoutonArret
+paramSize = 4
+
+[_ActiveBoutonGo]
+callConv = 102
+name = ActiveBoutonGo
+paramSize = 4
+
+[_AfficheTexte]
+callConv = 102
+name = AfficheTexte
+paramSize = 8
+
+[_ConfigPanel]
+callConv = 102
+name = ConfigPanel
+paramSize = 20
+
+[_CreatePanel]
+callConv = 102
+name = CreatePanel
+paramSize = 20
+
+[_DesactiveBoutonArret]
+callConv = 102
+name = DesactiveBoutonArret
+paramSize = 4
+
+[_DesactiveBoutonGo]
+callConv = 102
+name = DesactiveBoutonGo
+paramSize = 4
+
+[_InitPanel]
+callConv = 102
+name = InitPanel
+paramSize = 12
+
+[_RenvoiTexte]
+callConv = 102
+name = RenvoiTexte
+paramSize = 8
+
+[_ResultatTest]
+callConv = 102
+name = ResultatTest
+paramSize = 8
+
+[_ResultatTestAttenteDepannage]
+callConv = 102
+name = ResultatTestAttenteDepannage
+paramSize = 4
+
+[_ResultTest1]
+callConv = 102
+name = ResultTest1
+paramSize = 8
+
+[_ResultTest2]
+callConv = 102
+name = ResultTest2
+paramSize = 8
+
+[_ResultTest3]
+callConv = 102
+name = ResultTest3
+paramSize = 8
+
+[_ResultTest4]
+callConv = 102
+name = ResultTest4
+paramSize = 8
+
+[_ResultTest5]
+callConv = 102
+name = ResultTest5
+paramSize = 8
+
+[_Test1Encours]
+callConv = 102
+name = Test1Encours
+paramSize = 4
+
+[_Test2Encours]
+callConv = 102
+name = Test2Encours
+paramSize = 4
+
+[_Test3Encours]
+callConv = 102
+name = Test3Encours
+paramSize = 4
+
+[_Test4Encours]
+callConv = 102
+name = Test4Encours
+paramSize = 4
+
+[_Test5Encours]
+callConv = 102
+name = Test5Encours
+paramSize = 4
+

@@ -1,0 +1,24 @@
+---------------------------------------------------------------------------------------------------------------
+Date      : 5/26/2020 2:10:08 PM
+Poste     : EZR-BBS0003
+Matricule : atel_rgw
+Code      : -1
+Message   : Une erreur d'E/S s'est produite.
+Requete   : ConfigurationBase
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 5/26/2020 2:10:11 PM
+Poste     : EZR-BBS0003
+Matricule : atel_rgw
+Code      : -1
+Message   : Une erreur d'E/S s'est produite.
+Requete   : RecuperationProduitsParPoste
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 5/26/2020 2:10:57 PM
+Poste     : EZR-BBS0003
+Matricule : atel_rgw
+Code      : -1
+Message   : Impossible d'écrire les données sur la connexion de transport : Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte.
+Requete   : ConfigurationBase
+

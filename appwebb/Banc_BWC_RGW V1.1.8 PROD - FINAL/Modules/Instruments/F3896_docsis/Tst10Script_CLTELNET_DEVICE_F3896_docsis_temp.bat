@@ -1,0 +1,2 @@
+del %~dsp0Tst10Script_CLTELNET_DEVICE_F3896_DOCSIS_temp_result.txt
+%~dsp0TST10.exe /r:%~dsp0Tst10Script_CLTELNET_DEVICE_F3896_docsis_temp.txt /o:%~dsp0Tst10Script_CLTELNET_DEVICE_F3896_DOCSIS_temp_result.txt /m

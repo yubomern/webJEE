@@ -1,0 +1,4 @@
+=========  V1.0.0 :
+Ajout des seq principales : 
+Vicomm_AttenteEtat
+

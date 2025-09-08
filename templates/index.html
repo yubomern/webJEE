@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Encryption/Decryption</title>
+</head>
+<body>
+    <h1>File Encryption/Decryption</h1>
+
+    <h2>Upload File to Encrypt</h2>
+    <form action="/upload" method="POST" enctype="multipart/form-data">
+        <input type="file" name="file" required>
+        <button type="submit">Upload & Encrypt</button>
+    </form>
+
+    {% if encrypted_aes_key %}
+    <h3>Encrypted AES Key (Hex):</h3>
+    <p>{{ encrypted_aes_key }}</p>
+    <h3>File Path:</h3>
+    <p>{{ file_path }}</p>
+    {% endif %}
+
+    <h2>Decrypt File</h2>
+    <form action="/decrypt" method="POST">
+        <label for="encrypted_aes_key">Encrypted AES Key:</label>
+        <input type="text" name="encrypted_aes_key" required>
+        <label for="file_path">File Path:</label>
+        <input type="text" name="file_path" required>
+        <button type="submit">Decrypt</button>
+    </form>
+
+    {% if decrypted_file_path %}
+    <h3>Decrypted File:</h3>
+    <p><a href="{{ decrypted_file_path }}" download>Download Decrypted File</a></p>
+    {% endif %}
+
+    {% if message %}
+    <p>{{ message }}</p>
+    {% endif %}
+</body>
+</html>

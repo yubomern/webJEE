@@ -1,0 +1,45 @@
+
+soc1 login: root
+root
+quantenna # tftp -g 192.168.1.150 -l verif.sh
+tftp -g 192.168.1.150 -l verif.sh
+quantenna # sed -i 's/\r$//' verif.sh
+sed -i 's/\r$//' verif.sh
+quantenna # sh verif.sh
+sh verif.sh
+ 
+----------
+GOLDEN IMAGE VALIDATION FOR QUANTENNA (v2)
+Firmware : 50.0.56.23
+MAC address 0: 00:26:86:aa:aa:aa
+uboot : v38.8.0.11
+cal_version : V1.20
+golden : SIB2_V4L
+hw_ver : QSR10GU_AX
+----------
+ 
+OK: /mnt/jffs2 is correctly mount
+OK: /mnt/cal_dat is correctly mount
+OK: File /proc/bootcfg/qtn_hw_board_config.bin is found with correct size of 277 and correct md5 (22465544d638b189d533ab0dbd269d2c)
+FAIL: File /mnt/cal_dat/dciq_coefs_2g.bin is missing!!!
+FAIL: File /mnt/cal_dat/dciq_coefs_5g.bin is missing!!!
+FAIL: File /mnt/cal_dat/pdetector_2g.bin is missing!!!
+FAIL: File /mnt/cal_dat/pdetector_5g.bin is missing!!!
+FAIL: File /mnt/cal_dat/rf0_rc_calib.cal is missing!!!
+FAIL: File /mnt/cal_dat/rf1_rc_calib.cal is missing!!!
+FAIL: File /mnt/cal_dat/rf2_rc_calib.cal is missing!!!
+quantenna # set_bootval calstate 1
+set_bootval calstate 1
+bootcfg writes complete
+quantenna # do_backup_env.sh
+do_backup_env.sh
+Backing up u-boot partition ...
+Erasing backup partition ...
+Erasing 64 Kibyte @ 0 --  0 % complete.Erasing 64 Kibyte @ 10000 -- 50 % complete.
+Creating backup...
+128+0 records in
+128+0 records out
+131072 bytes (128.0KB) copied, 0.303464 seconds, 421.8KB/s
+Verifying backup...
+Done
+quantenna # 

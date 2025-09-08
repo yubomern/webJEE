@@ -1,0 +1,14 @@
+
+
+V2.5.0:
+Ajout: Utilitaire_MAIN_FenetreChoixProduitComplet
+	Ajout recuperation SFIN et Indice SFIN
+
+V2.4.0 :
+Ajout : Utilitaire_MAIN_TextePressePapierCTRLV():
+        Copie un texte dans le presse papier et le colle avec CTRL-V
+
+V2.3.0 :
+Ajout : Utilitaire_MAIN_FenetreChoixProduit() pour multilangue
+
+

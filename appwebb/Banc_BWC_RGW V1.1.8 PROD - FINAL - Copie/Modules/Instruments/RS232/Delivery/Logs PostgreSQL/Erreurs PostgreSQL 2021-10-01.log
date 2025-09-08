@@ -1,0 +1,24 @@
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/10/2021 11:16:43
+Poste     : EZR-BBS23215
+Matricule : atel_rgw
+Code      : -2147467259
+Message   : The Connection is broken.
+Requete   : 
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/10/2021 11:27:04
+Poste     : EZR-BBS23215
+Matricule : atel_rgw
+Code      : -1
+Message   : Une erreur d'E/S s'est produite.
+Requete   : ConfigurationBase
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 01/10/2021 11:27:18
+Poste     : EZR-BBS23215
+Matricule : atel_rgw
+Code      : -1
+Message   : Une erreur d'E/S s'est produite.
+Requete   : ConfigurationBase
+

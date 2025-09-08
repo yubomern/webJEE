@@ -1,0 +1,22 @@
+
+Broadcom Corporation Embedded BFC Telnet Server (c) 2000-2008
+
+WARNING:  Access allowed by authorized users only.
+
+Login: telnet
+telnet
+Password: telnet
+
+
+Invalid login...
+
+su
+Login: sagem
+scd /do
+agem
+Password: scan_stop
+
+
+Invalid login...
+
+Login: 

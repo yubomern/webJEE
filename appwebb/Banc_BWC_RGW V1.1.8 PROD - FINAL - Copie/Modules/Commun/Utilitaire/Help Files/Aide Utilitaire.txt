@@ -1,0 +1,54 @@
+Créé une fenetre contenant la liste des Sections d'un fichier ini, et renvoi la chaine qui a été selectionné.
+
+Utilitaire_MAIN_FenetreProduit(char tcCheminIni[100],char *pcProduitChoisit, short *errorOccurred, long *errorCode, char errorMsg[1024]) 
+
+tcCheminIni[100] : Chemin du fichier ini
+*pcProduitChoisit : pointeur de char sur la ligne dans la liste selectionné
+
+
+
+
+exemple de fichier ini :
+
+[553 - ICADD84HD NC]
+:
+:
+
+[537 - ITCD83-250HD CND]
+:
+:
+
+[518 - ICADD82-160HD NC]
+:
+:
+
+
+
+Affiche la liste:
+553 - ICADD84HD NC
+537 - ITCD83-250HD CND
+518 - ICADD82-160HD NC
+
+*********************************************************************************************************************
+crée un fenêtre d'initialisation du testeur : permet de suivre les étapes d'initialisation et de configuration
+des éléments du testeur.
+> Ouvrir le panneau qui est un uir dynamique (ne nécessite pas de fichier uir, il se créé de lui même) en précisant le titre
+	= Utilitaire_MAIN_FenetreInitBancOuverture(char *titre, short *errorOccurred, long *errorCode, char errorMsg[1024]);
+
+> Rentrer toutes les étapes de l'initialisation en renseignant l'intitulé de chaque ligne dans le champs texte
+	= Utilitaire_MAIN_FenetreInitBancAjouteLigne(char *texte, short *errorOccurred, long *errorCode, char errorMsg[1024]);
+
+> Sélectionner la première ligne
+	= Utilitaire_MAIN_FenetreInitBancSelectionPremier(short *errorOccurred, long *errorCode, char errorMsg[1024]);
+
+> Configurer l'état de la première ligne : d'abord EN COURS (etat_0_1_2=2), puis BON (etat_0_1_2=0) ou MAUVAIS (etat_0_1_2=1)
+	= Utilitaire_MAIN_FenetreInitBancEtatLigne(int etat_0_1_2, short *errorOccurred, long *errorCode, char errorMsg[1024]);
+
+> passer à la ligne suivante
+	= Utilitaire_MAIN_FenetreInitBancSelectionSuivant(short *errorOccurred, long *errorCode, char errorMsg[1024]);
+
+> Si toutes les étapes sont ok, fermer le panneau
+	= Utilitaire_MAIN_FenetreInitBancFermeture(short *errorOccurred, long *errorCode, char errorMsg[1024]); 
+
+> Si une étape est mauvaise, le panneau doit être fermé par une action opérateur
+

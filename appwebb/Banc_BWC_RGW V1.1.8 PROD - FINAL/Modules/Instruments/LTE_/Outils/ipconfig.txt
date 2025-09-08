@@ -1,0 +1,23 @@
+
+Configuration IP de Windows
+
+
+Carte Ethernet Connexion au r‚seau local :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6 de liaison locale. . . . .: fe80::c4f8:2a8a:b711:2088%12
+   Adresse IPv4. . . . . . . . . . . . . .: 192.168.5.10
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Adresse IPv4. . . . . . . . . . . . . .: 192.168.6.10
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Adresse IPv4. . . . . . . . . . . . . .: 192.168.20.100
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 
+
+Carte Ethernet Sagem :
+
+   Suffixe DNS propre … la connexion. . . : ads.local
+   Adresse IPv6 de liaison locale. . . . .: fe80::e86f:5975:4dc7:edd3%11
+   Adresse IPv4. . . . . . . . . . . . . .: 10.154.118.27
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 10.154.118.1

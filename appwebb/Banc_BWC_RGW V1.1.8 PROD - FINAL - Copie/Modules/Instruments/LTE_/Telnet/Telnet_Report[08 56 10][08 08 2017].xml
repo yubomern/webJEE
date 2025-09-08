@@ -1,0 +1,2095 @@
+<?xml version="1.0" encoding="iso-8859-1" ?><?xml-stylesheet type="text/xsl" href="C:\Program Files\National Instruments\TestStand 4.1.1\Components\Models\TestStandModels\StyleSheets\horizontal.xsl"?>
+
+<Reports>
+<Report Type='UUT' Title='UUT Report' Link='-1-2017-8-8-8-56-10-220' UUTResult='Terminated' StepCount='30'>
+<Prop Name='UUT' Type='Obj' TypeName='UUT' Flags='0x0'>
+	<Prop Name='SerialNumber' Type='String' Flags='0x0'>
+		<Value></Value>
+	</Prop>
+	<Prop Name='UUTLoopIndex' Type='Number' Flags='0x0'>
+		<Value>1</Value>
+	</Prop>
+	<Prop Name='CriticalFailureStack' Type='Array' LBound='[0]' HBound='[]' ElementType='Obj' Flags='0x0'>
+		<ArrayElementPrototype Type='Obj' TypeName='NI_CriticalFailureStackEntry' Flags='0x0'>
+			<Prop Name='StepName' Type='String' Flags='0x0'>
+				<Value></Value>
+			</Prop>
+			<Prop Name='SequenceName' Type='String' Flags='0x0'>
+				<Value></Value>
+			</Prop>
+			<Prop Name='SequenceFileName' Type='String' Flags='0x0'>
+				<Value></Value>
+			</Prop>
+			<Prop Name='ResultId' Type='Number' Flags='0x0'>
+				<Value>0</Value>
+			</Prop>
+		</ArrayElementPrototype>
+	</Prop>
+	<Prop Name='BatchSerialNumber' Type='String' Flags='0x0'>
+		<Value></Value>
+	</Prop>
+	<Prop Name='TestSocketIndex' Type='Number' Flags='0x0'>
+		<Value>-1</Value>
+	</Prop>
+</Prop>
+<Prop Name='ReportOptions' Type='Obj' TypeName='ReportOptions' Flags='0x0'>
+	<Prop Name='IncludeLimits' Type='Boolean' Flags='0x0'>
+		<Value>True</Value>
+	</Prop>
+	<Prop Name='IncludeMeasurements' Type='Boolean' Flags='0x0'>
+		<Value>True</Value>
+	</Prop>
+	<Prop Name='IncludeArrayMeasurement' Type='Number' Flags='0x0'>
+		<Value>2</Value>
+	</Prop>
+	<Prop Name='ArrayMeasurementFilter' Type='Number' Flags='0x0'>
+		<Value>3</Value>
+	</Prop>
+	<Prop Name='ArrayMeasurementMax' Type='Number' Flags='0x0'>
+		<Value>100</Value>
+	</Prop>
+	<Prop Name='IncludeTimes' Type='Boolean' Flags='0x0'>
+		<Value>True</Value>
+	</Prop>
+	<Prop Name='Format' Type='String' Flags='0x0'>
+		<Value>xml</Value>
+	</Prop>
+	<Prop Name='NumericFormat' Type='String' Flags='0x0'>
+		<Value>%$.13f</Value>
+	</Prop>
+	<Prop Name='ResultFilterExpression' Type='String' TypeName='Expression' Flags='0x0'>
+		<Value>True</Value>
+	</Prop>
+	<Prop Name='GeneratePath' Type='Boolean' Flags='0x0'>
+		<Value>True</Value>
+	</Prop>
+	<Prop Name='UseTemporaryFile' Type='Boolean' Flags='0x0'>
+		<Value>False</Value>
+	</Prop>
+	<Prop Name='UseSequenceFileNameAsPrefix' Type='Boolean' Flags='0x0'>
+		<Value>True</Value>
+	</Prop>
+	<Prop Name='AddTimeAndDateToFileName' Type='Boolean' Flags='0x0'>
+		<Value>True</Value>
+	</Prop>
+	<Prop Name='NewFileNameForEachUUT' Type='Boolean' Flags='0x0'>
+		<Value>False</Value>
+	</Prop>
+	<Prop Name='ForceFileNameToBeUnique' Type='Boolean' Flags='0x0'>
+		<Value>True</Value>
+	</Prop>
+	<Prop Name='AppendToFileIfItExists' Type='Boolean' Flags='0x0'>
+		<Value>False</Value>
+	</Prop>
+	<Prop Name='DirectoryType' Type='String' Flags='0x0'>
+		<Value>SequenceFileDirectory</Value>
+	</Prop>
+	<Prop Name='Directory' Type='String' Flags='0x0'>
+		<Value></Value>
+	</Prop>
+	<Prop Name='BaseName' Type='String' Flags='0x0'>
+		<Value>Report</Value>
+	</Prop>
+	<Prop Name='UseFormatForExtension' Type='Boolean' Flags='0x0'>
+		<Value>True</Value>
+	</Prop>
+	<Prop Name='Extension' Type='String' Flags='0x0'>
+		<Value></Value>
+	</Prop>
+	<Prop Name='ReportFilePath' Type='String' Flags='0x0'>
+		<Value></Value>
+	</Prop>
+	<Prop Name='DisableReportGeneration' Type='Boolean' Flags='0x0'>
+		<Value>False</Value>
+	</Prop>
+	<Prop Name='IncludeStepResults' Type='Boolean' Flags='0x0'>
+		<Value>True</Value>
+	</Prop>
+	<Prop Name='BodyGenerator' Type='String' Flags='0x0'>
+		<Value>DLL</Value>
+	</Prop>
+	<Prop Name='Colors' Type='Obj' Flags='0x0'>
+		<Prop Name='LabelBg' Type='String' Flags='0x0'>
+			<Value>#FFFFFF</Value>
+		</Prop>
+		<Prop Name='ValueBg' Type='String' Flags='0x0'>
+			<Value>#32FFFF</Value>
+		</Prop>
+		<Prop Name='UUTSeparator' Type='String' Flags='0x0'>
+			<Value>#0000E0</Value>
+		</Prop>
+		<Prop Name='HeaderSeparator' Type='String' Flags='0x0'>
+			<Value>#8000CC</Value>
+		</Prop>
+		<Prop Name='TableBorder' Type='String' Flags='0x0'>
+			<Value>#000000</Value>
+		</Prop>
+		<Prop Name='MainBg' Type='String' Flags='0x0'>
+			<Value>#00C4C4</Value>
+		</Prop>
+		<Prop Name='SetupBg' Type='String' Flags='0x0'>
+			<Value>#FF8000</Value>
+		</Prop>
+		<Prop Name='CleanupBg' Type='String' Flags='0x0'>
+			<Value>#ADD8E6</Value>
+		</Prop>
+		<Prop Name='ReportTextBg' Type='String' Flags='0x0'>
+			<Value>#FF32CC</Value>
+		</Prop>
+		<Prop Name='Terminated' Type='String' Flags='0x0'>
+			<Value>#000080</Value>
+		</Prop>
+		<Prop Name='Failed' Type='String' Flags='0x0'>
+			<Value>#FF0000</Value>
+		</Prop>
+		<Prop Name='Error' Type='String' Flags='0x0'>
+			<Value>#FF0000</Value>
+		</Prop>
+		<Prop Name='Passed' Type='String' Flags='0x0'>
+			<Value>#008000</Value>
+		</Prop>
+		<Prop Name='Skipped' Type='String' Flags='0x0'>
+			<Value>#B98028</Value>
+		</Prop>
+		<Prop Name='Done' Type='String' Flags='0x0'>
+			<Value>#008000</Value>
+		</Prop>
+		<Prop Name='Running' Type='String' Flags='0x0'>
+			<Value>#FFCC33</Value>
+		</Prop>
+		<Prop Name='TerminatedBg' Type='String' Flags='0x0'>
+			<Value>#0000FF</Value>
+		</Prop>
+		<Prop Name='FailedBg' Type='String' Flags='0x0'>
+			<Value>#FF0000</Value>
+		</Prop>
+		<Prop Name='ErrorBg' Type='String' Flags='0x0'>
+			<Value>#FF0000</Value>
+		</Prop>
+		<Prop Name='PassedBg' Type='String' Flags='0x0'>
+			<Value>#00FF00</Value>
+		</Prop>
+		<Prop Name='SkippedBg' Type='String' Flags='0x0'>
+			<Value>#FFFF00</Value>
+		</Prop>
+		<Prop Name='DoneBg' Type='String' Flags='0x0'>
+			<Value>#00FFCC</Value>
+		</Prop>
+		<Prop Name='RunningBg' Type='String' Flags='0x0'>
+			<Value>#FFCC33</Value>
+		</Prop>
+		<Prop Name='FailureStackLabelBg' Type='String' Flags='0x0'>
+			<Value>#FF2020</Value>
+		</Prop>
+		<Prop Name='FailureStackValueBg' Type='String' Flags='0x0'>
+			<Value>#D0D0D0</Value>
+		</Prop>
+		<Prop Name='BatchHeadingBg' Type='String' Flags='0x0'>
+			<Value>#00C4C4</Value>
+		</Prop>
+	</Prop>
+	<Prop Name='DateAndTimeFormat' Type='String' Flags='0x0'>
+		<Value>TimeFirst</Value>
+	</Prop>
+	<Prop Name='NewFileNameForEachBatch' Type='Boolean' Flags='0x0'>
+		<Value>False</Value>
+	</Prop>
+	<Prop Name='NewBatchFileNameForEachBatch' Type='Boolean' Flags='0x0'>
+		<Value>False</Value>
+	</Prop>
+	<Prop Name='NewFileNameForEachTestSocket' Type='Boolean' Flags='0x0'>
+		<Value>False</Value>
+	</Prop>
+	<Prop Name='StoreUUTReportWithBatchReport' Type='Boolean' Flags='0x0'>
+		<Value>True</Value>
+	</Prop>
+	<Prop Name='BatchBaseName' Type='String' Flags='0x0'>
+		<Value>BatchReport</Value>
+	</Prop>
+	<Prop Name='LabelSize' Type='Number' Flags='0x0'>
+		<Value>26</Value>
+	</Prop>
+	<Prop Name='RelStylesheetPath' Type='String' Flags='0x0'>
+		<Value>horizontal.xsl</Value>
+	</Prop>
+	<Prop Name='StylesheetPath' Type='String' Flags='0x0'>
+		<Value>C:\Program Files\National Instruments\TestStand 4.1.1\Components\Models\TestStandModels\StyleSheets\horizontal.xsl</Value>
+	</Prop>
+	<Prop Name='StylesheetMRU' Type='Array' LBound='[0]' HBound='[4]' ElementType='String' Flags='0x0'>
+		<Value ID='[0]'>report.xsl</Value>
+		<Value ID='[1]'>expand.xsl</Value>
+		<Value ID='[2]'>horizontal.xsl</Value>
+		<Value ID='[3]'></Value>
+		<Value ID='[4]'></Value>
+	</Prop>
+	<Prop Name='ATMLStylesheetMRU' Type='Array' LBound='[0]' HBound='[2]' ElementType='String' Flags='0x0'>
+		<Value ID='[0]'>trml.xsl</Value>
+		<Value ID='[1]'></Value>
+		<Value ID='[2]'></Value>
+	</Prop>
+	<Prop Name='StoreStylesheetAbsolutePath' Type='Boolean' Flags='0x0'>
+		<Value>True</Value>
+	</Prop>
+	<Prop Name='UseOnTheFlyReporting' Type='Boolean' Flags='0x0'>
+		<Value>False</Value>
+	</Prop>
+	<Prop Name='PurgeOnTheFlyResults' Type='Boolean' Flags='0x0'>
+		<Value>False</Value>
+	</Prop>
+	<Prop Name='IncludeStepResultComments' Type='Boolean' Flags='0x0'>
+		<Value>True</Value>
+	</Prop>
+	<Prop Name='UseLocalizedDecimalPoint' Type='Boolean' Flags='0x0'>
+		<Value>False</Value>
+	</Prop>
+	<Prop Name='ReportStyle' Type='String' Flags='0x0'>
+		<Value></Value>
+	</Prop>
+</Prop>
+<Prop Name='StartTime' Type='Obj' TypeName='TimeDetails' Flags='0x0'>
+	<Prop Name='Text' Type='String' Flags='0x0'>
+		<Value>08:56:10</Value>
+	</Prop>
+	<Prop Name='Hours' Type='Number' Flags='0x0'>
+		<Value>8</Value>
+	</Prop>
+	<Prop Name='Minutes' Type='Number' Flags='0x0'>
+		<Value>56</Value>
+	</Prop>
+	<Prop Name='Seconds' Type='Number' Flags='0x0'>
+		<Value>10</Value>
+	</Prop>
+	<Prop Name='Milliseconds' Type='Number' Flags='0x0'>
+		<Value>220</Value>
+	</Prop>
+</Prop>
+<Prop Name='StartDate' Type='Obj' TypeName='DateDetails' Flags='0x0'>
+	<Prop Name='Text' Type='String' Flags='0x0'>
+		<Value>mardi 8 août 2017</Value>
+	</Prop>
+	<Prop Name='ShortText' Type='String' Flags='0x0'>
+		<Value>08/08/2017</Value>
+	</Prop>
+	<Prop Name='Year' Type='Number' Flags='0x0'>
+		<Value>2017</Value>
+	</Prop>
+	<Prop Name='Month' Type='Number' Flags='0x0'>
+		<Value>8</Value>
+	</Prop>
+	<Prop Name='MonthDay' Type='Number' Flags='0x0'>
+		<Value>8</Value>
+	</Prop>
+	<Prop Name='WeekDay' Type='Number' Flags='0x0'>
+		<Value>3</Value>
+	</Prop>
+</Prop>
+<Prop Name='StationInfo' Type='Obj' TypeName='NI_StationInfo' Flags='0x0'>
+	<Prop Name='StationID' Type='String' Flags='0x0'>
+		<Value>BNR-DESK557564</Value>
+	</Prop>
+	<Prop Name='LoginName' Type='String' Flags='0x0'>
+		<Value>administrator</Value>
+	</Prop>
+</Prop>
+<Prop Type='TEResult' Flags='0x0'>
+	<Prop Name='TS' Type='Obj' Flags='0x0'>
+		<Prop Name='SequenceCall' Type='Obj' Flags='0x0'>
+			<Prop Name='ResultList' Type='Array' LBound='[0]' HBound='[2]' ElementType='Obj' Flags='0x0'>
+				<ArrayElementPrototype Type='TEResult' Flags='0x0'>
+				</ArrayElementPrototype>
+				<Value ID='[0]'>
+					<Prop Type='TEResult' Flags='0x0'>
+						<Prop Name='TS' Type='Obj' Flags='0x0'>
+							<Prop Name='SequenceCall' Type='Obj' Flags='0x0'>
+								<Prop Name='ResultList' Type='Array' LBound='[0]' HBound='[7]' ElementType='Obj' Flags='0x0'>
+									<ArrayElementPrototype Type='TEResult' Flags='0x0'>
+									</ArrayElementPrototype>
+									<Value ID='[0]'>
+										<Prop Type='TEResult' Flags='0x0'>
+											<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+												<Prop Name='Code' Type='Number' Flags='0x400000'>
+													<Value>0</Value>
+												</Prop>
+												<Prop Name='Msg' Type='String' Flags='0x400000'>
+													<Value></Value>
+												</Prop>
+												<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+													<Value>False</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Status' Type='String' Flags='0x400000'>
+												<Value>Done</Value>
+											</Prop>
+											<Prop Name='ReportText' Type='String' Flags='0x400000'>
+												<Value></Value>
+											</Prop>
+											<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+											</Prop>
+											<Prop Name='TS' Type='Obj' Flags='0x0'>
+												<Prop Name='StartTime' Type='Number' Flags='0x0'>
+													<Value>76425.730811899994</Value>
+												</Prop>
+												<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+													<Value>0.0002534</Value>
+												</Prop>
+												<Prop Name='Index' Type='Number' Flags='0x0'>
+													<Value>0</Value>
+												</Prop>
+												<Prop Name='StepName' Type='String' Flags='0x0'>
+													<Value>Statement</Value>
+												</Prop>
+												<Prop Name='StepGroup' Type='String' Flags='0x0'>
+													<Value>Main</Value>
+												</Prop>
+												<Prop Name='StepId' Type='String' Flags='0x0'>
+													<Value>ID#:0bONB4FQ+EybEwUcVWwRpA</Value>
+												</Prop>
+												<Prop Name='Id' Type='Number' Flags='0x0'>
+													<Value>2212</Value>
+												</Prop>
+												<Prop Name='StepType' Type='String' Flags='0x0'>
+													<Value>Statement</Value>
+												</Prop>
+												<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+													<Value>0</Value>
+												</Prop>
+											</Prop>
+										</Prop>
+									</Value>
+									<Value ID='[1]'>
+										<Prop Type='TEResult' Flags='0x0'>
+											<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+												<Prop Name='Code' Type='Number' Flags='0x400000'>
+													<Value>0</Value>
+												</Prop>
+												<Prop Name='Msg' Type='String' Flags='0x400000'>
+													<Value></Value>
+												</Prop>
+												<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+													<Value>False</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Status' Type='String' Flags='0x400000'>
+												<Value>Done</Value>
+											</Prop>
+											<Prop Name='ReportText' Type='String' Flags='0x400000'>
+												<Value><![CDATA[{looping} (Parameters.hdleSession==-1000)&&(Seconds()-Locals.Local<Parameters.iTimeout)]]></Value>
+											</Prop>
+											<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+											</Prop>
+											<Prop Name='TS' Type='Obj' Flags='0x0'>
+												<Prop Name='StartTime' Type='Number' Flags='0x0'>
+													<Value>76425.741986599998</Value>
+												</Prop>
+												<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+													<Value>0.0003993</Value>
+												</Prop>
+												<Prop Name='Index' Type='Number' Flags='0x0'>
+													<Value>1</Value>
+												</Prop>
+												<Prop Name='StepName' Type='String' Flags='0x0'>
+													<Value>While</Value>
+												</Prop>
+												<Prop Name='StepGroup' Type='String' Flags='0x0'>
+													<Value>Main</Value>
+												</Prop>
+												<Prop Name='StepId' Type='String' Flags='0x0'>
+													<Value>ID#:c51CJQiPi0erEXkQMB9ILB</Value>
+												</Prop>
+												<Prop Name='Id' Type='Number' Flags='0x0'>
+													<Value>2213</Value>
+												</Prop>
+												<Prop Name='StepType' Type='String' Flags='0x0'>
+													<Value>NI_Flow_While</Value>
+												</Prop>
+												<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+													<Value>0</Value>
+												</Prop>
+											</Prop>
+										</Prop>
+									</Value>
+									<Value ID='[2]'>
+										<Prop Type='TEResult' Flags='0x0'>
+											<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+												<Prop Name='Code' Type='Number' Flags='0x400000'>
+													<Value>0</Value>
+												</Prop>
+												<Prop Name='Msg' Type='String' Flags='0x400000'>
+													<Value></Value>
+												</Prop>
+												<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+													<Value>False</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Status' Type='String' Flags='0x400000'>
+												<Value>Done</Value>
+											</Prop>
+											<Prop Name='ReportText' Type='String' Flags='0x400000'>
+												<Value></Value>
+											</Prop>
+											<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+											</Prop>
+											<Prop Name='TS' Type='Obj' Flags='0x0'>
+												<Prop Name='StartTime' Type='Number' Flags='0x0'>
+													<Value>76425.749502899998</Value>
+												</Prop>
+												<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+													<Value>0.002767</Value>
+												</Prop>
+												<Prop Name='ModuleTime' Type='Number' Flags='0x0'>
+													<Value>0.002706</Value>
+												</Prop>
+												<Prop Name='Index' Type='Number' Flags='0x0'>
+													<Value>2</Value>
+												</Prop>
+												<Prop Name='StepName' Type='String' Flags='0x0'>
+													<Value>OpenPort</Value>
+												</Prop>
+												<Prop Name='StepGroup' Type='String' Flags='0x0'>
+													<Value>Main</Value>
+												</Prop>
+												<Prop Name='StepId' Type='String' Flags='0x0'>
+													<Value>ID#:qryBCb5/7UyE4yMManltcC</Value>
+												</Prop>
+												<Prop Name='Id' Type='Number' Flags='0x0'>
+													<Value>2214</Value>
+												</Prop>
+												<Prop Name='StepType' Type='String' Flags='0x0'>
+													<Value>Action</Value>
+												</Prop>
+												<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+													<Value>1</Value>
+												</Prop>
+											</Prop>
+										</Prop>
+									</Value>
+									<Value ID='[3]'>
+										<Prop Type='TEResult' Flags='0x0'>
+											<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+												<Prop Name='Code' Type='Number' Flags='0x400000'>
+													<Value>0</Value>
+												</Prop>
+												<Prop Name='Msg' Type='String' Flags='0x400000'>
+													<Value></Value>
+												</Prop>
+												<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+													<Value>False</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Status' Type='String' Flags='0x400000'>
+												<Value>Skipped</Value>
+											</Prop>
+											<Prop Name='ReportText' Type='String' Flags='0x400000'>
+												<Value></Value>
+											</Prop>
+											<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+											</Prop>
+											<Prop Name='TS' Type='Obj' Flags='0x0'>
+												<Prop Name='StartTime' Type='Number' Flags='0x0'>
+													<Value>76425.754995800002</Value>
+												</Prop>
+												<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+													<Value>0.0000895</Value>
+												</Prop>
+												<Prop Name='Index' Type='Number' Flags='0x0'>
+													<Value>3</Value>
+												</Prop>
+												<Prop Name='StepName' Type='String' Flags='0x0'>
+													<Value>ClosePort</Value>
+												</Prop>
+												<Prop Name='StepGroup' Type='String' Flags='0x0'>
+													<Value>Main</Value>
+												</Prop>
+												<Prop Name='StepId' Type='String' Flags='0x0'>
+													<Value>ID#:VHMVqa3ZJEKPkRDgC7HUHA</Value>
+												</Prop>
+												<Prop Name='Id' Type='Number' Flags='0x0'>
+													<Value>2215</Value>
+												</Prop>
+												<Prop Name='StepType' Type='String' Flags='0x0'>
+													<Value>Action</Value>
+												</Prop>
+												<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+													<Value>1</Value>
+												</Prop>
+											</Prop>
+										</Prop>
+									</Value>
+									<Value ID='[4]'>
+										<Prop Type='TEResult' Flags='0x0'>
+											<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x0'>
+												<Prop Name='Code' Type='Number' Flags='0x400000'>
+													<Value>0</Value>
+												</Prop>
+												<Prop Name='Msg' Type='String' Flags='0x400000'>
+													<Value></Value>
+												</Prop>
+												<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+													<Value>False</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Status' Type='String' Flags='0x0'>
+												<Value>Done</Value>
+											</Prop>
+											<Prop Name='ReportText' Type='String' Flags='0x0'>
+												<Value></Value>
+											</Prop>
+											<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+											</Prop>
+											<Prop Name='TS' Type='Obj' Flags='0x0'>
+												<Prop Name='StartTime' Type='Number' Flags='0x0'>
+													<Value>76425.759895299998</Value>
+												</Prop>
+												<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+													<Value>0.3005019</Value>
+												</Prop>
+												<Prop Name='Index' Type='Number' Flags='0x0'>
+													<Value>4</Value>
+												</Prop>
+												<Prop Name='StepName' Type='String' Flags='0x0'>
+													<Value>Wait</Value>
+												</Prop>
+												<Prop Name='StepGroup' Type='String' Flags='0x0'>
+													<Value>Main</Value>
+												</Prop>
+												<Prop Name='StepId' Type='String' Flags='0x0'>
+													<Value>ID#:SWyVYXWaPk+UjkvKR19/0A</Value>
+												</Prop>
+												<Prop Name='Id' Type='Number' Flags='0x0'>
+													<Value>2216</Value>
+												</Prop>
+												<Prop Name='StepType' Type='String' Flags='0x0'>
+													<Value>NI_Wait</Value>
+												</Prop>
+												<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+													<Value>1</Value>
+												</Prop>
+											</Prop>
+										</Prop>
+									</Value>
+									<Value ID='[5]'>
+										<Prop Type='TEResult' Flags='0x0'>
+											<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+												<Prop Name='Code' Type='Number' Flags='0x400000'>
+													<Value>0</Value>
+												</Prop>
+												<Prop Name='Msg' Type='String' Flags='0x400000'>
+													<Value></Value>
+												</Prop>
+												<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+													<Value>False</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Status' Type='String' Flags='0x400000'>
+												<Value>Done</Value>
+											</Prop>
+											<Prop Name='ReportText' Type='String' Flags='0x400000'>
+												<Value>(While)</Value>
+											</Prop>
+											<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+											</Prop>
+											<Prop Name='TS' Type='Obj' Flags='0x0'>
+												<Prop Name='StartTime' Type='Number' Flags='0x0'>
+													<Value>76426.062772499994</Value>
+												</Prop>
+												<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+													<Value>0.0000718</Value>
+												</Prop>
+												<Prop Name='Index' Type='Number' Flags='0x0'>
+													<Value>5</Value>
+												</Prop>
+												<Prop Name='StepName' Type='String' Flags='0x0'>
+													<Value>End</Value>
+												</Prop>
+												<Prop Name='StepGroup' Type='String' Flags='0x0'>
+													<Value>Main</Value>
+												</Prop>
+												<Prop Name='StepId' Type='String' Flags='0x0'>
+													<Value>ID#:T4nMv9l02E2qYuWwUKkh2C</Value>
+												</Prop>
+												<Prop Name='Id' Type='Number' Flags='0x0'>
+													<Value>2217</Value>
+												</Prop>
+												<Prop Name='StepType' Type='String' Flags='0x0'>
+													<Value>NI_Flow_End</Value>
+												</Prop>
+												<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+													<Value>0</Value>
+												</Prop>
+											</Prop>
+										</Prop>
+									</Value>
+									<Value ID='[6]'>
+										<Prop Type='TEResult' Flags='0x0'>
+											<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+												<Prop Name='Code' Type='Number' Flags='0x400000'>
+													<Value>0</Value>
+												</Prop>
+												<Prop Name='Msg' Type='String' Flags='0x400000'>
+													<Value></Value>
+												</Prop>
+												<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+													<Value>False</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Status' Type='String' Flags='0x400000'>
+												<Value>Done</Value>
+											</Prop>
+											<Prop Name='ReportText' Type='String' Flags='0x400000'>
+												<Value>{False}</Value>
+											</Prop>
+											<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+											</Prop>
+											<Prop Name='TS' Type='Obj' Flags='0x0'>
+												<Prop Name='StartTime' Type='Number' Flags='0x0'>
+													<Value>76426.082546000005</Value>
+												</Prop>
+												<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+													<Value>0.0001475</Value>
+												</Prop>
+												<Prop Name='Index' Type='Number' Flags='0x0'>
+													<Value>6</Value>
+												</Prop>
+												<Prop Name='StepName' Type='String' Flags='0x0'>
+													<Value>If</Value>
+												</Prop>
+												<Prop Name='StepGroup' Type='String' Flags='0x0'>
+													<Value>Main</Value>
+												</Prop>
+												<Prop Name='StepId' Type='String' Flags='0x0'>
+													<Value>ID#:6m26Ut7dlkS/Oh9l0OUQpB</Value>
+												</Prop>
+												<Prop Name='Id' Type='Number' Flags='0x0'>
+													<Value>2220</Value>
+												</Prop>
+												<Prop Name='StepType' Type='String' Flags='0x0'>
+													<Value>NI_Flow_If</Value>
+												</Prop>
+												<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+													<Value>0</Value>
+												</Prop>
+											</Prop>
+										</Prop>
+									</Value>
+									<Value ID='[7]'>
+										<Prop Type='TEResult' Flags='0x0'>
+											<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+												<Prop Name='Code' Type='Number' Flags='0x400000'>
+													<Value>0</Value>
+												</Prop>
+												<Prop Name='Msg' Type='String' Flags='0x400000'>
+													<Value></Value>
+												</Prop>
+												<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+													<Value>False</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Status' Type='String' Flags='0x400000'>
+												<Value>Done</Value>
+											</Prop>
+											<Prop Name='ReportText' Type='String' Flags='0x400000'>
+												<Value>(If)</Value>
+											</Prop>
+											<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+											</Prop>
+											<Prop Name='TS' Type='Obj' Flags='0x0'>
+												<Prop Name='StartTime' Type='Number' Flags='0x0'>
+													<Value>76426.087180300005</Value>
+												</Prop>
+												<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+													<Value>0.0000606</Value>
+												</Prop>
+												<Prop Name='Index' Type='Number' Flags='0x0'>
+													<Value>8</Value>
+												</Prop>
+												<Prop Name='StepName' Type='String' Flags='0x0'>
+													<Value>End</Value>
+												</Prop>
+												<Prop Name='StepGroup' Type='String' Flags='0x0'>
+													<Value>Main</Value>
+												</Prop>
+												<Prop Name='StepId' Type='String' Flags='0x0'>
+													<Value>ID#:3wt0ZWy4GUe6b3iiFNksrB</Value>
+												</Prop>
+												<Prop Name='Id' Type='Number' Flags='0x0'>
+													<Value>2221</Value>
+												</Prop>
+												<Prop Name='StepType' Type='String' Flags='0x0'>
+													<Value>NI_Flow_End</Value>
+												</Prop>
+												<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+													<Value>0</Value>
+												</Prop>
+											</Prop>
+										</Prop>
+									</Value>
+								</Prop>
+								<Prop Name='SequenceFile' Type='String' Flags='0x0'>
+									<Value>C:\Users\g557564\Desktop\Nouveau dossier (3)\Telnet\Telnet.seq</Value>
+								</Prop>
+								<Prop Name='Sequence' Type='String' Flags='0x0'>
+									<Value>Tenet Ouvre Port</Value>
+								</Prop>
+								<Prop Name='Status' Type='String' Flags='0x0'>
+									<Value>Passed</Value>
+								</Prop>
+							</Prop>
+							<Prop Name='StartTime' Type='Number' Flags='0x0'>
+								<Value>76425.690124700006</Value>
+							</Prop>
+							<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+								<Value>0.4022222</Value>
+							</Prop>
+							<Prop Name='ModuleTime' Type='Number' Flags='0x0'>
+								<Value>0.4018114</Value>
+							</Prop>
+							<Prop Name='Index' Type='Number' Flags='0x0'>
+								<Value>0</Value>
+							</Prop>
+							<Prop Name='StepName' Type='String' Flags='0x0'>
+								<Value>open</Value>
+							</Prop>
+							<Prop Name='StepGroup' Type='String' Flags='0x0'>
+								<Value>Setup</Value>
+							</Prop>
+							<Prop Name='StepId' Type='String' Flags='0x0'>
+								<Value>ID#:vBNVZ9VyfEaxmqdY002yaA</Value>
+							</Prop>
+							<Prop Name='Id' Type='Number' Flags='0x0'>
+								<Value>2211</Value>
+							</Prop>
+							<Prop Name='StepType' Type='String' Flags='0x0'>
+								<Value>SequenceCall</Value>
+							</Prop>
+							<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+								<Value>0</Value>
+							</Prop>
+						</Prop>
+						<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+							<Prop Name='Code' Type='Number' Flags='0x400000'>
+								<Value>0</Value>
+							</Prop>
+							<Prop Name='Msg' Type='String' Flags='0x400000'>
+								<Value></Value>
+							</Prop>
+							<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+								<Value>False</Value>
+							</Prop>
+						</Prop>
+						<Prop Name='Status' Type='String' Flags='0x400000'>
+							<Value>Passed</Value>
+						</Prop>
+						<Prop Name='ReportText' Type='String' Flags='0x400000'>
+							<Value></Value>
+						</Prop>
+						<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+						</Prop>
+					</Prop>
+				</Value>
+				<Value ID='[1]'>
+					<Prop Type='TEResult' Flags='0x0'>
+						<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+							<Prop Name='Code' Type='Number' Flags='0x400000'>
+								<Value>0</Value>
+							</Prop>
+							<Prop Name='Msg' Type='String' Flags='0x400000'>
+								<Value></Value>
+							</Prop>
+							<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+								<Value>False</Value>
+							</Prop>
+						</Prop>
+						<Prop Name='Status' Type='String' Flags='0x400000'>
+							<Value>Skipped</Value>
+						</Prop>
+						<Prop Name='ReportText' Type='String' Flags='0x400000'>
+							<Value></Value>
+						</Prop>
+						<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+						</Prop>
+						<Prop Name='TS' Type='Obj' Flags='0x0'>
+							<Prop Name='StartTime' Type='Number' Flags='0x0'>
+								<Value>76426.117754100007</Value>
+							</Prop>
+							<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+								<Value>0.0000311</Value>
+							</Prop>
+							<Prop Name='Index' Type='Number' Flags='0x0'>
+								<Value>1</Value>
+							</Prop>
+							<Prop Name='StepName' Type='String' Flags='0x0'>
+								<Value>write</Value>
+							</Prop>
+							<Prop Name='StepGroup' Type='String' Flags='0x0'>
+								<Value>Setup</Value>
+							</Prop>
+							<Prop Name='StepId' Type='String' Flags='0x0'>
+								<Value>ID#:vwc9H0JW/k6SdmAENgWXxC</Value>
+							</Prop>
+							<Prop Name='Id' Type='Number' Flags='0x0'>
+								<Value>2222</Value>
+							</Prop>
+							<Prop Name='StepType' Type='String' Flags='0x0'>
+								<Value>Action</Value>
+							</Prop>
+							<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+								<Value>0</Value>
+							</Prop>
+						</Prop>
+					</Prop>
+				</Value>
+				<Value ID='[2]'>
+					<Prop Type='TEResult' Flags='0x0'>
+						<Prop Name='TS' Type='Obj' Flags='0x0'>
+							<Prop Name='SequenceCall' Type='Obj' Flags='0x0'>
+								<Prop Name='ResultList' Type='Array' LBound='[0]' HBound='[8]' ElementType='Obj' Flags='0x0'>
+									<ArrayElementPrototype Type='TEResult' Flags='0x0'>
+									</ArrayElementPrototype>
+									<Value ID='[0]'>
+										<Prop Type='TEResult' Flags='0x0'>
+											<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+												<Prop Name='Code' Type='Number' Flags='0x400000'>
+													<Value>0</Value>
+												</Prop>
+												<Prop Name='Msg' Type='String' Flags='0x400000'>
+													<Value></Value>
+												</Prop>
+												<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+													<Value>False</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Status' Type='String' Flags='0x400000'>
+												<Value>Done</Value>
+											</Prop>
+											<Prop Name='ReportText' Type='String' Flags='0x400000'>
+												<Value><![CDATA[{0} Locals.i = 0; Locals.i < GetNumElements(Parameters.sChaineAEnvoyer); Locals.i += 1]]></Value>
+											</Prop>
+											<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+											</Prop>
+											<Prop Name='TS' Type='Obj' Flags='0x0'>
+												<Prop Name='StartTime' Type='Number' Flags='0x0'>
+													<Value>76435.772514600001</Value>
+												</Prop>
+												<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+													<Value>0.0007512</Value>
+												</Prop>
+												<Prop Name='Index' Type='Number' Flags='0x0'>
+													<Value>0</Value>
+												</Prop>
+												<Prop Name='StepName' Type='String' Flags='0x0'>
+													<Value>For</Value>
+												</Prop>
+												<Prop Name='StepGroup' Type='String' Flags='0x0'>
+													<Value>Main</Value>
+												</Prop>
+												<Prop Name='StepId' Type='String' Flags='0x0'>
+													<Value>ID#:tmsQmdgR302VxRlf1/WLFB</Value>
+												</Prop>
+												<Prop Name='Id' Type='Number' Flags='0x0'>
+													<Value>2224</Value>
+												</Prop>
+												<Prop Name='StepType' Type='String' Flags='0x0'>
+													<Value>NI_Flow_For</Value>
+												</Prop>
+												<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+													<Value>0</Value>
+												</Prop>
+											</Prop>
+										</Prop>
+									</Value>
+									<Value ID='[1]'>
+										<Prop Type='TEResult' Flags='0x0'>
+											<Prop Name='TS' Type='Obj' Flags='0x0'>
+												<Prop Name='SequenceCall' Type='Obj' Flags='0x0'>
+													<Prop Name='ResultList' Type='Array' LBound='[0]' HBound='[1]' ElementType='Obj' Flags='0x0'>
+														<ArrayElementPrototype Type='TEResult' Flags='0x0'>
+														</ArrayElementPrototype>
+														<Value ID='[0]'>
+															<Prop Type='TEResult' Flags='0x0'>
+																<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+																	<Prop Name='Code' Type='Number' Flags='0x400000'>
+																		<Value>0</Value>
+																	</Prop>
+																	<Prop Name='Msg' Type='String' Flags='0x400000'>
+																		<Value></Value>
+																	</Prop>
+																	<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+																		<Value>False</Value>
+																	</Prop>
+																</Prop>
+																<Prop Name='Status' Type='String' Flags='0x400000'>
+																	<Value>Done</Value>
+																</Prop>
+																<Prop Name='ReportText' Type='String' Flags='0x400000'>
+																	<Value></Value>
+																</Prop>
+																<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+																</Prop>
+																<Prop Name='TS' Type='Obj' Flags='0x0'>
+																	<Prop Name='StartTime' Type='Number' Flags='0x0'>
+																		<Value>76435.861552500006</Value>
+																	</Prop>
+																	<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+																		<Value>0.000315</Value>
+																	</Prop>
+																	<Prop Name='Index' Type='Number' Flags='0x0'>
+																		<Value>0</Value>
+																	</Prop>
+																	<Prop Name='StepName' Type='String' Flags='0x0'>
+																		<Value>Statement</Value>
+																	</Prop>
+																	<Prop Name='StepGroup' Type='String' Flags='0x0'>
+																		<Value>Main</Value>
+																	</Prop>
+																	<Prop Name='StepId' Type='String' Flags='0x0'>
+																		<Value>ID#:st1lz2yldECd3pfxx7ZoXD</Value>
+																	</Prop>
+																	<Prop Name='Id' Type='Number' Flags='0x0'>
+																		<Value>2226</Value>
+																	</Prop>
+																	<Prop Name='StepType' Type='String' Flags='0x0'>
+																		<Value>Statement</Value>
+																	</Prop>
+																	<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+																		<Value>0</Value>
+																	</Prop>
+																</Prop>
+															</Prop>
+														</Value>
+														<Value ID='[1]'>
+															<Prop Type='TEResult' Flags='0x0'>
+																<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+																	<Prop Name='Code' Type='Number' Flags='0x400000'>
+																		<Value>0</Value>
+																	</Prop>
+																	<Prop Name='Msg' Type='String' Flags='0x400000'>
+																		<Value></Value>
+																	</Prop>
+																	<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+																		<Value>False</Value>
+																	</Prop>
+																</Prop>
+																<Prop Name='Status' Type='String' Flags='0x400000'>
+																	<Value>Done</Value>
+																</Prop>
+																<Prop Name='ReportText' Type='String' Flags='0x400000'>
+																	<Value></Value>
+																</Prop>
+																<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+																</Prop>
+																<Prop Name='TS' Type='Obj' Flags='0x0'>
+																	<Prop Name='StartTime' Type='Number' Flags='0x0'>
+																		<Value>76437.535088599994</Value>
+																	</Prop>
+																	<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+																		<Value>0.0055548</Value>
+																	</Prop>
+																	<Prop Name='ModuleTime' Type='Number' Flags='0x0'>
+																		<Value>0.0054553</Value>
+																	</Prop>
+																	<Prop Name='Index' Type='Number' Flags='0x0'>
+																		<Value>1</Value>
+																	</Prop>
+																	<Prop Name='StepName' Type='String' Flags='0x0'>
+																		<Value>Telnet Ecrire Chaine</Value>
+																	</Prop>
+																	<Prop Name='StepGroup' Type='String' Flags='0x0'>
+																		<Value>Main</Value>
+																	</Prop>
+																	<Prop Name='StepId' Type='String' Flags='0x0'>
+																		<Value>ID#:uU96fn/mLk63/p5jSW2cFD</Value>
+																	</Prop>
+																	<Prop Name='Id' Type='Number' Flags='0x0'>
+																		<Value>2227</Value>
+																	</Prop>
+																	<Prop Name='StepType' Type='String' Flags='0x0'>
+																		<Value>Action</Value>
+																	</Prop>
+																	<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+																		<Value>0</Value>
+																	</Prop>
+																</Prop>
+															</Prop>
+														</Value>
+													</Prop>
+													<Prop Name='SequenceFile' Type='String' Flags='0x0'>
+														<Value>C:\Users\g557564\Desktop\Nouveau dossier (3)\Telnet\Telnet.seq</Value>
+													</Prop>
+													<Prop Name='Sequence' Type='String' Flags='0x0'>
+														<Value>Telnet EcrirePortChaine</Value>
+													</Prop>
+													<Prop Name='Status' Type='String' Flags='0x0'>
+														<Value>Passed</Value>
+													</Prop>
+												</Prop>
+												<Prop Name='StartTime' Type='Number' Flags='0x0'>
+													<Value>76435.799518</Value>
+												</Prop>
+												<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+													<Value>2.8004055</Value>
+												</Prop>
+												<Prop Name='ModuleTime' Type='Number' Flags='0x0'>
+													<Value>2.8002813</Value>
+												</Prop>
+												<Prop Name='Index' Type='Number' Flags='0x0'>
+													<Value>1</Value>
+												</Prop>
+												<Prop Name='StepName' Type='String' Flags='0x0'>
+													<Value> Envoi</Value>
+												</Prop>
+												<Prop Name='StepGroup' Type='String' Flags='0x0'>
+													<Value>Main</Value>
+												</Prop>
+												<Prop Name='StepId' Type='String' Flags='0x0'>
+													<Value>ID#:u3Z6twQwEEqEJgwkyGGQ/D</Value>
+												</Prop>
+												<Prop Name='Id' Type='Number' Flags='0x0'>
+													<Value>2225</Value>
+												</Prop>
+												<Prop Name='StepType' Type='String' Flags='0x0'>
+													<Value>SequenceCall</Value>
+												</Prop>
+												<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+													<Value>1</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+												<Prop Name='Code' Type='Number' Flags='0x400000'>
+													<Value>0</Value>
+												</Prop>
+												<Prop Name='Msg' Type='String' Flags='0x400000'>
+													<Value></Value>
+												</Prop>
+												<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+													<Value>False</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Status' Type='String' Flags='0x400000'>
+												<Value>Passed</Value>
+											</Prop>
+											<Prop Name='ReportText' Type='String' Flags='0x400000'>
+												<Value></Value>
+											</Prop>
+											<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+											</Prop>
+										</Prop>
+									</Value>
+									<Value ID='[2]'>
+										<Prop Type='TEResult' Flags='0x0'>
+											<Prop Name='TS' Type='Obj' Flags='0x0'>
+												<Prop Name='SequenceCall' Type='Obj' Flags='0x0'>
+													<Prop Name='ResultList' Type='Array' LBound='[0]' HBound='[1]' ElementType='Obj' Flags='0x0'>
+														<ArrayElementPrototype Type='TEResult' Flags='0x0'>
+														</ArrayElementPrototype>
+														<Value ID='[0]'>
+															<Prop Type='TEResult' Flags='0x0'>
+																<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+																	<Prop Name='Code' Type='Number' Flags='0x400000'>
+																		<Value>0</Value>
+																	</Prop>
+																	<Prop Name='Msg' Type='String' Flags='0x400000'>
+																		<Value></Value>
+																	</Prop>
+																	<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+																		<Value>False</Value>
+																	</Prop>
+																</Prop>
+																<Prop Name='Status' Type='String' Flags='0x400000'>
+																	<Value>Done</Value>
+																</Prop>
+																<Prop Name='ReportText' Type='String' Flags='0x400000'>
+																	<Value></Value>
+																</Prop>
+																<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+																</Prop>
+																<Prop Name='TS' Type='Obj' Flags='0x0'>
+																	<Prop Name='StartTime' Type='Number' Flags='0x0'>
+																		<Value>76439.890085499996</Value>
+																	</Prop>
+																	<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+																		<Value>0.0002733</Value>
+																	</Prop>
+																	<Prop Name='Index' Type='Number' Flags='0x0'>
+																		<Value>0</Value>
+																	</Prop>
+																	<Prop Name='StepName' Type='String' Flags='0x0'>
+																		<Value>Statement</Value>
+																	</Prop>
+																	<Prop Name='StepGroup' Type='String' Flags='0x0'>
+																		<Value>Main</Value>
+																	</Prop>
+																	<Prop Name='StepId' Type='String' Flags='0x0'>
+																		<Value>ID#:st1lz2yldECd3pfxx7ZoXD</Value>
+																	</Prop>
+																	<Prop Name='Id' Type='Number' Flags='0x0'>
+																		<Value>2229</Value>
+																	</Prop>
+																	<Prop Name='StepType' Type='String' Flags='0x0'>
+																		<Value>Statement</Value>
+																	</Prop>
+																	<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+																		<Value>0</Value>
+																	</Prop>
+																</Prop>
+															</Prop>
+														</Value>
+														<Value ID='[1]'>
+															<Prop Type='TEResult' Flags='0x0'>
+																<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+																	<Prop Name='Code' Type='Number' Flags='0x400000'>
+																		<Value>0</Value>
+																	</Prop>
+																	<Prop Name='Msg' Type='String' Flags='0x400000'>
+																		<Value></Value>
+																	</Prop>
+																	<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+																		<Value>False</Value>
+																	</Prop>
+																</Prop>
+																<Prop Name='Status' Type='String' Flags='0x400000'>
+																	<Value>Done</Value>
+																</Prop>
+																<Prop Name='ReportText' Type='String' Flags='0x400000'>
+																	<Value></Value>
+																</Prop>
+																<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+																</Prop>
+																<Prop Name='TS' Type='Obj' Flags='0x0'>
+																	<Prop Name='StartTime' Type='Number' Flags='0x0'>
+																		<Value>76440.351234400005</Value>
+																	</Prop>
+																	<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+																		<Value>0.004396</Value>
+																	</Prop>
+																	<Prop Name='ModuleTime' Type='Number' Flags='0x0'>
+																		<Value>0.0043193</Value>
+																	</Prop>
+																	<Prop Name='Index' Type='Number' Flags='0x0'>
+																		<Value>1</Value>
+																	</Prop>
+																	<Prop Name='StepName' Type='String' Flags='0x0'>
+																		<Value>Telnet Ecrire Chaine</Value>
+																	</Prop>
+																	<Prop Name='StepGroup' Type='String' Flags='0x0'>
+																		<Value>Main</Value>
+																	</Prop>
+																	<Prop Name='StepId' Type='String' Flags='0x0'>
+																		<Value>ID#:uU96fn/mLk63/p5jSW2cFD</Value>
+																	</Prop>
+																	<Prop Name='Id' Type='Number' Flags='0x0'>
+																		<Value>2230</Value>
+																	</Prop>
+																	<Prop Name='StepType' Type='String' Flags='0x0'>
+																		<Value>Action</Value>
+																	</Prop>
+																	<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+																		<Value>0</Value>
+																	</Prop>
+																</Prop>
+															</Prop>
+														</Value>
+													</Prop>
+													<Prop Name='SequenceFile' Type='String' Flags='0x0'>
+														<Value>C:\Users\g557564\Desktop\Nouveau dossier (3)\Telnet\Telnet.seq</Value>
+													</Prop>
+													<Prop Name='Sequence' Type='String' Flags='0x0'>
+														<Value>Telnet EcrirePortChaine</Value>
+													</Prop>
+													<Prop Name='Status' Type='String' Flags='0x0'>
+														<Value>Passed</Value>
+													</Prop>
+												</Prop>
+												<Prop Name='StartTime' Type='Number' Flags='0x0'>
+													<Value>76439.427745499997</Value>
+												</Prop>
+												<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+													<Value>1.2350352</Value>
+												</Prop>
+												<Prop Name='ModuleTime' Type='Number' Flags='0x0'>
+													<Value>1.2349236</Value>
+												</Prop>
+												<Prop Name='Index' Type='Number' Flags='0x0'>
+													<Value>2</Value>
+												</Prop>
+												<Prop Name='StepName' Type='String' Flags='0x0'>
+													<Value> Envoi</Value>
+												</Prop>
+												<Prop Name='StepGroup' Type='String' Flags='0x0'>
+													<Value>Main</Value>
+												</Prop>
+												<Prop Name='StepId' Type='String' Flags='0x0'>
+													<Value>ID#:kzoE1o0Xj0y+f2vyVVaJJA</Value>
+												</Prop>
+												<Prop Name='Id' Type='Number' Flags='0x0'>
+													<Value>2228</Value>
+												</Prop>
+												<Prop Name='StepType' Type='String' Flags='0x0'>
+													<Value>SequenceCall</Value>
+												</Prop>
+												<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+													<Value>1</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+												<Prop Name='Code' Type='Number' Flags='0x400000'>
+													<Value>0</Value>
+												</Prop>
+												<Prop Name='Msg' Type='String' Flags='0x400000'>
+													<Value></Value>
+												</Prop>
+												<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+													<Value>False</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Status' Type='String' Flags='0x400000'>
+												<Value>Passed</Value>
+											</Prop>
+											<Prop Name='ReportText' Type='String' Flags='0x400000'>
+												<Value></Value>
+											</Prop>
+											<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+											</Prop>
+										</Prop>
+									</Value>
+									<Value ID='[3]'>
+										<Prop Type='TEResult' Flags='0x0'>
+											<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+												<Prop Name='Code' Type='Number' Flags='0x400000'>
+													<Value>0</Value>
+												</Prop>
+												<Prop Name='Msg' Type='String' Flags='0x400000'>
+													<Value></Value>
+												</Prop>
+												<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+													<Value>False</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Status' Type='String' Flags='0x400000'>
+												<Value>Done</Value>
+											</Prop>
+											<Prop Name='ReportText' Type='String' Flags='0x400000'>
+												<Value>(For)</Value>
+											</Prop>
+											<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+											</Prop>
+											<Prop Name='TS' Type='Obj' Flags='0x0'>
+												<Prop Name='StartTime' Type='Number' Flags='0x0'>
+													<Value>76441.083157999994</Value>
+												</Prop>
+												<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+													<Value>0.0000847</Value>
+												</Prop>
+												<Prop Name='Index' Type='Number' Flags='0x0'>
+													<Value>3</Value>
+												</Prop>
+												<Prop Name='StepName' Type='String' Flags='0x0'>
+													<Value>End</Value>
+												</Prop>
+												<Prop Name='StepGroup' Type='String' Flags='0x0'>
+													<Value>Main</Value>
+												</Prop>
+												<Prop Name='StepId' Type='String' Flags='0x0'>
+													<Value>ID#:DFnslFaf1EOYwUqYGc6j+B</Value>
+												</Prop>
+												<Prop Name='Id' Type='Number' Flags='0x0'>
+													<Value>2231</Value>
+												</Prop>
+												<Prop Name='StepType' Type='String' Flags='0x0'>
+													<Value>NI_Flow_End</Value>
+												</Prop>
+												<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+													<Value>0</Value>
+												</Prop>
+											</Prop>
+										</Prop>
+									</Value>
+									<Value ID='[4]'>
+										<Prop Type='TEResult' Flags='0x0'>
+											<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+												<Prop Name='Code' Type='Number' Flags='0x400000'>
+													<Value>0</Value>
+												</Prop>
+												<Prop Name='Msg' Type='String' Flags='0x400000'>
+													<Value></Value>
+												</Prop>
+												<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+													<Value>False</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Status' Type='String' Flags='0x400000'>
+												<Value>Done</Value>
+											</Prop>
+											<Prop Name='ReportText' Type='String' Flags='0x400000'>
+												<Value><![CDATA[{1} Locals.i = 0; Locals.i < GetNumElements(Parameters.sChaineAEnvoyer); Locals.i += 1]]></Value>
+											</Prop>
+											<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+											</Prop>
+											<Prop Name='TS' Type='Obj' Flags='0x0'>
+												<Prop Name='StartTime' Type='Number' Flags='0x0'>
+													<Value>76441.522429300006</Value>
+												</Prop>
+												<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+													<Value>0.0005295</Value>
+												</Prop>
+												<Prop Name='Index' Type='Number' Flags='0x0'>
+													<Value>0</Value>
+												</Prop>
+												<Prop Name='StepName' Type='String' Flags='0x0'>
+													<Value>For</Value>
+												</Prop>
+												<Prop Name='StepGroup' Type='String' Flags='0x0'>
+													<Value>Main</Value>
+												</Prop>
+												<Prop Name='StepId' Type='String' Flags='0x0'>
+													<Value>ID#:tmsQmdgR302VxRlf1/WLFB</Value>
+												</Prop>
+												<Prop Name='Id' Type='Number' Flags='0x0'>
+													<Value>2232</Value>
+												</Prop>
+												<Prop Name='StepType' Type='String' Flags='0x0'>
+													<Value>NI_Flow_For</Value>
+												</Prop>
+												<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+													<Value>0</Value>
+												</Prop>
+											</Prop>
+										</Prop>
+									</Value>
+									<Value ID='[5]'>
+										<Prop Type='TEResult' Flags='0x0'>
+											<Prop Name='TS' Type='Obj' Flags='0x0'>
+												<Prop Name='SequenceCall' Type='Obj' Flags='0x0'>
+													<Prop Name='ResultList' Type='Array' LBound='[0]' HBound='[1]' ElementType='Obj' Flags='0x0'>
+														<ArrayElementPrototype Type='TEResult' Flags='0x0'>
+														</ArrayElementPrototype>
+														<Value ID='[0]'>
+															<Prop Type='TEResult' Flags='0x0'>
+																<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+																	<Prop Name='Code' Type='Number' Flags='0x400000'>
+																		<Value>0</Value>
+																	</Prop>
+																	<Prop Name='Msg' Type='String' Flags='0x400000'>
+																		<Value></Value>
+																	</Prop>
+																	<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+																		<Value>False</Value>
+																	</Prop>
+																</Prop>
+																<Prop Name='Status' Type='String' Flags='0x400000'>
+																	<Value>Done</Value>
+																</Prop>
+																<Prop Name='ReportText' Type='String' Flags='0x400000'>
+																	<Value></Value>
+																</Prop>
+																<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+																</Prop>
+																<Prop Name='TS' Type='Obj' Flags='0x0'>
+																	<Prop Name='StartTime' Type='Number' Flags='0x0'>
+																		<Value>76442.272911499997</Value>
+																	</Prop>
+																	<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+																		<Value>0.0003204</Value>
+																	</Prop>
+																	<Prop Name='Index' Type='Number' Flags='0x0'>
+																		<Value>0</Value>
+																	</Prop>
+																	<Prop Name='StepName' Type='String' Flags='0x0'>
+																		<Value>Statement</Value>
+																	</Prop>
+																	<Prop Name='StepGroup' Type='String' Flags='0x0'>
+																		<Value>Main</Value>
+																	</Prop>
+																	<Prop Name='StepId' Type='String' Flags='0x0'>
+																		<Value>ID#:st1lz2yldECd3pfxx7ZoXD</Value>
+																	</Prop>
+																	<Prop Name='Id' Type='Number' Flags='0x0'>
+																		<Value>2234</Value>
+																	</Prop>
+																	<Prop Name='StepType' Type='String' Flags='0x0'>
+																		<Value>Statement</Value>
+																	</Prop>
+																	<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+																		<Value>0</Value>
+																	</Prop>
+																</Prop>
+															</Prop>
+														</Value>
+														<Value ID='[1]'>
+															<Prop Type='TEResult' Flags='0x0'>
+																<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+																	<Prop Name='Code' Type='Number' Flags='0x400000'>
+																		<Value>0</Value>
+																	</Prop>
+																	<Prop Name='Msg' Type='String' Flags='0x400000'>
+																		<Value></Value>
+																	</Prop>
+																	<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+																		<Value>False</Value>
+																	</Prop>
+																</Prop>
+																<Prop Name='Status' Type='String' Flags='0x400000'>
+																	<Value>Done</Value>
+																</Prop>
+																<Prop Name='ReportText' Type='String' Flags='0x400000'>
+																	<Value></Value>
+																</Prop>
+																<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+																</Prop>
+																<Prop Name='TS' Type='Obj' Flags='0x0'>
+																	<Prop Name='StartTime' Type='Number' Flags='0x0'>
+																		<Value>76442.774561099999</Value>
+																	</Prop>
+																	<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+																		<Value>0.0052315</Value>
+																	</Prop>
+																	<Prop Name='ModuleTime' Type='Number' Flags='0x0'>
+																		<Value>0.0051394</Value>
+																	</Prop>
+																	<Prop Name='Index' Type='Number' Flags='0x0'>
+																		<Value>1</Value>
+																	</Prop>
+																	<Prop Name='StepName' Type='String' Flags='0x0'>
+																		<Value>Telnet Ecrire Chaine</Value>
+																	</Prop>
+																	<Prop Name='StepGroup' Type='String' Flags='0x0'>
+																		<Value>Main</Value>
+																	</Prop>
+																	<Prop Name='StepId' Type='String' Flags='0x0'>
+																		<Value>ID#:uU96fn/mLk63/p5jSW2cFD</Value>
+																	</Prop>
+																	<Prop Name='Id' Type='Number' Flags='0x0'>
+																		<Value>2235</Value>
+																	</Prop>
+																	<Prop Name='StepType' Type='String' Flags='0x0'>
+																		<Value>Action</Value>
+																	</Prop>
+																	<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+																		<Value>0</Value>
+																	</Prop>
+																</Prop>
+															</Prop>
+														</Value>
+													</Prop>
+													<Prop Name='SequenceFile' Type='String' Flags='0x0'>
+														<Value>C:\Users\g557564\Desktop\Nouveau dossier (3)\Telnet\Telnet.seq</Value>
+													</Prop>
+													<Prop Name='Sequence' Type='String' Flags='0x0'>
+														<Value>Telnet EcrirePortChaine</Value>
+													</Prop>
+													<Prop Name='Status' Type='String' Flags='0x0'>
+														<Value>Passed</Value>
+													</Prop>
+												</Prop>
+												<Prop Name='StartTime' Type='Number' Flags='0x0'>
+													<Value>76441.897080399998</Value>
+												</Prop>
+												<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+													<Value>1.3297623</Value>
+												</Prop>
+												<Prop Name='ModuleTime' Type='Number' Flags='0x0'>
+													<Value>1.3296475</Value>
+												</Prop>
+												<Prop Name='Index' Type='Number' Flags='0x0'>
+													<Value>1</Value>
+												</Prop>
+												<Prop Name='StepName' Type='String' Flags='0x0'>
+													<Value> Envoi</Value>
+												</Prop>
+												<Prop Name='StepGroup' Type='String' Flags='0x0'>
+													<Value>Main</Value>
+												</Prop>
+												<Prop Name='StepId' Type='String' Flags='0x0'>
+													<Value>ID#:u3Z6twQwEEqEJgwkyGGQ/D</Value>
+												</Prop>
+												<Prop Name='Id' Type='Number' Flags='0x0'>
+													<Value>2233</Value>
+												</Prop>
+												<Prop Name='StepType' Type='String' Flags='0x0'>
+													<Value>SequenceCall</Value>
+												</Prop>
+												<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+													<Value>1</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+												<Prop Name='Code' Type='Number' Flags='0x400000'>
+													<Value>0</Value>
+												</Prop>
+												<Prop Name='Msg' Type='String' Flags='0x400000'>
+													<Value></Value>
+												</Prop>
+												<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+													<Value>False</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Status' Type='String' Flags='0x400000'>
+												<Value>Passed</Value>
+											</Prop>
+											<Prop Name='ReportText' Type='String' Flags='0x400000'>
+												<Value></Value>
+											</Prop>
+											<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+											</Prop>
+										</Prop>
+									</Value>
+									<Value ID='[6]'>
+										<Prop Type='TEResult' Flags='0x0'>
+											<Prop Name='TS' Type='Obj' Flags='0x0'>
+												<Prop Name='SequenceCall' Type='Obj' Flags='0x0'>
+													<Prop Name='ResultList' Type='Array' LBound='[0]' HBound='[1]' ElementType='Obj' Flags='0x0'>
+														<ArrayElementPrototype Type='TEResult' Flags='0x0'>
+														</ArrayElementPrototype>
+														<Value ID='[0]'>
+															<Prop Type='TEResult' Flags='0x0'>
+																<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+																	<Prop Name='Code' Type='Number' Flags='0x400000'>
+																		<Value>0</Value>
+																	</Prop>
+																	<Prop Name='Msg' Type='String' Flags='0x400000'>
+																		<Value></Value>
+																	</Prop>
+																	<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+																		<Value>False</Value>
+																	</Prop>
+																</Prop>
+																<Prop Name='Status' Type='String' Flags='0x400000'>
+																	<Value>Done</Value>
+																</Prop>
+																<Prop Name='ReportText' Type='String' Flags='0x400000'>
+																	<Value></Value>
+																</Prop>
+																<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+																</Prop>
+																<Prop Name='TS' Type='Obj' Flags='0x0'>
+																	<Prop Name='StartTime' Type='Number' Flags='0x0'>
+																		<Value>76444.3186996</Value>
+																	</Prop>
+																	<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+																		<Value>0.0002598</Value>
+																	</Prop>
+																	<Prop Name='Index' Type='Number' Flags='0x0'>
+																		<Value>0</Value>
+																	</Prop>
+																	<Prop Name='StepName' Type='String' Flags='0x0'>
+																		<Value>Statement</Value>
+																	</Prop>
+																	<Prop Name='StepGroup' Type='String' Flags='0x0'>
+																		<Value>Main</Value>
+																	</Prop>
+																	<Prop Name='StepId' Type='String' Flags='0x0'>
+																		<Value>ID#:st1lz2yldECd3pfxx7ZoXD</Value>
+																	</Prop>
+																	<Prop Name='Id' Type='Number' Flags='0x0'>
+																		<Value>2237</Value>
+																	</Prop>
+																	<Prop Name='StepType' Type='String' Flags='0x0'>
+																		<Value>Statement</Value>
+																	</Prop>
+																	<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+																		<Value>0</Value>
+																	</Prop>
+																</Prop>
+															</Prop>
+														</Value>
+														<Value ID='[1]'>
+															<Prop Type='TEResult' Flags='0x0'>
+																<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+																	<Prop Name='Code' Type='Number' Flags='0x400000'>
+																		<Value>0</Value>
+																	</Prop>
+																	<Prop Name='Msg' Type='String' Flags='0x400000'>
+																		<Value></Value>
+																	</Prop>
+																	<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+																		<Value>False</Value>
+																	</Prop>
+																</Prop>
+																<Prop Name='Status' Type='String' Flags='0x400000'>
+																	<Value>Done</Value>
+																</Prop>
+																<Prop Name='ReportText' Type='String' Flags='0x400000'>
+																	<Value></Value>
+																</Prop>
+																<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+																</Prop>
+																<Prop Name='TS' Type='Obj' Flags='0x0'>
+																	<Prop Name='StartTime' Type='Number' Flags='0x0'>
+																		<Value>76444.646785100005</Value>
+																	</Prop>
+																	<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+																		<Value>0.004497</Value>
+																	</Prop>
+																	<Prop Name='ModuleTime' Type='Number' Flags='0x0'>
+																		<Value>0.0044184</Value>
+																	</Prop>
+																	<Prop Name='Index' Type='Number' Flags='0x0'>
+																		<Value>1</Value>
+																	</Prop>
+																	<Prop Name='StepName' Type='String' Flags='0x0'>
+																		<Value>Telnet Ecrire Chaine</Value>
+																	</Prop>
+																	<Prop Name='StepGroup' Type='String' Flags='0x0'>
+																		<Value>Main</Value>
+																	</Prop>
+																	<Prop Name='StepId' Type='String' Flags='0x0'>
+																		<Value>ID#:uU96fn/mLk63/p5jSW2cFD</Value>
+																	</Prop>
+																	<Prop Name='Id' Type='Number' Flags='0x0'>
+																		<Value>2238</Value>
+																	</Prop>
+																	<Prop Name='StepType' Type='String' Flags='0x0'>
+																		<Value>Action</Value>
+																	</Prop>
+																	<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+																		<Value>0</Value>
+																	</Prop>
+																</Prop>
+															</Prop>
+														</Value>
+													</Prop>
+													<Prop Name='SequenceFile' Type='String' Flags='0x0'>
+														<Value>C:\Users\g557564\Desktop\Nouveau dossier (3)\Telnet\Telnet.seq</Value>
+													</Prop>
+													<Prop Name='Sequence' Type='String' Flags='0x0'>
+														<Value>Telnet EcrirePortChaine</Value>
+													</Prop>
+													<Prop Name='Status' Type='String' Flags='0x0'>
+														<Value>Passed</Value>
+													</Prop>
+												</Prop>
+												<Prop Name='StartTime' Type='Number' Flags='0x0'>
+													<Value>76443.944027699996</Value>
+												</Prop>
+												<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+													<Value>1.0153211</Value>
+												</Prop>
+												<Prop Name='ModuleTime' Type='Number' Flags='0x0'>
+													<Value>1.0152059</Value>
+												</Prop>
+												<Prop Name='Index' Type='Number' Flags='0x0'>
+													<Value>2</Value>
+												</Prop>
+												<Prop Name='StepName' Type='String' Flags='0x0'>
+													<Value> Envoi</Value>
+												</Prop>
+												<Prop Name='StepGroup' Type='String' Flags='0x0'>
+													<Value>Main</Value>
+												</Prop>
+												<Prop Name='StepId' Type='String' Flags='0x0'>
+													<Value>ID#:kzoE1o0Xj0y+f2vyVVaJJA</Value>
+												</Prop>
+												<Prop Name='Id' Type='Number' Flags='0x0'>
+													<Value>2236</Value>
+												</Prop>
+												<Prop Name='StepType' Type='String' Flags='0x0'>
+													<Value>SequenceCall</Value>
+												</Prop>
+												<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+													<Value>1</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+												<Prop Name='Code' Type='Number' Flags='0x400000'>
+													<Value>0</Value>
+												</Prop>
+												<Prop Name='Msg' Type='String' Flags='0x400000'>
+													<Value></Value>
+												</Prop>
+												<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+													<Value>False</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Status' Type='String' Flags='0x400000'>
+												<Value>Passed</Value>
+											</Prop>
+											<Prop Name='ReportText' Type='String' Flags='0x400000'>
+												<Value></Value>
+											</Prop>
+											<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+											</Prop>
+										</Prop>
+									</Value>
+									<Value ID='[7]'>
+										<Prop Type='TEResult' Flags='0x0'>
+											<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+												<Prop Name='Code' Type='Number' Flags='0x400000'>
+													<Value>0</Value>
+												</Prop>
+												<Prop Name='Msg' Type='String' Flags='0x400000'>
+													<Value></Value>
+												</Prop>
+												<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+													<Value>False</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Status' Type='String' Flags='0x400000'>
+												<Value>Done</Value>
+											</Prop>
+											<Prop Name='ReportText' Type='String' Flags='0x400000'>
+												<Value>(For)</Value>
+											</Prop>
+											<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+											</Prop>
+											<Prop Name='TS' Type='Obj' Flags='0x0'>
+												<Prop Name='StartTime' Type='Number' Flags='0x0'>
+													<Value>76445.396080199993</Value>
+												</Prop>
+												<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+													<Value>0.0000802</Value>
+												</Prop>
+												<Prop Name='Index' Type='Number' Flags='0x0'>
+													<Value>3</Value>
+												</Prop>
+												<Prop Name='StepName' Type='String' Flags='0x0'>
+													<Value>End</Value>
+												</Prop>
+												<Prop Name='StepGroup' Type='String' Flags='0x0'>
+													<Value>Main</Value>
+												</Prop>
+												<Prop Name='StepId' Type='String' Flags='0x0'>
+													<Value>ID#:DFnslFaf1EOYwUqYGc6j+B</Value>
+												</Prop>
+												<Prop Name='Id' Type='Number' Flags='0x0'>
+													<Value>2239</Value>
+												</Prop>
+												<Prop Name='StepType' Type='String' Flags='0x0'>
+													<Value>NI_Flow_End</Value>
+												</Prop>
+												<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+													<Value>0</Value>
+												</Prop>
+											</Prop>
+										</Prop>
+									</Value>
+									<Value ID='[8]'>
+										<Prop Type='TEResult' Flags='0x0'>
+											<Prop Name='TS' Type='Obj' Flags='0x0'>
+												<Prop Name='SequenceCall' Type='Obj' Flags='0x0'>
+													<Prop Name='ResultList' Type='Array' LBound='[0]' HBound='[1]' ElementType='Obj' Flags='0x0'>
+														<ArrayElementPrototype Type='TEResult' Flags='0x0'>
+														</ArrayElementPrototype>
+														<Value ID='[0]'>
+															<Prop Type='TEResult' Flags='0x0'>
+																<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+																	<Prop Name='Code' Type='Number' Flags='0x400000'>
+																		<Value>-25</Value>
+																	</Prop>
+																	<Prop Name='Msg' Type='String' Flags='0x400000'>
+																		<Value>Operation timed out; data was successfully read from the telnet connection but string to match was not found</Value>
+																	</Prop>
+																	<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+																		<Value>False</Value>
+																	</Prop>
+																</Prop>
+																<Prop Name='Status' Type='String' Flags='0x400000'>
+																	<Value>Error</Value>
+																</Prop>
+																<Prop Name='ReportText' Type='String' Flags='0x400000'>
+																	<Value></Value>
+																</Prop>
+																<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+																</Prop>
+																<Prop Name='TS' Type='Obj' Flags='0x0'>
+																	<Prop Name='StartTime' Type='Number' Flags='0x0'>
+																		<Value>76447.197118800002</Value>
+																	</Prop>
+																	<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+																		<Value>1.0127883</Value>
+																	</Prop>
+																	<Prop Name='ModuleTime' Type='Number' Flags='0x0'>
+																		<Value>1.0124136</Value>
+																	</Prop>
+																	<Prop Name='Index' Type='Number' Flags='0x0'>
+																		<Value>0</Value>
+																	</Prop>
+																	<Prop Name='StepName' Type='String' Flags='0x0'>
+																		<Value>Tenet LectureBufPattern</Value>
+																	</Prop>
+																	<Prop Name='StepGroup' Type='String' Flags='0x0'>
+																		<Value>Main</Value>
+																	</Prop>
+																	<Prop Name='StepId' Type='String' Flags='0x0'>
+																		<Value>ID#:4xsYQpZIs0ibbZScKhK7GA</Value>
+																	</Prop>
+																	<Prop Name='Id' Type='Number' Flags='0x0'>
+																		<Value>2243</Value>
+																	</Prop>
+																	<Prop Name='StepType' Type='String' Flags='0x0'>
+																		<Value>Action</Value>
+																	</Prop>
+																	<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+																		<Value>0</Value>
+																	</Prop>
+																</Prop>
+															</Prop>
+														</Value>
+														<Value ID='[1]'>
+															<Prop Type='TEResult' Flags='0x0'>
+																<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+																	<Prop Name='Code' Type='Number' Flags='0x400000'>
+																		<Value>0</Value>
+																	</Prop>
+																	<Prop Name='Msg' Type='String' Flags='0x400000'>
+																		<Value></Value>
+																	</Prop>
+																	<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+																		<Value>False</Value>
+																	</Prop>
+																</Prop>
+																<Prop Name='Status' Type='String' Flags='0x400000'>
+																	<Value>Failed</Value>
+																</Prop>
+																<Prop Name='PassFail' Type='Boolean' Flags='0x0'>
+																	<Value>False</Value>
+																</Prop>
+																<Prop Name='ReportText' Type='String' Flags='0x400000'>
+																	<Value></Value>
+																</Prop>
+																<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+																</Prop>
+																<Prop Name='TS' Type='Obj' Flags='0x0'>
+																	<Prop Name='StartTime' Type='Number' Flags='0x0'>
+																		<Value>76449.083035100004</Value>
+																	</Prop>
+																	<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+																		<Value>0.0003134</Value>
+																	</Prop>
+																	<Prop Name='Index' Type='Number' Flags='0x0'>
+																		<Value>1</Value>
+																	</Prop>
+																	<Prop Name='StepName' Type='String' Flags='0x0'>
+																		<Value>PassFail</Value>
+																	</Prop>
+																	<Prop Name='StepGroup' Type='String' Flags='0x0'>
+																		<Value>Main</Value>
+																	</Prop>
+																	<Prop Name='StepId' Type='String' Flags='0x0'>
+																		<Value>ID#:WmM4Nse+gEG6fByImRWUdC</Value>
+																	</Prop>
+																	<Prop Name='Id' Type='Number' Flags='0x0'>
+																		<Value>2244</Value>
+																	</Prop>
+																	<Prop Name='StepType' Type='String' Flags='0x0'>
+																		<Value>PassFailTest</Value>
+																	</Prop>
+																	<Prop Name='StepCausedSequenceFailure' Type='Boolean' Flags='0x0'>
+																		<Value>True</Value>
+																	</Prop>
+																	<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+																		<Value>0</Value>
+																	</Prop>
+																</Prop>
+															</Prop>
+														</Value>
+													</Prop>
+													<Prop Name='SequenceFile' Type='String' Flags='0x0'>
+														<Value>C:\Users\g557564\Desktop\Nouveau dossier (3)\Telnet\Telnet.seq</Value>
+													</Prop>
+													<Prop Name='Sequence' Type='String' Flags='0x0'>
+														<Value>Telnet  LecturePortPatternPassFail</Value>
+													</Prop>
+													<Prop Name='Status' Type='String' Flags='0x0'>
+														<Value>Failed</Value>
+													</Prop>
+												</Prop>
+												<Prop Name='StartTime' Type='Number' Flags='0x0'>
+													<Value>76446.661043300002</Value>
+												</Prop>
+												<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+													<Value>13.1749914</Value>
+												</Prop>
+												<Prop Name='ModuleTime' Type='Number' Flags='0x0'>
+													<Value>13.1747663</Value>
+												</Prop>
+												<Prop Name='Index' Type='Number' Flags='0x0'>
+													<Value>4</Value>
+												</Prop>
+												<Prop Name='StepName' Type='String' Flags='0x0'>
+													<Value>LectureTerm</Value>
+												</Prop>
+												<Prop Name='StepGroup' Type='String' Flags='0x0'>
+													<Value>Main</Value>
+												</Prop>
+												<Prop Name='StepId' Type='String' Flags='0x0'>
+													<Value>ID#:kUZu0t9v0Uu315dr6/Io+C</Value>
+												</Prop>
+												<Prop Name='Id' Type='Number' Flags='0x0'>
+													<Value>2242</Value>
+												</Prop>
+												<Prop Name='StepType' Type='String' Flags='0x0'>
+													<Value>SequenceCall</Value>
+												</Prop>
+												<Prop Name='StepCausedSequenceFailure' Type='Boolean' Flags='0x0'>
+													<Value>True</Value>
+												</Prop>
+												<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+													<Value>0</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+												<Prop Name='Code' Type='Number' Flags='0x400000'>
+													<Value>0</Value>
+												</Prop>
+												<Prop Name='Msg' Type='String' Flags='0x400000'>
+													<Value></Value>
+												</Prop>
+												<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+													<Value>False</Value>
+												</Prop>
+											</Prop>
+											<Prop Name='Status' Type='String' Flags='0x400000'>
+												<Value>Terminated</Value>
+											</Prop>
+											<Prop Name='ReportText' Type='String' Flags='0x400000'>
+												<Value></Value>
+											</Prop>
+											<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+											</Prop>
+										</Prop>
+									</Value>
+								</Prop>
+								<Prop Name='SequenceFile' Type='String' Flags='0x0'>
+									<Value>C:\Users\g557564\Desktop\Nouveau dossier (3)\Telnet\Telnet.seq</Value>
+								</Prop>
+								<Prop Name='Sequence' Type='String' Flags='0x0'>
+									<Value>Telnet EcrireLirePatternPassFail_Tab</Value>
+								</Prop>
+								<Prop Name='Status' Type='String' Flags='0x0'>
+									<Value>Failed</Value>
+								</Prop>
+							</Prop>
+							<Prop Name='StartTime' Type='Number' Flags='0x0'>
+								<Value>76435.693195400003</Value>
+							</Prop>
+							<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+								<Value>24.1434695</Value>
+							</Prop>
+							<Prop Name='ModuleTime' Type='Number' Flags='0x0'>
+								<Value>24.1432258</Value>
+							</Prop>
+							<Prop Name='Index' Type='Number' Flags='0x0'>
+								<Value>2</Value>
+							</Prop>
+							<Prop Name='StepName' Type='String' Flags='0x0'>
+								<Value>write</Value>
+							</Prop>
+							<Prop Name='StepGroup' Type='String' Flags='0x0'>
+								<Value>Setup</Value>
+							</Prop>
+							<Prop Name='StepId' Type='String' Flags='0x0'>
+								<Value>ID#:wpG2QLncN0W/UOiMY7NYND</Value>
+							</Prop>
+							<Prop Name='Id' Type='Number' Flags='0x0'>
+								<Value>2223</Value>
+							</Prop>
+							<Prop Name='StepType' Type='String' Flags='0x0'>
+								<Value>Action</Value>
+							</Prop>
+							<Prop Name='StepCausedSequenceFailure' Type='Boolean' Flags='0x0'>
+								<Value>True</Value>
+							</Prop>
+							<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+								<Value>0</Value>
+							</Prop>
+						</Prop>
+						<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+							<Prop Name='Code' Type='Number' Flags='0x400000'>
+								<Value>0</Value>
+							</Prop>
+							<Prop Name='Msg' Type='String' Flags='0x400000'>
+								<Value></Value>
+							</Prop>
+							<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+								<Value>False</Value>
+							</Prop>
+						</Prop>
+						<Prop Name='Status' Type='String' Flags='0x400000'>
+							<Value>Terminated</Value>
+						</Prop>
+						<Prop Name='ReportText' Type='String' Flags='0x400000'>
+							<Value></Value>
+						</Prop>
+						<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+						</Prop>
+					</Prop>
+				</Value>
+			</Prop>
+			<Prop Name='SequenceFile' Type='String' Flags='0x0'>
+				<Value>C:\Users\g557564\Desktop\Nouveau dossier (3)\Telnet\Telnet.seq</Value>
+			</Prop>
+			<Prop Name='Sequence' Type='String' Flags='0x0'>
+				<Value>MainSequence</Value>
+			</Prop>
+			<Prop Name='Status' Type='String' Flags='0x0'>
+				<Value>Failed</Value>
+			</Prop>
+		</Prop>
+		<Prop Name='StartTime' Type='Number' Flags='0x0'>
+			<Value>76425.537137199994</Value>
+		</Prop>
+		<Prop Name='TotalTime' Type='Number' Flags='0x0'>
+			<Value>34.3401316</Value>
+		</Prop>
+		<Prop Name='ModuleTime' Type='Number' Flags='0x0'>
+			<Value>34.3399353</Value>
+		</Prop>
+		<Prop Name='Index' Type='Number' Flags='0x0'>
+			<Value>26</Value>
+		</Prop>
+		<Prop Name='StepName' Type='String' Flags='0x0'>
+			<Value>MainSequence Callback</Value>
+		</Prop>
+		<Prop Name='StepGroup' Type='String' Flags='0x0'>
+			<Value>Main</Value>
+		</Prop>
+		<Prop Name='StepId' Type='String' Flags='0x0'>
+			<Value>ID#:xnW0PT0ORE2el7wF7uaxyB</Value>
+		</Prop>
+		<Prop Name='Id' Type='Number' Flags='0x0'>
+			<Value>2210</Value>
+		</Prop>
+		<Prop Name='StepType' Type='String' Flags='0x0'>
+			<Value>SequenceCall</Value>
+		</Prop>
+		<Prop Name='BlockLevel' Type='Number' Flags='0x0'>
+			<Value>0</Value>
+		</Prop>
+		<Prop Name='SequenceFilePostResultListEntry' Type='Obj' Flags='0x0'>
+			<Prop Name='ResultList' Type='Array' LBound='[0]' HBound='[]' ElementType='Obj' Flags='0x0'>
+				<ArrayElementPrototype Type='TEResult' Flags='0x0'>
+				</ArrayElementPrototype>
+			</Prop>
+			<Prop Name='SequenceFile' Type='String' Flags='0x0'>
+				<Value>C:\Program Files\National Instruments\TestStand 4.1.1\Components\Models\TestStandModels\SequentialModel.Seq</Value>
+			</Prop>
+			<Prop Name='Sequence' Type='String' Flags='0x0'>
+				<Value>SequenceFilePostResultListEntry</Value>
+			</Prop>
+			<Prop Name='Status' Type='String' Flags='0x0'>
+				<Value>Passed</Value>
+			</Prop>
+		</Prop>
+	</Prop>
+	<Prop Name='Error' Type='Obj' TypeName='Error' Flags='0x400000'>
+		<Prop Name='Code' Type='Number' Flags='0x400000'>
+			<Value>0</Value>
+		</Prop>
+		<Prop Name='Msg' Type='String' Flags='0x400000'>
+			<Value></Value>
+		</Prop>
+		<Prop Name='Occurred' Type='Boolean' Flags='0x400000'>
+			<Value>False</Value>
+		</Prop>
+	</Prop>
+	<Prop Name='Status' Type='String' Flags='0x400000'>
+		<Value>Terminated</Value>
+	</Prop>
+	<Prop Name='ReportText' Type='String' Flags='0x400000'>
+		<Value></Value>
+	</Prop>
+	<Prop Name='Common' Type='Obj' TypeName='CommonResults' Flags='0x0'>
+	</Prop>
+</Prop>
+</Report>
+
+</Reports>

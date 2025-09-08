@@ -1,0 +1,42 @@
+-nologo
+-out:c:\BCD\Modules\Instruments\VSG_N5182_2\Generator\cvibuild.n5182\Debug\n5182_dbg.dll
+-def:c:\BCD\Modules\Instruments\VSG_N5182_2\Generator\cvibuild.n5182\Debug\n5182_dbg.dll.defs
+-implib:c:\BCD\Modules\Instruments\VSG_N5182_2\Generator\cvibuild.n5182\Debug\n5182_dbg.lib
+-ignoreexports
+-arch:x86
+-timestamp
+-debug:2
+-loadextmod
+-res:c:\BCD\Modules\Instruments\VSG_N5182_2\Generator\cvibuild.n5182\Debug\resources.res
+-entry:_CVIDllMainStartupCodeForDebugging@12
+-base:0x400000
+-linked:c:\BCD\Modules\Instruments\VSG_N5182_2\Generator\cvibuild.n5182\Debug\linkersummary.txt
+-dlldeps:c:\BCD\Modules\Instruments\VSG_N5182_2\Generator\cvibuild.n5182\Debug\dlldependencies.txt
+-licensing:c:\BCD\Modules\Instruments\VSG_N5182_2\Generator\cvibuild.n5182\Debug\linkerlicensing.txt
+-browsedeps:c:\BCD\Modules\Instruments\VSG_N5182_2\Generator\cvibuild.n5182\Debug\moduledependencies.txt
+-stackreserve:1048576
+-stackcommit:4096
+-in:c:\BCD\Modules\Instruments\VSG_N5182_2\Generator\cvibuild.n5182\Debug\agpsgmxg.obj
+-in:c:\BCD\Modules\Instruments\VSG_N5182_2\Generator\cvibuild.n5182\Debug\generator.obj
+-more:c:\program files\national instruments\cvi2013\bin\msvc\cvistart.lib
+-more:c:\program files\national instruments\cvi2013\bin\msvc\cvi.lib
+-more:c:\Documents and Settings\All Users\Application Data\National Instruments\CVI2013\bin\msvc\analysis.lib
+-more:c:\Program Files\National Instruments\CVI2013\toolslib\toolbox\msvc\asynctmr.obj
+-more:c:\Program Files\National Instruments\CVI2013\bin\msvc\cviauto.lib
+-more:c:\Program Files\National Instruments\CVI2013\bin\msvc\cviddc.lib
+-more:c:\Program Files\National Instruments\CVI2013\bin\msvc\cvidotnet.lib
+-more:c:\Program Files\National Instruments\CVI2013\bin\msvc\cvinetstreams.lib
+-more:c:\Program Files\National Instruments\CVI2013\bin\msvc\cvinetv.lib
+-more:c:\Program Files\National Instruments\CVI2013\bin\msvc\cvintwrk.lib
+-more:c:\Program Files\National Instruments\CVI2013\bin\msvc\cvitdms.lib
+-more:c:\Program Files\National Instruments\CVI2013\bin\msvc\gpib.lib
+-more:c:\Program Files\National Instruments\Shared\CVI\toolslib\custctrl\msvc\ImageControl.obj
+-more:c:\Program Files\National Instruments\Shared\CVI\Bin\msvc\ivi.lib
+-more:c:\Program Files\National Instruments\Shared\CVI\Bin\msvc\NIDAQmx.lib
+-more:c:\Program Files\National Instruments\Shared\CVI\Bin\msvc\nisyscfg.lib
+-more:c:\Program Files\National Instruments\Shared\CVI\Bin\nivision.lib
+-more:c:\Program Files\National Instruments\CVI2013\bin\msvc\nivxi.lib
+-more:c:\Program Files\National Instruments\CVI2013\bin\msvc\omp.lib
+-more:c:\Program Files\National Instruments\CVI2013\toolslib\toolbox\msvc\toolbox.obj
+-more:c:\Program Files\National Instruments\Shared\CVI\Bin\VBAIInterfaceC.lib
+-more:c:\Program Files\National Instruments\Shared\CVI\Bin\msvc\visa.lib

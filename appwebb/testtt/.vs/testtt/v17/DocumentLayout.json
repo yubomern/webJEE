@@ -1,0 +1,49 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\g702306\\Desktop\\webjee\\appwebb\\testtt\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A94861B1-42F8-4ECC-8D7D-84D385B359E6}|testtt.vcxproj|C:\\Users\\g702306\\Desktop\\webjee\\appwebb\\testtt\\testtt.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A94861B1-42F8-4ECC-8D7D-84D385B359E6}|testtt.vcxproj|solutionrelative:testtt.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "testtt.cpp",
+              "DocumentMoniker": "C:\\Users\\g702306\\Desktop\\webjee\\appwebb\\testtt\\testtt.cpp",
+              "RelativeDocumentMoniker": "testtt.cpp",
+              "ToolTip": "C:\\Users\\g702306\\Desktop\\webjee\\appwebb\\testtt\\testtt.cpp",
+              "RelativeToolTip": "testtt.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-14T13:29:10.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

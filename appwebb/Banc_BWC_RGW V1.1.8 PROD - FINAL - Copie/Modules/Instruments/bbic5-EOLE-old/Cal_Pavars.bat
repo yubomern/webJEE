@@ -1,0 +1,1 @@
+"C:\BWC_ATR\Modules\Instruments\bbic5-EOLE\TST10.exe" /r:"C:\BWC_ATR\Modules\Instruments\bbic5-EOLE\Cal_Pavars.txt" /o:"C:\BWC_ATR\Modules\Instruments\bbic5-EOLE\Result_Cal_Pavars.txt" /m

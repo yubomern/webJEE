@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "LI5tBLvHhKw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\g702306\\Desktop\\webjee\\appwebb\\WebApplication1\\WebApplication1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\g702306\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.21.0\\microsoft.visualstudio.azure.containers.tools.targets.1.21.0.nupkg.sha512"
+  ],
+  "logs": []
+}

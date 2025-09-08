@@ -1,0 +1,8 @@
+﻿  gcpp.cpp
+C:\Users\g702306\Desktop\webjee\appwebb\gcpp\gcpp.cpp(116,35): warning C4267: 'return' : conversion de 'size_t' en 'int', perte possible de données
+C:\Users\g702306\Desktop\webjee\appwebb\gcpp\gcpp.cpp(136,35): warning C4267: 'return' : conversion de 'size_t' en 'int', perte possible de données
+C:\Users\g702306\Desktop\webjee\appwebb\gcpp\gcpp.cpp(179,40): warning C4267: 'argument' : conversion de 'size_t' en 'DWORD', perte possible de données
+C:\Users\g702306\Desktop\webjee\appwebb\gcpp\gcpp.cpp(228,26): warning C4390: ';' : une instruction contrôlée a été trouvée vide ; est-ce ce que vous souhaitiez ?
+C:\Users\g702306\Desktop\webjee\appwebb\gcpp\gcpp.cpp(205,9): warning C4101: 'errorIndex' : variable locale non référencée
+C:\Users\g702306\Desktop\webjee\appwebb\gcpp\gcpp.cpp(203,9): warning C4101: 'errror' : variable locale non référencée
+  gcpp.vcxproj -> C:\Users\g702306\Desktop\webjee\appwebb\gcpp\x64\Debug\gcpp.exe

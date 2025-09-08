@@ -1,0 +1,161 @@
+********************************************************************************
+UUT Report
+Station ID:                   BNR-RGTR1215
+Serial Number:                NONE
+Date:                         vendredi 15 septembre 2017
+Time:                         16:16:55
+Operator:                     administrator
+Execution Time:               14.7010984 seconds
+Number of Results:            61
+UUT Result:                   Terminated
+********************************************************************************
+
+Begin Sequence: MainSequence
+(C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\read_ini_file.seq)
+
+trace:                         Done
+Extraction_msg1:               Passed
+     Module Time:              0.0717151
+
+   Begin Sequence: ExtractValueFromBuffer
+   (C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\Tool_Telnet.seq)
+
+   StartIndexOfDownloadValue:     Done
+   EndIndexOfDownloadValue:       Done
+   If {True}:                     Done
+      ExtractDownloadValue:          Done
+   End If:                        Done
+
+   End Sequence: ExtractValueFromBuffer
+
+Extraction_msg2:               Passed
+     Module Time:              0.0562469
+
+   Begin Sequence: ExtractValueFromBuffer
+   (C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\Tool_Telnet.seq)
+
+   StartIndexOfDownloadValue:     Done
+   EndIndexOfDownloadValue:       Done
+   If {True}:                     Done
+      ExtractDownloadValue:          Done
+   End If:                        Done
+
+   End Sequence: ExtractValueFromBuffer
+
+Extraction_msg3:               Passed
+     Module Time:              0.3210712
+
+   Begin Sequence: ExtractValueFromBuffer
+   (C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\Tool_Telnet.seq)
+
+   StartIndexOfDownloadValue:     Done
+   EndIndexOfDownloadValue:       Done
+   If {True}:                     Done
+      ExtractDownloadValue:          Done
+   End If:                        Done
+
+   End Sequence: ExtractValueFromBuffer
+
+Extraction_msg4:               Passed
+     Module Time:              0.0518361
+
+   Begin Sequence: ExtractValueFromBuffer
+   (C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\Tool_Telnet.seq)
+
+   StartIndexOfDownloadValue:     Done
+   EndIndexOfDownloadValue:       Done
+   If {True}:                     Done
+      ExtractDownloadValue:          Done
+   End If:                        Done
+
+   End Sequence: ExtractValueFromBuffer
+
+Extraction_msg5:               Passed
+     Module Time:              0.0560463
+
+   Begin Sequence: ExtractValueFromBuffer
+   (C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\Tool_Telnet.seq)
+
+   StartIndexOfDownloadValue:     Done
+   EndIndexOfDownloadValue:       Done
+   If {True}:                     Done
+      ExtractDownloadValue:          Done
+   End If:                        Done
+
+   End Sequence: ExtractValueFromBuffer
+
+Extraction_msg6:               Passed
+     Module Time:              0.0505192
+
+   Begin Sequence: ExtractValueFromBuffer
+   (C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\Tool_Telnet.seq)
+
+   StartIndexOfDownloadValue:     Done
+   EndIndexOfDownloadValue:       Done
+   If {True}:                     Done
+      ExtractDownloadValue:          Done
+   End If:                        Done
+
+   End Sequence: ExtractValueFromBuffer
+
+Extraction_msg7:               Passed
+     Module Time:              0.0583786
+
+   Begin Sequence: ExtractValueFromBuffer
+   (C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\Tool_Telnet.seq)
+
+   StartIndexOfDownloadValue:     Done
+   EndIndexOfDownloadValue:       Done
+   If {True}:                     Done
+      ExtractDownloadValue:          Done
+   End If:                        Done
+
+   End Sequence: ExtractValueFromBuffer
+
+Extraction_msg7:               Passed
+     Module Time:              0.0541721
+
+   Begin Sequence: ExtractValueFromBuffer
+   (C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\Tool_Telnet.seq)
+
+   StartIndexOfDownloadValue:     Done
+   EndIndexOfDownloadValue:       Done
+   If {True}:                     Done
+      ExtractDownloadValue:          Done
+   End If:                        Done
+
+   End Sequence: ExtractValueFromBuffer
+
+Extraction_@ip_server:         Passed
+     Module Time:              0.0539933
+
+   Begin Sequence: ExtractValueFromBuffer
+   (C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\Tool_Telnet.seq)
+
+   StartIndexOfDownloadValue:     Done
+   EndIndexOfDownloadValue:       Done
+   If {True}:                     Done
+      ExtractDownloadValue:          Done
+   End If:                        Done
+
+   End Sequence: ExtractValueFromBuffer
+
+Extraction_@ip_carte:          Passed
+     Module Time:              0.0621262
+
+   Begin Sequence: ExtractValueFromBuffer
+   (C:\Users\atel_rgw\Desktop\Nouveau dossier (3)\Telnet\Tool_Telnet.seq)
+
+   StartIndexOfDownloadValue:     Done
+   EndIndexOfDownloadValue:       Done
+   If {True}:                     Done
+      ExtractDownloadValue:          Done
+   End If:                        Done
+
+   End Sequence: ExtractValueFromBuffer
+
+
+End Sequence: MainSequence
+
+End UUT Report
+

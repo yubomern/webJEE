@@ -1,0 +1,18 @@
+BCM947189 Broadband Router
+Login: admin
+ admin
+ Password: admin
+
+ > sh
+sh
+
+
+BusyBox v1.28.3 (2018-10-05 17:04:25 CEST) built-in shell (ash)
+
+# cd /var
+cd /var
+# mfg-data-tool edit
+mfg-data-tool edit
+# cat /mnt/mfg/calibration2gOK.txt
+cat /mnt/mfg/calibration2gOK.txt
+R1925566998# 

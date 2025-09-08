@@ -1,0 +1,63 @@
+
+Configuration IP de Windows
+
+
+Carte Ethernet 6x :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv4. . . . . . . . . . . . . .: 1.1.1.10
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.0.0.0
+   Adresse IPv4. . . . . . . . . . . . . .: 10.128.175.100
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Adresse IPv4. . . . . . . . . . . . . .: 192.168.6.10
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 
+
+Carte Ethernet IQXEL :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6 de liaison locale. . . . .: fe80::925:ea90:bf4b:566c%13
+   Adresse IPv4. . . . . . . . . . . . . .: 192.168.7.50
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 
+
+Carte Ethernet Sagem :
+
+   Suffixe DNS propre … la connexion. . . : ads.local
+   Adresse IPv6 de liaison locale. . . . .: fe80::4875:dcb6:89ea:87ae%12
+   Adresse IPv4. . . . . . . . . . . . . .: 10.154.125.96
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 10.154.125.1
+
+Carte Ethernet 8xx :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv4. . . . . . . . . . . . . .: 192.168.8.10
+   Masque de sous-r‚seau. . . .ÿ. . . . . : 255.255.255.0
+   Passerelle par d‚faut. . . .ÿ. . . . . : 
+
+Carte Tunnel isatap.{E4C7A6AD-386E-4D96-BB28-1CB43CCC2A45} :
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
+Carte Tunnel 6TO4 Adapter :
+
+   Suffixe DNS propre … la connexion. . . : 
+   Adresse IPv6. . . . . . . . . . .ÿ. . .: 2002:101:10a::101:10a
+   Passerelle par d‚faut. . . .ÿ. . . . . : 
+
+Carte Tunnel isatap.ads.local :
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : ads.local
+
+Carte Tunnel isatap.{335B5D17-2D5D-4D5A-B866-14A00BB0A236} :
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 
+
+Carte Tunnel isatap.{07A40FD2-A575-47C9-B8EB-ADA1E45AD8E4} :
+
+   Statut du m‚dia. . . . . . . . . . . . : M‚dia d‚connect‚
+   Suffixe DNS propre … la connexion. . . : 

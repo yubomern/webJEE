@@ -1,0 +1,32 @@
+---------------------------------------------------------------------------------------------------------------
+Date      : 27/11/2020 17:09:15
+Poste     : EZR-AVS22692
+Matricule : atel_rgw
+Code      : -1
+Message   : Impossible de lire les données de la connexion de transport : Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte.
+Requete   : ConfigurationBase
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 27/11/2020 17:09:27
+Poste     : EZR-AVS22692
+Matricule : atel_rgw
+Code      : -1
+Message   : Impossible d'écrire les données sur la connexion de transport : Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte.
+Requete   : RecuperationParametrage
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 27/11/2020 17:09:31
+Poste     : EZR-AVS22692
+Matricule : atel_rgw
+Code      : -1
+Message   : Impossible d'écrire les données sur la connexion de transport : Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte.
+Requete   : RecuperationParametre
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 27/11/2020 17:09:33
+Poste     : EZR-AVS22692
+Matricule : atel_rgw
+Code      : -1
+Message   : Impossible d'écrire les données sur la connexion de transport : Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte.
+Requete   : RecuperationParametresDetails
+

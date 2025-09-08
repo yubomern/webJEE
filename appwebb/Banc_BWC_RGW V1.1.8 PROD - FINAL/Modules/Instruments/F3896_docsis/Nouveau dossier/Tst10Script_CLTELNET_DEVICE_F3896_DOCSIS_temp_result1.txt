@@ -1,0 +1,39 @@
+
+Broadcom Corporation Embedded BFC Telnet Server (c) 2000-2008
+
+WARNING:  Access allowed by authorized users only.
+
+Login: telnet
+telnet
+Password: telnet
+
+CM> t/sensor 3
+
+
+3: Main Thermal Sensor
+  sensor type = 4 (AVS Top TMon)
+  enabled: 1
+  temperature = 57.85°C (136.13°F)
+  average temperature (1 samples):  57.90°C (136.23°F)
+  poll interval: 5 seconds
+  Viper side sensor
+  Temperature State = 0 ('Normal')
+  Nominal Operating Temperature = 65C
+  Hysteresis = 3C
+  Thresholds:
+    Normal <= 75C
+    Elevated 1: 76-85C
+    Elevated 2: 86-95C
+    Elevated 3: 96-105C
+    Elevated 4: 106-115C
+    Elevated 5: 116-125C
+    Elevated 6 >= 126C
+  1x1 transition state: Elevated 2
+
+
+CM> exit
+
+
+
+CM> exit
+"

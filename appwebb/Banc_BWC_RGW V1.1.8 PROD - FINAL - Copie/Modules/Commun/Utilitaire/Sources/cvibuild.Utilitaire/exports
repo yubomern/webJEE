@@ -1,0 +1,110 @@
+[_Utilitaire_MAIN_FenetreChoixProduit@52]
+callConv = 101
+name = Utilitaire_MAIN_FenetreChoixProduit
+paramSize = 52
+
+[_Utilitaire_MAIN_FenetreChoixProduitComplet@60]
+callConv = 101
+name = Utilitaire_MAIN_FenetreChoixProduitComplet
+paramSize = 60
+
+[_Utilitaire_MAIN_FenetreInitBancAjouteLigne@16]
+callConv = 101
+name = Utilitaire_MAIN_FenetreInitBancAjouteLigne
+paramSize = 16
+
+[_Utilitaire_MAIN_FenetreInitBancEtatLigne@16]
+callConv = 101
+name = Utilitaire_MAIN_FenetreInitBancEtatLigne
+paramSize = 16
+
+[_Utilitaire_MAIN_FenetreInitBancFermeture@12]
+callConv = 101
+name = Utilitaire_MAIN_FenetreInitBancFermeture
+paramSize = 12
+
+[_Utilitaire_MAIN_FenetreInitBancOuverture@20]
+callConv = 101
+name = Utilitaire_MAIN_FenetreInitBancOuverture
+paramSize = 20
+
+[_Utilitaire_MAIN_FenetreInitBancSelectionPremier@12]
+callConv = 101
+name = Utilitaire_MAIN_FenetreInitBancSelectionPremier
+paramSize = 12
+
+[_Utilitaire_MAIN_FenetreInitBancSelectionSuivant@12]
+callConv = 101
+name = Utilitaire_MAIN_FenetreInitBancSelectionSuivant
+paramSize = 12
+
+[_Utilitaire_MAIN_FenetreProduit@20]
+callConv = 101
+name = Utilitaire_MAIN_FenetreProduit
+paramSize = 20
+
+[_Utilitaire_MAIN_FenetreProduit@24]
+callConv = 101
+name = Utilitaire_MAIN_FenetreProduit
+paramSize = 24
+
+[_Utilitaire_MAIN_FenetreProduit@32]
+callConv = 101
+name = Utilitaire_MAIN_FenetreProduit
+paramSize = 32
+
+[_Utilitaire_MAIN_FenetreProduitAT@20]
+callConv = 101
+name = Utilitaire_MAIN_FenetreProduitAT
+paramSize = 20
+
+[_Utilitaire_MAIN_FenetreProduitNT@32]
+callConv = 101
+name = Utilitaire_MAIN_FenetreProduitNT
+paramSize = 32
+
+[_Utilitaire_MAIN_Fichier_OuvreEcritFermeTexte@24]
+callConv = 101
+name = Utilitaire_MAIN_Fichier_OuvreEcritFermeTexte
+paramSize = 24
+
+[_Utilitaire_MAIN_Fichier_OuvreLitFermeTexte@32]
+callConv = 101
+name = Utilitaire_MAIN_Fichier_OuvreLitFermeTexte
+paramSize = 32
+
+[_Utilitaire_MAIN_Panneau_Password@40]
+callConv = 101
+name = Utilitaire_MAIN_Panneau_Password
+paramSize = 40
+
+[_Utilitaire_MAIN_PanneauQuelconque_GetUserEvent@20]
+callConv = 101
+name = Utilitaire_MAIN_PanneauQuelconque_GetUserEvent
+paramSize = 20
+
+[_Utilitaire_MAIN_PanneauQuelconque_Install@56]
+callConv = 101
+name = Utilitaire_MAIN_PanneauQuelconque_Install
+paramSize = 56
+
+[_Utilitaire_MAIN_PanneauQuelconque_PasseMes@28]
+callConv = 101
+name = Utilitaire_MAIN_PanneauQuelconque_PasseMes
+paramSize = 28
+
+[_Utilitaire_MAIN_PanneauQuelconque_Remove@16]
+callConv = 101
+name = Utilitaire_MAIN_PanneauQuelconque_Remove
+paramSize = 16
+
+[_Utilitaire_MAIN_SoftVersion@16]
+callConv = 101
+name = Utilitaire_MAIN_SoftVersion
+paramSize = 16
+
+[_Utilitaire_MAIN_TextePressePapierCTRLV@16]
+callConv = 101
+name = Utilitaire_MAIN_TextePressePapierCTRLV
+paramSize = 16
+

@@ -1,0 +1,1 @@
+"C:\BWC_ATR\Modules\Instruments\F286_Airties\TST10.exe" /r:"C:\BWC_ATR\Modules\Instruments\F286_Airties\mode_F286_commit the change IBF.txt" /o:"C:\BWC_ATR\Modules\Instruments\F286_Airties\Result_F286_commit the change IBF.txt" /m

@@ -1,0 +1,1 @@
+"C:\BWC_ATR\Modules\Instruments\bbic5-EOLE\TST10.exe" /r:"C:\BWC_ATR\Modules\Instruments\bbic5-EOLE\Cal_IBF_DUT_2G.txt" /o:"C:\BWC_ATR\Modules\Instruments\bbic5-EOLE\Result_Cal_IBF_DUT_2G.txt" /m

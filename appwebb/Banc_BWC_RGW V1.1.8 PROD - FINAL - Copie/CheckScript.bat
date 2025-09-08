@@ -1,0 +1,1 @@
+certUtil -hashfile c:\MESURES_RF_INI_FILES\254050756_X01\MESURES_RF.ini MD5 > MD5res.txt

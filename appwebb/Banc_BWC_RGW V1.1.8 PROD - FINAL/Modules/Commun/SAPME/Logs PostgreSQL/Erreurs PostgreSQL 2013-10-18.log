@@ -1,0 +1,144 @@
+---------------------------------------------------------------------------------------------------------------
+Date      : 18/10/2013 14:10:34
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : relation "roles" does not exist
+Requete   : select	roles.id_role       as "roles_id_role",
+											        roles.role          as "roles_role",
+											        roles.passe         as "roles_passe",
+                                                    roles.groupe        as "roles_groupe",
+											        roles.utilisateur   as "roles_utilisateur",
+											        roles.datecreation  as "roles_datecreation",
+											        roles.datemaj       as "roles_datemaj"
+        											
+									        from	roles
+
+									        where	roles.role ilike 'tc_stb';
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 18/10/2013 14:10:34
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : relation "roles" does not exist
+Requete   : select	roles.id_role       as "roles_id_role",
+											        roles.role          as "roles_role",
+											        roles.passe         as "roles_passe",
+                                                    roles.groupe        as "roles_groupe",
+											        roles.utilisateur   as "roles_utilisateur",
+											        roles.datecreation  as "roles_datecreation",
+											        roles.datemaj       as "roles_datemaj"
+        											
+									        from	roles
+
+									        where	roles.role ilike 'tc_stb';
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 18/10/2013 14:12:37
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : relation "roles" does not exist
+Requete   : select	roles.id_role       as "roles_id_role",
+											        roles.role          as "roles_role",
+											        roles.passe         as "roles_passe",
+                                                    roles.groupe        as "roles_groupe",
+											        roles.utilisateur   as "roles_utilisateur",
+											        roles.datecreation  as "roles_datecreation",
+											        roles.datemaj       as "roles_datemaj"
+        											
+									        from	roles
+
+									        where	roles.role ilike 'tc_stb';
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 18/10/2013 14:12:37
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : relation "roles" does not exist
+Requete   : select	roles.id_role       as "roles_id_role",
+											        roles.role          as "roles_role",
+											        roles.passe         as "roles_passe",
+                                                    roles.groupe        as "roles_groupe",
+											        roles.utilisateur   as "roles_utilisateur",
+											        roles.datecreation  as "roles_datecreation",
+											        roles.datemaj       as "roles_datemaj"
+        											
+									        from	roles
+
+									        where	roles.role ilike 'tc_stb';
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 18/10/2013 14:14:57
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : relation "roles" does not exist
+Requete   : select	roles.id_role       as "roles_id_role",
+											        roles.role          as "roles_role",
+											        roles.passe         as "roles_passe",
+                                                    roles.groupe        as "roles_groupe",
+											        roles.utilisateur   as "roles_utilisateur",
+											        roles.datecreation  as "roles_datecreation",
+											        roles.datemaj       as "roles_datemaj"
+        											
+									        from	roles
+
+									        where	roles.role ilike 'tc_stb';
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 18/10/2013 14:14:57
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : relation "roles" does not exist
+Requete   : select	roles.id_role       as "roles_id_role",
+											        roles.role          as "roles_role",
+											        roles.passe         as "roles_passe",
+                                                    roles.groupe        as "roles_groupe",
+											        roles.utilisateur   as "roles_utilisateur",
+											        roles.datecreation  as "roles_datecreation",
+											        roles.datemaj       as "roles_datemaj"
+        											
+									        from	roles
+
+									        where	roles.role ilike 'tc_stb';
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 18/10/2013 14:15:28
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : relation "roles" does not exist
+Requete   : select	roles.id_role       as "roles_id_role",
+											        roles.role          as "roles_role",
+											        roles.passe         as "roles_passe",
+                                                    roles.groupe        as "roles_groupe",
+											        roles.utilisateur   as "roles_utilisateur",
+											        roles.datecreation  as "roles_datecreation",
+											        roles.datemaj       as "roles_datemaj"
+        											
+									        from	roles
+
+									        where	roles.role ilike 'tc_stb';
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 18/10/2013 14:15:28
+Poste     : BNR-T0016164A
+Matricule : g554960
+Code      : -2147467259
+Message   : relation "roles" does not exist
+Requete   : select	roles.id_role       as "roles_id_role",
+											        roles.role          as "roles_role",
+											        roles.passe         as "roles_passe",
+                                                    roles.groupe        as "roles_groupe",
+											        roles.utilisateur   as "roles_utilisateur",
+											        roles.datecreation  as "roles_datecreation",
+											        roles.datemaj       as "roles_datemaj"
+        											
+									        from	roles
+
+									        where	roles.role ilike 'tc_stb';
+

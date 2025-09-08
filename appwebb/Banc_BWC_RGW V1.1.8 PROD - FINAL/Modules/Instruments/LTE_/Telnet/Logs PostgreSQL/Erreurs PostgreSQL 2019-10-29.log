@@ -1,0 +1,16 @@
+---------------------------------------------------------------------------------------------------------------
+Date      : 29/10/2019 17:19:41
+Poste     : BNR-RGWI0023
+Matricule : atel_rgw
+Code      : -1
+Message   : Impossible de lire les données de la connexion de transport : Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte.
+Requete   : ConfigurationBase
+
+---------------------------------------------------------------------------------------------------------------
+Date      : 29/10/2019 17:19:53
+Poste     : BNR-RGWI0023
+Matricule : atel_rgw
+Code      : -1
+Message   : Impossible d'écrire les données sur la connexion de transport : Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte.
+Requete   : ConfigurationBase
+
